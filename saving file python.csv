@@ -1,0 +1,1336 @@
+Name,Product_description,Total_amount_paid,Amount_paid_4pdt,Location,Time_of_day,Transaction_type,Day_of_the_week,Occupation,Age_bracket,Monthly_income_range,Will_save,Amount saved,Churn,Saving_behaviour
+Tracy,Transport,5000,4000,Rural,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Bella,Food,3000,2500,urban,Afternoon,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Molly,Transport,2000,1000,urban,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Akky,Accomodation,400000,400000,urban,Evening,card,Weekend,Employee,Elder,200K and above,No,0,TRUE,None
+Tom,Utilities,40000,35000,urban,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Jane,Transport,3000,2500,Rural,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+John,Food,2000,1500,Rural,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Cosmas,Clothing,2000,1000,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Alex,Food,4500,4000,urban,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Emma,Transport,20000,18000,Rural,Evening,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Trilly,Groceries,2000,1000,urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Queen,Food,3000,3000,Rural,Afternoon,Mobile_money,Weekend,Student,Elder,Lessthan 200k,No,0,TRUE,None
+Magie,Transport,50000,44000,Rural,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,6000,FALSE,High
+Mercy,Groceries,40000,30000,Rural,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Tamale,Groceries,3000,2500,urban,Morning,card,Weekend,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Kasiita,Food,3000,2500,urban,Evening,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Aureli,Transport,2000,1500,Rural,Evening,card,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Carol,Groceries,30000,25000,Rural,Evening,card,Weekend,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Praise,Transport,20000,19000,urban,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Asnet,Food,1200,1000,urban,Morning,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,200,TRUE,Low
+Immy,Food,1000,500,urban,Evening,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Mark,Groceries,2000,1500,Rural,Evening,card,NormalDay,Student,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Ian,Transport,4000,3000,Rural,Afternoon,card,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Elma,Groceries,6000,5000,Rural,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Jackson,Food,5000,4500,urban,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Treasure,Transport,7000,6000,urban,Evening,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Tryphine,Transport,8000,7500,urban,Morning,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Pleasure,Groceries,4000,2000,urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Mugabe,Groceries,4000,2000,urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Eddie,Accomodation,100000,50000,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,50000,FALSE,High
+Murungi,Accomodation,2000,1000,Rural,Evening,card,Weekend,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Jane,Food,2000,500,Rural,Evening,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Daphine,Transport,4000,1000,urban,Afternoon,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,3000,FALSE,High
+Night,Groceries,3000,2500,urban,Afternoon,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Margret,Groceries,5000,2300,urban,Afternoon,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,2700,FALSE,High
+Enid,Transport,6000,5000,urban,Afternoon,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Evans,Accomodation,15000,10000,Rural,Evening,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Favour,Food,1500,1100,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Shillah,Food,1500,1200,Rural,Evening,card,NormalDay,Student,Youth,Lessthan 200k,Yes,300,TRUE,Low
+Jackline,Transport,20000,15000,Rural,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Ange;l,Transport,20000,16000,urban,Afternoon,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,4000,FALSE,High
+Deborah,Utilities,3000,2500,urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Lynn,Utilities,3000,2300,urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,700,FALSE,Low
+Irene,Transport,2000,1000,urban,Morning,card,Weekend,Business,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Benard,Groceries,4000,3200,Rural,Morning,card,NormalDay,Business,Elder,Lessthan 200k,Yes,800,FALSE,Low
+Solomon,Groceries,4000,3400,Rural,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,600,FALSE,Low
+Faith,Transport,20000,13000,urban,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,7000,FALSE,High
+Asa,Groceries,4000,3000,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Hansel,Accomodation,5000,2500,urban,Evening,card,Weekend,Business,Elder,Lessthan 200k,Yes,2500,FALSE,High
+Hillary,Accomodation,420000,400000,Rural,Evening,card,NormalDay,Student,Elder,200K and above,Yes,20000,FALSE,High
+Henry,Transport,2300,2000,urban,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,300,TRUE,Low
+Timothy,Food,4000,3000,Rural,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Luke,Food,5000,2000,urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Matthew,Food,5000,2300,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,2700,FALSE,High
+Ezekiel,Groceries,4000,4000,Rural,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,No,0,TRUE,None
+Joel,Groceries,20000,15000,Rural,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,5000,FALSE,High
+Ibra,Accomodation,200000,150000,urban,Morning,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,50000,FALSE,High
+Ruth,Accomodation,210000,200000,urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,10000,FALSE,High
+Mary,Entertainment,50000,48000,urban,Afternoon,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Anna,Subscriptions,60000,50000,Rural,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Shedu,Subscriptions,40000,35000,Rural,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Misc,Accomodation,4000,2000,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Janmila,Groceries,34000,30000,urban,Evening,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,4000,FALSE,High
+Shamila,Groceries,34000,31000,urban,Evening,card,Weekend,Business,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Akim,Food,2000,1000,urban,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Akello,Food,3000,2300,urban,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,700,FALSE,Low
+Adong,Food,56000,50000,Rural,Morning,card,NormalDay,Business,Elder,Lessthan 200k,Yes,6000,FALSE,High
+Odong,Transport,3500,3000,Rural,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Otim,Groceries,53000,50000,Rural,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Agatha,Subscriptions,4000,2000,Rural,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Alinda,Subscriptions,4000,2500,urban,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Loy,Entertainment,5000,4000,Rural,Morning,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Lucky,Food,3000,2500,urban,Evening,cash,Weekend,Business,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Destiny,Food,3000,2500,Rural,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Priscilla,Accomodation,2500,2000,urban,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Prisca,Accomodation,2500,2000,Rural,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Kelly,Accomodation,2000,1500,urban,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Claire,Food,40000,35000,Rural,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Clever,Food,5000,4500,urban,Afternoon,card,NormalDay,Business,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Clara,Food,3400,3000,urban,Afternoon,card,Weekend,Student,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Kei,Accomodation,5000,2500,urban,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,2500,FALSE,High
+Guard,Groceries,20000,10000,urban,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,10000,FALSE,High
+Fortune,Subscriptions,20000,10000,Rural,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Charity,Subscriptions,30000,25000,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Caroline,Transport,4000,3500,urban,Evening,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Isabel,Transport,4000,2000,Rural,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Joakim,Transport,4000,2500,Rural,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,1500,FALSE,Medium
+Joy,Food,40000,30000,urban,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,10000,FALSE,High
+Jose,Food,3400,3000,urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Spice,Groceries,3400,3000,urban,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Sheeba,Groceries,3000,3000,Rural,Morning,Mobile_money,Weekend,Business,Elder,Lessthan 200k,No,0,TRUE,None
+Karungi,Entertainment,10000,5000,Rural,Morning,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,5000,FALSE,High
+David,Entertainment,10000,5000,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Becky,Accomodation,20000,3400,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,16600,FALSE,High
+Vinka,Food,5000,3000,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Chosen,Food,5000,4000,Rural,Evening,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Bobi,Transport,1500,1000,Rural,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Barbie,Transport,15000,10000,urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,5000,FALSE,High
+Janet,Groceries,4500,4000,urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Kataha,Groceries,4500,4000,urban,Morning,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Museveni,Transport,5000,4500,urban,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Mouhoozi,Food,4000,3500,urban,Evening,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Kaguta,Food,50000,10000,Rural,Afternoon,card,Weekend,Student,Youth,Lessthan 200k,Yes,40000,FALSE,High
+Vivian,Utilities,40000,30000,Rural,Afternoon,card,Weekend,Parent,Elder,Lessthan 200k,Yes,10000,FALSE,High
+Tendo,Utilities,2000,1500,Rural,Afternoon,card,NormalDay,Student,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Peace,Utilities,5500,5000,urban,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Mbabazi,Groceries,6000,5000,urban,Evening,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Annet,Food,7000,5000,urban,Evening,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Angella,Food,3000,1000,urban,Evening,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Andrew,Utilities,2000,1000,urban,Evening,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Abigail,Utilities,20000,10500,Rural,Evening,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,9500,FALSE,High
+Abby,Food,1000,200,Rural,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,800,FALSE,Low
+Monic,Food,1200,1000,Rural,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,200,TRUE,Low
+Pamella,Groceries,3000,3000,urban,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,No,0,TRUE,None
+Suzan,Groceries,20000,10000,urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Clinton,Groceries,3000,2500,urban,Morning,card,Weekend,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Sam,Utilities,4000,3500,Rural,Evening,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Wilson,Utilities,4500,4000,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Junior,Accomodation,500000,450000,Rural,Evening,cash,NormalDay,Employee,Youth,200K and above,Yes,50000,FALSE,High
+Kansiime,Accomodation,550000,500000,Rural,Morning,cash,Weekend,Business,Youth,200K and above,Yes,50000,FALSE,High
+Ahmed,Transport,14000,10000,Rural,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,4000,FALSE,High
+Alouzious,Transport,14000,10000,Rural,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,4000,FALSE,High
+Loyid,Food,5000,4000,Rural,Afternoon,card,NormalDay,Business,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Getrude,Food,5000,3000,urban,Evening,card,NormalDay,Business,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Gilbert,Food,5500,5000,urban,Afternoon,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Annoy,Utilities,4500,3000,Rural,Evening,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,1500,FALSE,Medium
+Allod,Utilities,34000,30000,Rural,Afternoon,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,4000,FALSE,High
+Rema,Transport,4500,4000,urban,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Hamza,Transport,5600,5000,urban,Afternoon,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,600,FALSE,Low
+Winnie,Transport,6700,6000,Rural,Morning,cash,Weekend,Business,Youth,Lessthan 200k,Yes,700,FALSE,Low
+Nwagi,Groceries,4500,4000,urban,Morning,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Rembo,Groceries,3400,3000,Rural,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Akiiki,Groceries,30000,25000,urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Ruth,Transport,6000,5000,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Angella,Transport,5000,4500,urban,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Florence,Transport,5000,4000,urban,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Martha,Accomodation,100000,90000,urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Isaac,Accomodation,100000,95000,urban,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,5000,FALSE,High
+King,Accomodation,100000,90000,Rural,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Glyson,Food,2000,1000,Rural,Evening,card,Weekend,Parent,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Gabriel,Accomodation,3500,2500,Rural,Evening,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Gift,Utilities,23400,23000,urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Flower,Utilities,34000,30000,urban,Afternoon,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,4000,FALSE,High
+Racheal,Utilities,67000,60000,urban,Afternoon,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,7000,FALSE,High
+Abwooli,Entertainment,15000,10000,urban,Evening,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,5000,FALSE,High
+Trevor,Entertainment,15000,10000,urban,Evening,card,NormalDay,Employee,Elder,Lessthan 200k,Yes,5000,FALSE,High
+Tracie,Subscriptions,20000,10000,urban,Morning,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,10000,FALSE,High
+Asaph,Subscriptions,20000,10000,urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,10000,FALSE,High
+Kwezi,Utilities,40000,25000,urban,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,15000,FALSE,High
+Truth,Utilities,15000,10000,Rural,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,5000,FALSE,High
+Trust,Food,3000,400,Rural,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,2600,FALSE,High
+Hellena,Food,6000,5500,Rural,Morning,card,Weekend,Employee,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Namara,Transport,1500,1000,Rural,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Quinto,Transport,1500,1000,Rural,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Mina,Food,2000,1500,urban,Morning,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Natalie,Food,2500,2000,Rural,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Shalom,Food,3000,1500,urban,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Manuela,Food,3000,1500,Rural,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Elai,Food,3000,1500,urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Juanita,Food,2500,2000,Rural,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Neleli,Groceries,2500,2000,urban,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Aimee,Groceries,4000,2000,Rural,Afternoon,card,NormalDay,Business,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Nyatia,Groceries,4000,2000,urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Ampa,Utilities,3400,3000,Rural,Evening,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Tara,Utilities,5600,5000,Rural,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,600,FALSE,Low
+Elna,Utilities,3400,2400,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Felix,Subscriptions,230000,200000,urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,30000,FALSE,High
+Onesmus,Subscriptions,20000,10000,urban,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Specia,Subscriptions,200000,100000,Rural,Afternoon,card,NormalDay,Business,Youth,200K and above,Yes,100000,FALSE,High
+Stecia,Entertainment,15000,10000,Rural,Evening,card,Weekend,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Ray,Entertainment,15000,10000,urban,Evening,cash,Weekend,Business,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Eric,Entertainment,15000,10000,urban,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Joyce,Entertainment,15000,11000,Rural,Morning,card,NormalDay,Business,Youth,Lessthan 200k,Yes,4000,FALSE,High
+Resty,Transport,2000,500,Rural,Morning,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Aaron,Transport,2000,500,urban,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Gold,Utilities,7000,5000,urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Silver,Subscriptions,80900,80000,Rural,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,900,FALSE,Low
+Ricky,Entertainment,3400,3000,Rural,Evening,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Diana,Food,4000,400,Rural,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,3600,FALSE,High
+Savious,Food,3000,3000,urban,Evening,cash,NormalDay,Student,Elder,Lessthan 200k,No,0,TRUE,None
+Liz,Utilities,4000,3000,urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Ayen,Utilities,67000,60000,urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,7000,FALSE,High
+Lynn,Subscriptions,3400,3000,urban,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Cissy,Subscriptions,5000,4500,Rural,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Beckyy,Transport,5000,4000,urban,Evening,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Twert,Transport,4000,3500,Rural,Evening,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Keith,Subscriptions,45000,40000,urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Keilla,Subscriptions,34000,30000,Rural,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,4000,FALSE,High
+Akamoa,Food,2000,1000,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Brenda,Food,6000,5000,Rural,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Bruce,Food,6700,6000,urban,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,700,FALSE,Low
+Peace,Subscriptions,5400,5000,urban,Evening,card,Weekend,Business,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Monica,Subscriptions,5000,4500,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Jacob,Entertainment,56000,50000,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,6000,FALSE,High
+Peter,Entertainment,4900,4000,urban,Morning,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,900,FALSE,Low
+Faithy,Entertainment,5000,4500,Rural,Morning,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Rawrfav,Subscriptions,6000,5000,Rural,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,1000,FALSE,Medium
+Innocent,Subscriptions,6000,4500,Rural,Evening,card,NormalDay,Employee,Elder,Lessthan 200k,Yes,1500,FALSE,Medium
+Acleo,Utilities,4000,3500,urban,Evening,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Olupot,Utilities,3000,2500,urban,Afternoon,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Okulut,Utilities,3000,2500,urban,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Akim,Utilities,2000,1500,urban,Afternoon,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Loy,Utilities,2000,1500,Rural,Evening,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Maria,Food,2500,2000,Rural,Afternoon,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Biira,Food,3000,2000,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Flavia,Food,3000,1000,urban,Morning,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Juatus,Food,2500,500,urban,Morning,card,Weekend,Parent,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Eryza,Food,6000,5000,urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Kevin,Food,6000,5000,Rural,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Klevin,Food,7000,7000,Rural,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,No,0,TRUE,None
+Prossy,Food,6000,5000,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Bronia,Food,10000,9000,urban,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Clare,Subscriptions,50000,45000,urban,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Kelvin,Subscriptions,20000,15000,urban,Evening,cash,Weekend,Business,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Rayla,Subscriptions,4000,2000,Rural,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Tommy,Subscriptions,45000,42000,urban,Evening,card,NormalDay,Business,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Kisoke,Subscriptions,5000,4000,urban,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Amutha,Food,5000,4000,Rural,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Treisi,Food,6000,3000,urban,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Desire,Food,7000,5000,Rural,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Rita,Groceries,10000,8000,urban,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Rashid,Groceries,10000,8000,Rural,Evening,card,Weekend,Student,Elder,Lessthan 200k,Yes,2000,FALSE,High
+Darius,Groceries,10000,8000,urban,Evening,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Asiimwe,Transport,4000,3000,Rural,Evening,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Asinja,Transport,3000,2000,urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Derric,Transport,3500,3000,urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Derrica,Transport,3500,3000,Rural,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,500,FALSE,Low
+Modi,Transport,3400,3000,Rural,Afternoon,card,Weekend,Student,Elder,Lessthan 200k,Yes,400,TRUE,Low
+Klaret,Groceries,5000,4500,urban,Morning,cash ,Weekend,Parent,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Clein,Groceries,5000,5000,urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,No,0,TRUE,None
+Wilder,Food,45000,40000,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Wilber,Food,4500,4000,Rural,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Wasron,Food,30000,25000,urban,Evening,card,Weekend,Parent,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Winson,Accomodation,100000,90000,urban,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Winston,Accomodation,100000,90000,urban,Evening,cash,Weekend,Business,Youth,Lessthan 200k,Yes,10000,FALSE,High
+Frank,Accomodation,200000,190000,urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,10000,FALSE,High
+Rosset,Accomodation,40000,20000,urban,Morning,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,20000,FALSE,High
+Vib y,Food,23000,20000,urban,Morning,cash,Weekend,Business,Youth,Lessthan 200k,Yes,3000,FALSE,High
+Samuel,Food,39400,30400,urban,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,9000,FALSE,High
+Luthar,Accomodation,40000,28000,urban,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,12000,FALSE,High
+Daniel,Transport,4000,4000,urban,Evening,card,NormalDay,Student,Youth,Lessthan 200k,No,0,TRUE,None
+Alice,Transport,45000,40000,urban,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Hellen,Utilities,34500,30000,Rural,Evening,cash,Weekend,Student,Elder,Lessthan 200k,Yes,4500,FALSE,High
+Harriet,Utilities,45600,45000,Rural,Morning,cash,Weekend,Student,Elder,Lessthan 200k,Yes,600,FALSE,Low
+Jan,Food,4500,4000,Rural,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,500,FALSE,Low
+sar,Food,4500,3000,Rural,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,1500,FALSE,Medium
+Strigba,Food,100000,80000,urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,20000,FALSE,High
+Moses,Transport,2000,1500,urban,Afternoon,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Kajumba,Food,1500,1000,urban,Afternoon,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Shallot,Food,2500,2000,urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,500,FALSE,Low
+Shivan,Food,2400,2000,Rural,Afternoon,card,Weekend,Student,Youth,Lessthan 200k,Yes,400,TRUE,Low
+Alvin,Transport,2000,1000,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Michelle,Transport,2000,500,Rural,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,1500,FALSE,Medium
+Keith,Transport,2000,1000,urban,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Kenneth,Food,5000,3000,urban,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,2000,FALSE,High
+Adonis,Food,46000,45000,urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Joshua,Food,45000,44000,urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,1000,FALSE,Medium
+Josh,Food,30000,25000,Rural,Afternoon,card,Weekend,Employee,Youth,Lessthan 200k,Yes,5000,FALSE,High
+Lydia,Food,279772,3634,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,276138,FALSE,High
+Abu,Accommodation,344534,210107,urban,Evening,card,NormalDay,Student,Youth,200K and above,Yes,134427,FALSE,High
+Ivan,Transport,284943,96664,Rural,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,188279,FALSE,High
+Bless,Groceries,34932,20423,urban,Afternoon,card,Weekend,Employee,Youth,Lessthan 200k,Yes,14509,FALSE,High
+Esther,Transport,185193,95725,urban,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,89468,FALSE,High
+Blessing,Utilities,59052,49665,urban,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,9387,FALSE,High
+Max,Transport,218448,27132,Rural,Morning,card,Weekend,Employee,Elder,200K and above,Yes,191316,FALSE,High
+Eric,Food,28219,24378,Rural,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,3841,FALSE,High
+Joelly,Subscriptions,467422,80514,Urban,Morning,cash,NormalDay,Business,Youth,200K and above,Yes,386908,FALSE,High
+Eve,Accommodation,478680,361905,Rural,Morning,cash,NormalDay,Business,Youth,200K and above,Yes,116775,FALSE,High
+Conform,Subscriptions,284958,214690,Rural,Morning,cash,NormalDay,Business,Youth,200K and above,Yes,70268,FALSE,High
+Iness,Transport,368683,72852,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,295831,FALSE,High
+Derrica,Food,155344,49780,Rural,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,105564,FALSE,High
+Avi,Groceries,170488,126320,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,44168,FALSE,High
+Lyshi,Food,341907,194757,Rural,Evening,card,Weekend,Business,Elder,200K and above,Yes,147150,FALSE,High
+Harry,Accommodation,459366,408116,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,51250,FALSE,High
+Fiona,Subscriptions,423861,50913,Rural,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,372948,FALSE,High
+Stesy,Transport,468898,43733,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,425165,FALSE,High
+Kiconco,Accommodation,422331,94434,Rural,Evening,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,327897,FALSE,High
+Adrine,Food,15534,2347,Urban,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,13187,FALSE,High
+Adella,Transport,393937,106333,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,287604,FALSE,High
+Dorcus,Utilities,423229,186138,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,237091,FALSE,High
+Asaa,Utilities,138092,26049,Rural,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,112043,FALSE,High
+Katu,Food,37284,12550,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,24734,FALSE,High
+Amutha,Utilities,302809,29025,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,273784,FALSE,High
+Rona,Subscriptions,479954,401168,Urban,Afternoon,card,NormalDay,Student,Youth,200K and above,Yes,78786,FALSE,High
+Racheall,Food,249540,154506,Urban,Afternoon,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,95034,FALSE,High
+Alozy,Accommodation,74621,47350,Urban,Morning,card,NormalDay,Business,Elder,Lessthan 200k,Yes,27271,FALSE,High
+Elly,Groceries,329747,238820,Urban,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,90927,FALSE,High
+Kei,Accommodation,273146,182365,Rural,Evening,cash,NormalDay,Business,Youth,200K and above,Yes,90781,FALSE,High
+Kella,Food,164624,31835,Urban,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,132789,FALSE,High
+Timothy,Transport,438919,426022,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,12897,FALSE,High
+Ray,Utilities,78109,9530,Urban,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,68579,FALSE,High
+Immy,Groceries,358598,357470,Rural,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,1128,FALSE,Medium
+Immac,Transport,478212,422724,Urban,Evening,Mobile_money,Weekend,Student,Youth,200K and above,Yes,55488,FALSE,High
+Rei,Food,75085,39998,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,35087,FALSE,High
+Reilla,Transport,228224,219035,Rural,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,9189,FALSE,High
+Sheila,Groceries,160240,13401,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,146839,FALSE,High
+Ann,Transport,15818,11819,Urban,Afternoon,card,Weekend,Parent,Youth,Lessthan 200k,Yes,3999,FALSE,High
+Anna,Utilities,339115,312875,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,26240,FALSE,High
+Monya,Transport,456142,422341,Urban,Evening,card,NormalDay,Business,Youth,200K and above,Yes,33801,FALSE,High
+Sue,Food,93720,87535,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,6185,FALSE,High
+Babz,Groceries,10996,8832,Urban,Morning,cash,Weekend,Student,Elder,Lessthan 200k,Yes,2164,FALSE,High
+Wilsony,Transport,268070,74522,Urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,193548,FALSE,High
+Rady,Food,57258,54316,Urban,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,2942,FALSE,High
+Dythy,Accommodation,182786,38494,Urban,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,144292,FALSE,High
+Cynthia,Subscriptions,358682,248580,Urban,Evening,cash,Weekend,Employee,Youth,200K and above,Yes,110102,FALSE,High
+Brea,Accommodation,265684,48982,Urban,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,216702,FALSE,High
+Brian,Utilities,177626,80542,Urban,Evening,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,97084,FALSE,High
+Moreen,Utilities,28240,27000,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,1240,FALSE,Medium
+Mckline,Transport,200851,123460,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,77391,FALSE,High
+Rema,Utilities,493894,115852,Rural,Evening,card,Weekend,Student,Youth,200K and above,Yes,378042,FALSE,High
+Nuriat,Groceries,105976,91990,Urban,Morning,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,13986,FALSE,High
+Shari,Transport,233499,94001,Rural,Afternoon,card,Weekend,Business,Youth,200K and above,Yes,139498,FALSE,High
+Sharifa,Accommodation,94627,22792,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,71835,FALSE,High
+Vicent,Food,120801,57674,Rural,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,63127,FALSE,High
+Katwe,Utilities,368706,35837,Rural,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,332869,FALSE,High
+Allen,Groceries,241874,236553,Rural,Evening,cash,NormalDay,Employee,Youth,200K and above,Yes,5321,FALSE,High
+Rembo,Accommodation,446599,166898,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,279701,FALSE,High
+Cool,Food,187012,13405,Urban,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,173607,FALSE,High
+Rei,Food,314872,73831,Rural,Evening,cash,NormalDay,Business,Youth,200K and above,Yes,241041,FALSE,High
+Olupott,Food,294039,51729,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,242310,FALSE,High
+Okurut,Utilities,118928,70339,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,48589,FALSE,High
+Sempiira,Groceries,72513,48635,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,23878,FALSE,High
+Richard,Utilities,444293,123171,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,321122,FALSE,High
+Raymond,Utilities,314165,183489,Urban,Evening,cash,NormalDay,Employee,Youth,200K and above,Yes,130676,FALSE,High
+Boy,Subscriptions,243675,188390,Rural,Evening,card,NormalDay,Business,Youth,200K and above,Yes,55285,FALSE,High
+Farazy,Food,301417,286809,Rural,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,14608,FALSE,High
+Marion,Accommodation,45213,19222,Rural,Evening,card,Weekend,Business,Youth,Lessthan 200k,Yes,25991,FALSE,High
+Kate,Subscriptions,87060,71512,Urban,Afternoon,card,NormalDay,Business,Elder,Lessthan 200k,Yes,15548,FALSE,High
+Janet,Transport,63337,29980,Rural,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,33357,FALSE,High
+Janwe,Transport,482035,215889,Urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,266146,FALSE,High
+Tom,Food,320650,55043,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,265607,FALSE,High
+Louce,Utilities,7731,2306,Rural,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,5425,FALSE,High
+Loyce,Utilities,39103,37487,Urban,Afternoon,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,1616,FALSE,Medium
+Kampa,Subscriptions,329691,16976,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,312715,FALSE,High
+Akampa,Transport,295627,246416,Rural,Morning,card,NormalDay,Student,Elder,200K and above,Yes,49211,FALSE,High
+Christopher,Accommodation,158785,45662,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,113123,FALSE,High
+Laura,Food,394343,236598,Urban,Evening,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,157745,FALSE,High
+Ashley,Transport,75919,4377,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,71542,FALSE,High
+Rebecca,Groceries,331798,165385,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,166413,FALSE,High
+Courtney,Transport,84739,9790,Urban,Afternoon,card,NormalDay,Business,Youth,Lessthan 200k,Yes,74949,FALSE,High
+Taylor,Transport,399935,109946,Urban,Morning,card,NormalDay,Student,Elder,200K and above,Yes,289989,FALSE,High
+Keith,Food,497910,422883,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,75027,FALSE,High
+Christopher,Subscriptions,498877,406599,Rural,Afternoon,card,Weekend,Business,Youth,200K and above,Yes,92278,FALSE,High
+Samuel,Accommodation,375692,91636,Rural,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,284056,FALSE,High
+Manuel,Subscriptions,45570,18334,Urban,Morning,cash,Weekend,Business,Youth,Lessthan 200k,Yes,27236,FALSE,High
+Ana,Food,185613,95276,Rural,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,90337,FALSE,High
+Travis,Accommodation,93736,83989,Urban,Afternoon,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,9747,FALSE,High
+Amanda,Food,432933,196924,Urban,Morning,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,236009,FALSE,High
+Kevin,Subscriptions,449347,163663,Rural,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,285684,FALSE,High
+Michael,Food,309490,166149,Urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,143341,FALSE,High
+Gary,Food,304712,133045,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,171667,FALSE,High
+Allison,Utilities,172143,5042,Urban,Afternoon,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,167101,FALSE,High
+Isaac,Utilities,398698,107473,Urban,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,291225,FALSE,High
+Kendra,Accommodation,11138,5049,Rural,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,6089,FALSE,High
+Patricia,Groceries,115376,103136,Urban,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,12240,FALSE,High
+Nathan,Accommodation,433802,135603,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,298199,FALSE,High
+Mary,Utilities,120301,109317,Rural,Afternoon,cash,Weekend,Student,Youth,Lessthan 200k,Yes,10984,FALSE,High
+Ashley,Utilities,374582,215418,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,159164,FALSE,High
+Allison,Subscriptions,204572,187414,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,17158,FALSE,High
+Tracy,Accommodation,121868,39255,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,82613,FALSE,High
+Nicholas,Utilities,104484,55389,Urban,Afternoon,card,NormalDay,Student,Elder,Lessthan 200k,Yes,49095,FALSE,High
+Dennis,Utilities,128650,67733,Rural,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,60917,FALSE,High
+Steven,Food,252876,225119,Urban,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,27757,FALSE,High
+Kelly,Transport,203020,1811,Urban,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,201209,FALSE,High
+Colleen,Food,490096,49585,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,440511,FALSE,High
+Carlos,Transport,66698,61978,Urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,4720,FALSE,High
+John,Transport,98173,60473,Rural,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,37700,FALSE,High
+Robin,Food,478359,8962,Rural,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,469397,FALSE,High
+Charlotte,Food,61879,40845,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,21034,FALSE,High
+Anthony,Utilities,61071,48982,Rural,Afternoon,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,12089,FALSE,High
+Caitlin,Food,417615,69035,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,348580,FALSE,High
+Daniel,Food,30634,3709,Urban,Morning,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,26925,FALSE,High
+Andrew,Utilities,492871,13506,Rural,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,479365,FALSE,High
+Jose,Accommodation,143528,124196,Urban,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,19332,FALSE,High
+Erik,Utilities,47286,25327,Rural,Morning,card,Weekend,Business,Youth,Lessthan 200k,Yes,21959,FALSE,High
+Anthony,Food,80513,10980,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,69533,FALSE,High
+Lori,Accommodation,18210,1177,Rural,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,17033,FALSE,High
+James,Utilities,8150,1078,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,7072,FALSE,High
+Carl,Transport,493209,123704,Urban,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,369505,FALSE,High
+Victoria,Groceries,304189,130035,Urban,Evening,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,174154,FALSE,High
+Jessica,Subscriptions,50001,24990,Urban,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,25011,FALSE,High
+Joyce,Accommodation,465676,160113,Rural,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,305563,FALSE,High
+Jason,Transport,74733,8540,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,66193,FALSE,High
+David,Utilities,465249,443788,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,21461,FALSE,High
+Kendra,Transport,206717,9305,Urban,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,197412,FALSE,High
+Kevin,Accommodation,401526,135180,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,266346,FALSE,High
+Kayla,Food,72466,57785,Rural,Afternoon,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,14681,FALSE,High
+Eric,Accommodation,64242,40927,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,23315,FALSE,High
+Michelle,Accommodation,234425,158965,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,75460,FALSE,High
+Jeffrey,Transport,496599,349542,Urban,Evening,cash,Weekend,Parent,Elder,200K and above,Yes,147057,FALSE,High
+Jason,Groceries,254751,164454,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,90297,FALSE,High
+Diana,Utilities,2812,1279,Urban,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,1533,FALSE,Medium
+Stephanie,Subscriptions,357132,190714,Urban,Evening,cash,NormalDay,Student,Youth,200K and above,Yes,166418,FALSE,High
+Jesse,Subscriptions,68895,43396,Urban,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,25499,FALSE,High
+Jennifer,Subscriptions,484713,120464,Rural,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,364249,FALSE,High
+Jasmin,Transport,294716,39259,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,255457,FALSE,High
+Kelly,Groceries,402231,135335,Rural,Afternoon,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,266896,FALSE,High
+Phillip,Transport,180066,25573,Urban,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,154493,FALSE,High
+Thomas,Food,366811,43194,Rural,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,323617,FALSE,High
+Alexa,Utilities,445230,263671,Urban,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,181559,FALSE,High
+Robert,Groceries,208716,173439,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,35277,FALSE,High
+John,Utilities,68928,33282,Rural,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,35646,FALSE,High
+Wendy,Accommodation,296889,121084,Urban,Morning,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,175805,FALSE,High
+Jerry,Utilities,357106,115339,Rural,Evening,cash,Weekend,Parent,Youth,200K and above,Yes,241767,FALSE,High
+Sean,Subscriptions,424018,184287,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,239731,FALSE,High
+Lori,Accommodation,391998,53024,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,338974,FALSE,High
+Sonya,Accommodation,360368,322598,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,37770,FALSE,High
+Luke,Food,322590,185569,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,137021,FALSE,High
+Keith,Utilities,82131,1865,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,80266,FALSE,High
+Leslie,Food,162217,67436,Rural,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,94781,FALSE,High
+Ashley,Food,209202,125295,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,83907,FALSE,High
+Sydney,Utilities,28317,20863,Rural,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,7454,FALSE,High
+Andrea,Accommodation,103161,30125,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,73036,FALSE,High
+Nicole,Accommodation,65077,39756,Urban,Afternoon,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,25321,FALSE,High
+Anthony,Accommodation,350275,12296,Urban,Morning,Mobile_money,Weekend,Parent,Youth,200K and above,Yes,337979,FALSE,High
+Michael,Transport,141192,122383,Rural,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,18809,FALSE,High
+Jennifer,Accommodation,429379,279780,Rural,Evening,card,NormalDay,Student,Elder,200K and above,Yes,149599,FALSE,High
+Kimberly,Subscriptions,456614,102328,Rural,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,354286,FALSE,High
+Carrie,Transport,326667,169561,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,157106,FALSE,High
+Gary,Utilities,81831,24634,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,57197,FALSE,High
+Jonathan,Transport,63604,54103,Urban,Evening,cash,Weekend,Business,Elder,Lessthan 200k,Yes,9501,FALSE,High
+Hannah,Groceries,320787,159326,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,161461,FALSE,High
+Ryan,Groceries,383771,343914,Urban,Afternoon,Mobile_money,Weekend,Business,Elder,200K and above,Yes,39857,FALSE,High
+Timothy,Utilities,74362,62360,Rural,Afternoon,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,12002,FALSE,High
+Brent,Subscriptions,241954,183931,Urban,Afternoon,card,NormalDay,Business,Youth,200K and above,Yes,58023,FALSE,High
+Matthew,Accommodation,78314,27116,Rural,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,51198,FALSE,High
+Jeremy,Utilities,17831,13970,Urban,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,3861,FALSE,High
+Gary,Subscriptions,202038,139751,Urban,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,62287,FALSE,High
+Paula,Groceries,164335,90216,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,74119,FALSE,High
+Ronald,Subscriptions,338234,153185,Urban,Morning,cash,Weekend,Business,Elder,200K and above,Yes,185049,FALSE,High
+Amy,Subscriptions,402865,72056,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,330809,FALSE,High
+Susan,Subscriptions,170795,163907,Urban,Afternoon,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,6888,FALSE,High
+Cynthia,Utilities,176303,7000,Urban,Evening,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,169303,FALSE,High
+David,Transport,388679,63837,Rural,Afternoon,card,NormalDay,Student,Elder,200K and above,Yes,324842,FALSE,High
+Trevor,Utilities,43585,27674,Urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,15911,FALSE,High
+Tina,Accommodation,79246,41572,Urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,37674,FALSE,High
+Oscar,Accommodation,136954,122373,Rural,Afternoon,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,14581,FALSE,High
+Kristen,Utilities,432076,131271,Urban,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,300805,FALSE,High
+Mary,Utilities,352285,345916,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,6369,FALSE,High
+Brian,Food,473278,268034,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,200K and above,Yes,205244,FALSE,High
+Angela,Groceries,231501,6861,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,224640,FALSE,High
+Michael,Transport,232453,222183,Rural,Morning,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,10270,FALSE,High
+Justin,Transport,102136,101874,Rural,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,262,TRUE,Low
+Amber,Utilities,84300,34242,Urban,Evening,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,50058,FALSE,High
+Michele,Food,255995,162819,Urban,Evening,cash,NormalDay,Student,Youth,200K and above,Yes,93176,FALSE,High
+Michael,Groceries,344312,202369,Urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,141943,FALSE,High
+Christopher,Transport,255375,34804,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,220571,FALSE,High
+Brenda,Food,164313,72796,Urban,Afternoon,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,91517,FALSE,High
+Veronica,Food,154874,12718,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,142156,FALSE,High
+David,Transport,73436,5830,Urban,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,67606,FALSE,High
+Robert,Utilities,77117,7559,Urban,Afternoon,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,69558,FALSE,High
+Charlene,Utilities,396346,138654,Urban,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,257692,FALSE,High
+Victor,Groceries,337525,237894,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,99631,FALSE,High
+Joshua,Food,126268,5929,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,120339,FALSE,High
+Jessica,Subscriptions,161388,30574,Urban,Evening,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,130814,FALSE,High
+Randall,Groceries,273837,89914,Urban,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,183923,FALSE,High
+Annette,Transport,129034,26617,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,102417,FALSE,High
+Colin,Utilities,73540,6306,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,67234,FALSE,High
+Carla,Groceries,137258,70003,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,67255,FALSE,High
+Jared,Food,111545,91586,Rural,Afternoon,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,19959,FALSE,High
+Wayne,Subscriptions,393104,384773,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,8331,FALSE,High
+Michael,Groceries,377076,39850,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,337226,FALSE,High
+Todd,Transport,357786,341207,Urban,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,16579,FALSE,High
+Michael,Transport,110732,106882,Urban,Afternoon,cash,Weekend,Student,Youth,Lessthan 200k,Yes,3850,FALSE,High
+Cassandra,Food,343413,180894,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,162519,FALSE,High
+James,Subscriptions,430313,402092,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,28221,FALSE,High
+Russell,Accommodation,105682,44426,Rural,Evening,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,61256,FALSE,High
+Brian,Transport,234190,85771,Rural,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,148419,FALSE,High
+Nancy,Subscriptions,40850,2243,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,38607,FALSE,High
+Paul,Groceries,428306,22286,Rural,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,406020,FALSE,High
+Debbie,Accommodation,140507,61771,Rural,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,78736,FALSE,High
+Sarah,Utilities,279427,210024,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,69403,FALSE,High
+Carl,Utilities,340220,115699,Rural,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,224521,FALSE,High
+Patrick,Subscriptions,24015,15019,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,8996,FALSE,High
+Brittany,Food,11510,6622,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,4888,FALSE,High
+Stephanie,Subscriptions,212082,147870,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,64212,FALSE,High
+Paul,Food,464548,257836,Urban,Morning,cash,Weekend,Business,Elder,200K and above,Yes,206712,FALSE,High
+Brent,Transport,254395,27216,Rural,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,227179,FALSE,High
+Joseph,Transport,106275,30960,Urban,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,75315,FALSE,High
+Sarah,Subscriptions,440072,327199,Urban,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,112873,FALSE,High
+Larry,Accommodation,289666,281895,Rural,Morning,card,NormalDay,Parent,Elder,200K and above,Yes,7771,FALSE,High
+Devin,Transport,83663,12302,Rural,Evening,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,71361,FALSE,High
+Karen,Accommodation,120297,39170,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,81127,FALSE,High
+Pamela,Groceries,222358,211995,Rural,Morning,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,10363,FALSE,High
+Douglas,Groceries,351702,344118,Urban,Afternoon,Mobile_money,Weekend,Employee,#NAME?,200K and above,Yes,7584,FALSE,High
+Nicole,Utilities,258051,236557,Rural,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,21494,FALSE,High
+James,Transport,152355,47088,Rural,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,105267,FALSE,High
+Juan,Accommodation,491559,52094,Urban,Evening,cash,NormalDay,Employee,Youth,200K and above,Yes,439465,FALSE,High
+Michael,Utilities,408366,403637,Urban,Morning,card,NormalDay,Business,Elder,200K and above,Yes,4729,FALSE,High
+Ivan,Accommodation,406851,73904,Rural,Afternoon,card,Weekend,Student,Elder,200K and above,Yes,332947,FALSE,High
+Anna,Food,367117,179683,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,187434,FALSE,High
+Caitlyn,Groceries,477490,172624,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,304866,FALSE,High
+Daniel,Utilities,105826,69256,Rural,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,36570,FALSE,High
+Andrea,Food,34154,33917,Urban,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,237,TRUE,Low
+Drew,Subscriptions,290049,147394,Urban,Afternoon,Mobile_money,Weekend,Business,Youth,200K and above,Yes,142655,FALSE,High
+Renee,Food,393913,341885,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,52028,FALSE,High
+Andrew,Groceries,252862,196898,Rural,Afternoon,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,55964,FALSE,High
+Wesley,Accommodation,336930,266936,Rural,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,69994,FALSE,High
+Ronald,Subscriptions,202514,86079,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,116435,FALSE,High
+Donald,Groceries,65375,37436,Rural,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,27939,FALSE,High
+Maxwell,Groceries,60185,41444,Urban,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,18741,FALSE,High
+Julie,Groceries,486688,449424,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,37264,FALSE,High
+Madison,Accommodation,31384,5567,Rural,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,25817,FALSE,High
+Tammy,Accommodation,400328,345801,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,54527,FALSE,High
+Anthony,Subscriptions,159698,87465,Urban,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,72233,FALSE,High
+Eric,Transport,219874,47710,Urban,Afternoon,Mobile_money,Weekend,Business,Elder,200K and above,Yes,172164,FALSE,High
+Robert,Groceries,391599,270364,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,121235,FALSE,High
+Christy,Groceries,490267,244121,Urban,Afternoon,card,NormalDay,Employee,Elder,200K and above,Yes,246146,FALSE,High
+Marissa,Groceries,159415,38676,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,120739,FALSE,High
+Catherine,Food,15181,12428,Urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,2753,FALSE,High
+Michael,Food,326640,14690,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,311950,FALSE,High
+Christopher,Accommodation,492316,3183,Urban,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,489133,FALSE,High
+Scott,Food,388292,8869,Rural,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,379423,FALSE,High
+Curtis,Accommodation,450096,176671,Urban,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,273425,FALSE,High
+Kevin,Accommodation,66356,46061,Urban,Evening,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,20295,FALSE,High
+Kelsey,Accommodation,363007,14557,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,348450,FALSE,High
+Jamie,Accommodation,353817,269283,Rural,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,84534,FALSE,High
+Brett,Accommodation,261433,260378,Rural,Afternoon,cash,Weekend,Student,Youth,200K and above,Yes,1055,FALSE,Medium
+Kyle,Groceries,27623,5421,Rural,Afternoon,card,Weekend,Student,Elder,Lessthan 200k,Yes,22202,FALSE,High
+Barry,Subscriptions,12606,11155,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,1451,FALSE,Medium
+Gail,Transport,284778,276835,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,7943,FALSE,High
+Elizabeth,Accommodation,317788,258183,Urban,Evening,cash,Weekend,Student,Youth,200K and above,Yes,59605,FALSE,High
+Cynthia,Transport,309537,231092,Rural,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,78445,FALSE,High
+Jose,Accommodation,173526,34763,Rural,Evening,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,138763,FALSE,High
+Kayla,Groceries,322868,244067,Urban,Morning,Mobile_money,Weekend,Business,Elder,200K and above,Yes,78801,FALSE,High
+John,Food,148519,63676,Urban,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,84843,FALSE,High
+William,Food,2625,2180,Urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,445,TRUE,Low
+Katherine,Subscriptions,415989,10864,Rural,Morning,Mobile_money,Weekend,Parent,Youth,200K and above,Yes,405125,FALSE,High
+Bryan,Utilities,220627,91526,Rural,Afternoon,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,129101,FALSE,High
+Gary,Groceries,254482,140897,Urban,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,113585,FALSE,High
+Angie,Utilities,287342,118532,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,168810,FALSE,High
+John,Transport,263359,53756,Rural,Afternoon,cash,Weekend,Parent,Elder,200K and above,Yes,209603,FALSE,High
+Mark,Groceries,235976,8147,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,227829,FALSE,High
+Frank,Food,133699,87376,Urban,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,46323,FALSE,High
+Patricia,Groceries,303482,17494,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,285988,FALSE,High
+Luis,Utilities,311899,221535,Urban,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,90364,FALSE,High
+Pamela,Utilities,37407,10741,Urban,Morning,card,NormalDay,Business,Elder,Lessthan 200k,Yes,26666,FALSE,High
+Daniel,Transport,197350,184791,Urban,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,12559,FALSE,High
+Daniel,Subscriptions,343109,290639,Urban,Morning,card,Weekend,Business,Youth,200K and above,Yes,52470,FALSE,High
+Sherri,Transport,54416,30126,Urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,24290,FALSE,High
+Lisa,Utilities,486008,166414,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,319594,FALSE,High
+James,Food,392051,327666,Rural,Morning,cash,Weekend,Student,Elder,200K and above,Yes,64385,FALSE,High
+Shelly,Utilities,106644,12980,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,93664,FALSE,High
+Keith,Subscriptions,381181,198245,Urban,Evening,cash,Weekend,Parent,Youth,200K and above,Yes,182936,FALSE,High
+Amy,Groceries,264307,114857,Urban,Afternoon,Mobile_money,Weekend,Student,Elder,200K and above,Yes,149450,FALSE,High
+Lauren,Groceries,159731,95818,Urban,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,63913,FALSE,High
+Amy,Transport,106506,25374,Urban,Afternoon,card,Weekend,Business,Elder,Lessthan 200k,Yes,81132,FALSE,High
+Jason,Accommodation,454248,280668,Rural,Morning,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,173580,FALSE,High
+Joshua,Utilities,337959,277631,Urban,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,60328,FALSE,High
+Brian,Subscriptions,98906,27116,Rural,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,71790,FALSE,High
+Kelli,Groceries,183718,44227,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,139491,FALSE,High
+Kirk,Food,499847,39602,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,460245,FALSE,High
+Joseph,Accommodation,192896,1891,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,191005,FALSE,High
+Brian,Subscriptions,57861,32841,Rural,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,25020,FALSE,High
+Nicholas,Food,25328,24344,Rural,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,984,FALSE,Low
+Matthew,Groceries,58192,11153,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,47039,FALSE,High
+Shelly,Food,304466,220164,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,84302,FALSE,High
+Mary,Groceries,262459,127258,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,135201,FALSE,High
+Roberta,Subscriptions,45398,33812,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,11586,FALSE,High
+Diane,Groceries,316305,82865,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,233440,FALSE,High
+Glenda,Transport,149027,16094,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,132933,FALSE,High
+Tanya,Groceries,231811,216606,Rural,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,15205,FALSE,High
+Regina,Transport,386345,102050,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,284295,FALSE,High
+Kenneth,Transport,197101,26051,Rural,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,171050,FALSE,High
+Frances,Utilities,390672,45058,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,345614,FALSE,High
+Larry,Groceries,347713,70357,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,277356,FALSE,High
+Michael,Food,132403,66646,Rural,Evening,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,65757,FALSE,High
+Diane,Subscriptions,254753,150534,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,104219,FALSE,High
+Linda,Groceries,452326,426834,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,25492,FALSE,High
+Matthew,Subscriptions,451302,286636,Rural,Afternoon,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,164666,FALSE,High
+Linda,Accommodation,357083,38220,Urban,Morning,cash,Weekend,Business,Youth,200K and above,Yes,318863,FALSE,High
+Christina,Utilities,277915,65398,Urban,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,212517,FALSE,High
+Roberto,Subscriptions,9214,7976,Urban,Morning,card,NormalDay,Business,Elder,Lessthan 200k,Yes,1238,FALSE,Medium
+William,Accommodation,337238,131751,Urban,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,205487,FALSE,High
+Christina,Accommodation,380477,164028,Urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,216449,FALSE,High
+Sharon,Utilities,215679,118044,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,97635,FALSE,High
+Melissa,Transport,208552,35278,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,173274,FALSE,High
+Jennifer,Groceries,347472,285569,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,61903,FALSE,High
+Jennifer,Subscriptions,391858,363423,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,28435,FALSE,High
+Richard,Food,220778,5865,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,214913,FALSE,High
+Michael,Food,103472,92489,Rural,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,10983,FALSE,High
+Kathryn,Subscriptions,115456,84314,Urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,31142,FALSE,High
+Adam,Food,415982,193843,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,222139,FALSE,High
+Angelica,Utilities,220752,96093,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,124659,FALSE,High
+Pamela,Food,202300,98546,Urban,Afternoon,Mobile_money,Weekend,Business,Elder,200K and above,Yes,103754,FALSE,High
+Denise,Utilities,117922,56881,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,61041,FALSE,High
+John,Transport,489649,1342,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,488307,FALSE,High
+Christopher,Food,333640,287797,Urban,Afternoon,cash,Weekend,Business,Elder,200K and above,Yes,45843,FALSE,High
+Kelly,Accommodation,152298,124569,Rural,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,27729,FALSE,High
+Andrea,Subscriptions,197583,145172,Urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,52411,FALSE,High
+Eric,Accommodation,223218,118419,Urban,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,104799,FALSE,High
+Ebony,Utilities,138895,120177,Urban,Afternoon,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,18718,FALSE,High
+Keith,Groceries,278861,55696,Urban,Afternoon,Mobile_money,Weekend,Student,Elder,200K and above,Yes,223165,FALSE,High
+Nicholas,Utilities,237294,91689,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,145605,FALSE,High
+Jessica,Food,313414,219536,Urban,Morning,cash,Weekend,Business,Youth,200K and above,Yes,93878,FALSE,High
+Alejandra,Transport,132847,108390,Urban,Morning,card,Weekend,Student,Elder,Lessthan 200k,Yes,24457,FALSE,High
+Jessica,Accommodation,78666,39658,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,39008,FALSE,High
+Robert,Food,373496,138726,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,234770,FALSE,High
+Mary,Accommodation,144043,117412,Urban,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,26631,FALSE,High
+Stephanie,Transport,247875,230613,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,17262,FALSE,High
+Jason,Subscriptions,24037,9057,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,14980,FALSE,High
+Alan,Transport,203572,134068,Rural,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,69504,FALSE,High
+Bobby,Food,115883,2817,Urban,Morning,cash,Weekend,Student,Elder,Lessthan 200k,Yes,113066,FALSE,High
+Misty,Accommodation,340532,303224,Rural,Morning,card,Weekend,Employee,Elder,200K and above,Yes,37308,FALSE,High
+Madison,Transport,491690,69003,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,422687,FALSE,High
+George,Transport,308025,127903,Urban,Morning,card,Weekend,Business,Youth,200K and above,Yes,180122,FALSE,High
+Robert,Groceries,398317,118277,Urban,Evening,Mobile_money,Weekend,Student,Youth,200K and above,Yes,280040,FALSE,High
+Nathan,Transport,327822,241871,Urban,Evening,cash,NormalDay,Student,Youth,200K and above,Yes,85951,FALSE,High
+John,Accommodation,7668,4165,Rural,Afternoon,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,3503,FALSE,High
+Melissa,Food,349848,273050,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,76798,FALSE,High
+Jose,Subscriptions,315154,180621,Urban,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,134533,FALSE,High
+Cathy,Accommodation,328432,40579,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,287853,FALSE,High
+Stephanie,Accommodation,44186,10919,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,33267,FALSE,High
+Christopher,Groceries,406089,115700,Urban,Evening,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,290389,FALSE,High
+Brandon,Subscriptions,360213,82911,Urban,Morning,cash,Weekend,Student,Elder,200K and above,Yes,277302,FALSE,High
+Natalie,Accommodation,60202,56360,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,3842,FALSE,High
+Jesus,Transport,283152,235900,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,47252,FALSE,High
+Thomas,Groceries,485190,309908,Urban,Afternoon,card,Weekend,Parent,Elder,200K and above,Yes,175282,FALSE,High
+Kyle,Utilities,314318,59478,Rural,Afternoon,card,NormalDay,Parent,Elder,200K and above,Yes,254840,FALSE,High
+Grant,Utilities,452783,137972,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,314811,FALSE,High
+Laura,Utilities,242898,140470,Rural,Evening,cash,NormalDay,Business,Youth,200K and above,Yes,102428,FALSE,High
+Larry,Subscriptions,180619,151738,Rural,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,28881,FALSE,High
+Michael,Utilities,120464,16850,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,103614,FALSE,High
+Luke,Accommodation,193515,125865,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,67650,FALSE,High
+Nicole,Subscriptions,203851,58038,Urban,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,145813,FALSE,High
+William,Transport,375160,103739,Rural,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,271421,FALSE,High
+Robin,Transport,240305,187820,Urban,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,52485,FALSE,High
+Ashley,Utilities,77603,8937,Urban,Afternoon,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,68666,FALSE,High
+Joshua,Transport,482995,332929,Urban,Afternoon,card,NormalDay,Business,Elder,200K and above,Yes,150066,FALSE,High
+Matthew,Transport,248826,103669,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,145157,FALSE,High
+Brittany,Subscriptions,348864,150193,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,198671,FALSE,High
+Patty,Transport,222892,60406,Urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,162486,FALSE,High
+Jennifer,Subscriptions,94557,78277,Rural,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,16280,FALSE,High
+Jennifer,Utilities,389955,167406,Rural,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,222549,FALSE,High
+Andrew,Transport,297946,88959,Urban,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,208987,FALSE,High
+Mary,Subscriptions,440980,282425,Urban,Evening,cash,NormalDay,Parent,Elder,200K and above,Yes,158555,FALSE,High
+Jennifer,Utilities,41774,2388,Urban,Morning,card,Weekend,Parent,Youth,Lessthan 200k,Yes,39386,FALSE,High
+Kayla,Subscriptions,235177,34684,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,200493,FALSE,High
+Robert,Groceries,268859,30420,Urban,Morning,cash,Weekend,Student,Elder,200K and above,Yes,238439,FALSE,High
+Cassie,Transport,87754,53828,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,33926,FALSE,High
+Spencer,Food,239002,135204,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,103798,FALSE,High
+Krista,Groceries,267258,178414,Urban,Morning,card,Weekend,Business,Youth,200K and above,Yes,88844,FALSE,High
+Gina,Utilities,419204,380512,Rural,Afternoon,cash,Weekend,Business,Elder,200K and above,Yes,38692,FALSE,High
+Raymond,Groceries,147368,28707,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,118661,FALSE,High
+Mary,Groceries,433356,190612,Rural,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,242744,FALSE,High
+Amy,Subscriptions,391739,163334,Urban,Afternoon,cash,Weekend,Business,Elder,200K and above,Yes,228405,FALSE,High
+Darren,Food,337159,121003,Urban,Afternoon,card,Weekend,Parent,Elder,200K and above,Yes,216156,FALSE,High
+Aaron,Transport,186355,49622,Urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,136733,FALSE,High
+Brad,Utilities,434697,226519,Urban,Morning,card,Weekend,Student,Youth,200K and above,Yes,208178,FALSE,High
+Jessica,Groceries,446521,234733,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,211788,FALSE,High
+William,Food,73326,40502,Urban,Evening,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,32824,FALSE,High
+Jonathan,Accommodation,455192,270123,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,185069,FALSE,High
+Kathleen,Subscriptions,247266,166189,Rural,Morning,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,81077,FALSE,High
+Ricky,Transport,166099,161919,Rural,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,4180,FALSE,High
+Aaron,Utilities,492787,53186,Rural,Afternoon,card,NormalDay,Employee,Elder,200K and above,Yes,439601,FALSE,High
+Nicole,Subscriptions,66731,29666,Rural,Morning,card,Weekend,Student,Elder,Lessthan 200k,Yes,37065,FALSE,High
+Jeffrey,Food,271342,188966,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,200K and above,Yes,82376,FALSE,High
+Benjamin,Accommodation,33239,20941,Rural,Evening,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,12298,FALSE,High
+Paul,Food,335918,250496,Rural,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,85422,FALSE,High
+Mary,Accommodation,227167,169734,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,57433,FALSE,High
+Robert,Food,63724,48771,Rural,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,14953,FALSE,High
+Natasha,Accommodation,363359,183987,Urban,Afternoon,Mobile_money,Weekend,Student,Elder,200K and above,Yes,179372,FALSE,High
+Margaret,Accommodation,72251,32057,Urban,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,40194,FALSE,High
+Brandon,Food,213271,23241,Rural,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,190030,FALSE,High
+William,Groceries,492301,99212,Rural,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,393089,FALSE,High
+Ashley,Transport,474637,334389,Urban,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,140248,FALSE,High
+Lisa,Groceries,363441,33549,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,329892,FALSE,High
+Joseph,Food,49545,20631,Urban,Afternoon,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,28914,FALSE,High
+Anthony,Groceries,429453,386737,Urban,Morning,cash,Weekend,Business,Elder,200K and above,Yes,42716,FALSE,High
+Mark,Groceries,408133,382050,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,26083,FALSE,High
+Steven,Transport,349964,195491,Urban,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,154473,FALSE,High
+Michelle,Accommodation,466738,39880,Urban,Evening,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,426858,FALSE,High
+Anne,Accommodation,362898,24286,Urban,Morning,card,NormalDay,Parent,Elder,200K and above,Yes,338612,FALSE,High
+Samantha,Transport,43763,9399,Rural,Morning,Mobile_money,Weekend,Business,Elder,Lessthan 200k,Yes,34364,FALSE,High
+Erin,Accommodation,254376,252220,Urban,Evening,cash,Weekend,Student,Youth,200K and above,Yes,2156,FALSE,High
+Lori,Transport,194908,145502,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,49406,FALSE,High
+Richard,Subscriptions,39904,34612,Rural,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,5292,FALSE,High
+Carl,Transport,468394,426415,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,41979,FALSE,High
+Pamela,Transport,233268,44609,Urban,Morning,card,Weekend,Employee,Elder,200K and above,Yes,188659,FALSE,High
+Michael,Utilities,213081,4713,Urban,Morning,cash,Weekend,Business,Youth,200K and above,Yes,208368,FALSE,High
+Joel,Food,354127,81799,Rural,Morning,cash,Weekend,Student,Youth,200K and above,Yes,272328,FALSE,High
+Andrew,Food,72470,2165,Rural,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,70305,FALSE,High
+William,Utilities,240513,142812,Urban,Afternoon,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,97701,FALSE,High
+Cynthia,Transport,354238,235807,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,118431,FALSE,High
+Kelly,Groceries,244528,73676,Rural,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,170852,FALSE,High
+Steve,Food,38934,16452,Rural,Morning,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,22482,FALSE,High
+Marilyn,Transport,450151,156429,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,293722,FALSE,High
+Jamie,Accommodation,276563,86793,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,189770,FALSE,High
+Michelle,Food,191785,83398,Rural,Morning,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,108387,FALSE,High
+Eric,Food,253021,190269,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,62752,FALSE,High
+Megan,Food,422458,350847,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,71611,FALSE,High
+Tracey,Groceries,221785,145187,Urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,76598,FALSE,High
+David,Utilities,184427,45234,Rural,Morning,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,139193,FALSE,High
+Brian,Food,142482,138741,Urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,3741,FALSE,High
+Kelly,Utilities,404691,69881,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,334810,FALSE,High
+Matthew,Transport,59992,37804,Rural,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,22188,FALSE,High
+Robert,Transport,407323,26952,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,380371,FALSE,High
+Robert,Food,169694,98490,Urban,Evening,cash,Weekend,Business,Youth,Lessthan 200k,Yes,71204,FALSE,High
+Justin,Groceries,238528,43467,Urban,Morning,card,NormalDay,Student,Elder,200K and above,Yes,195061,FALSE,High
+Brittany,Transport,269013,207296,Rural,Morning,card,NormalDay,Parent,Youth,200K and above,Yes,61717,FALSE,High
+Tina,Food,167889,88060,Rural,Afternoon,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,79829,FALSE,High
+Katherine,Groceries,232480,63338,Rural,Evening,cash,Weekend,Parent,Elder,200K and above,Yes,169142,FALSE,High
+Latoya,Accommodation,168553,160179,Urban,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,8374,FALSE,High
+Eric,Food,210469,205867,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,4602,FALSE,High
+Megan,Transport,112947,44619,Rural,Afternoon,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,68328,FALSE,High
+Rhonda,Subscriptions,358704,97288,Rural,Afternoon,cash,Weekend,Business,Elder,200K and above,Yes,261416,FALSE,High
+Robert,Accommodation,287739,91811,Rural,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,195928,FALSE,High
+Jonathan,Food,413249,404915,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,8334,FALSE,High
+Brian,Accommodation,15754,2875,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,12879,FALSE,High
+Carlos,Utilities,448790,356441,Urban,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,92349,FALSE,High
+Mario,Accommodation,386335,282780,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,103555,FALSE,High
+Rebecca,Groceries,257550,84366,Urban,Evening,cash,NormalDay,Student,Elder,200K and above,Yes,173184,FALSE,High
+Andrew,Transport,97275,78364,Rural,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,18911,FALSE,High
+Michael,Food,213565,12485,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,201080,FALSE,High
+Scott,Food,218015,213095,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,4920,FALSE,High
+Debra,Transport,44082,13951,Urban,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,30131,FALSE,High
+Cynthia,Transport,145762,66656,Rural,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,79106,FALSE,High
+Sharon,Groceries,275632,223937,Rural,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,51695,FALSE,High
+Gina,Subscriptions,237367,188872,Urban,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,48495,FALSE,High
+Michelle,Utilities,482974,224142,Rural,Afternoon,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,258832,FALSE,High
+Heather,Accommodation,277518,245131,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,32387,FALSE,High
+Mark,Utilities,67263,21561,Urban,Morning,card,Weekend,Business,Elder,Lessthan 200k,Yes,45702,FALSE,High
+Vanessa,Groceries,481964,18873,Urban,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,463091,FALSE,High
+Jerome,Subscriptions,269937,200440,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,69497,FALSE,High
+Ashley,Utilities,158313,136488,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,21825,FALSE,High
+Megan,Food,274552,129369,Rural,Morning,card,Weekend,Employee,Youth,200K and above,Yes,145183,FALSE,High
+Debbie,Subscriptions,243650,230393,Urban,Evening,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,13257,FALSE,High
+David,Transport,128335,58461,Urban,Evening,cash,Weekend,Student,Youth,Lessthan 200k,Yes,69874,FALSE,High
+David,Utilities,149385,116909,Urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,32476,FALSE,High
+Tina,Groceries,135985,68609,Rural,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,67376,FALSE,High
+Mikayla,Transport,434151,13066,Rural,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,421085,FALSE,High
+Stephanie,Utilities,382615,77950,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,304665,FALSE,High
+Jerry,Food,69839,66713,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,3126,FALSE,High
+Steven,Accommodation,455176,276588,Urban,Morning,card,NormalDay,Parent,Elder,200K and above,Yes,178588,FALSE,High
+Brendan,Subscriptions,409721,387956,Rural,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,21765,FALSE,High
+Carolyn,Utilities,417602,17512,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,400090,FALSE,High
+Jessica,Food,471062,286088,Rural,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,184974,FALSE,High
+Stephen,Food,269365,107519,Rural,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,161846,FALSE,High
+Joshua,Utilities,62193,7797,Rural,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,54396,FALSE,High
+Lindsey,Food,484978,194697,Urban,Evening,cash,NormalDay,Student,Elder,200K and above,Yes,290281,FALSE,High
+Lisa,Transport,393948,231132,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,162816,FALSE,High
+Kelly,Accommodation,284860,63467,Rural,Evening,cash,NormalDay,Parent,Youth,200K and above,Yes,221393,FALSE,High
+Christopher,Groceries,382033,342356,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,39677,FALSE,High
+Joseph,Subscriptions,282658,2482,Urban,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,280176,FALSE,High
+Linda,Food,82834,30894,Urban,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,51940,FALSE,High
+Sherri,Groceries,424260,46331,Urban,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,377929,FALSE,High
+Sherry,Transport,215238,2655,Urban,Morning,card,NormalDay,Employee,Youth,200K and above,Yes,212583,FALSE,High
+John,Utilities,387344,236431,Rural,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,150913,FALSE,High
+James,Utilities,237839,179217,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,58622,FALSE,High
+Amy,Food,317616,115816,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,201800,FALSE,High
+Ethan,Groceries,449328,2405,Urban,Evening,cash,Weekend,Business,Elder,200K and above,Yes,446923,FALSE,High
+Daniel,Utilities,44487,25893,Rural,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,18594,FALSE,High
+Brittany,Groceries,457492,408682,Urban,Evening,cash,Weekend,Employee,Elder,200K and above,Yes,48810,FALSE,High
+Courtney,Food,266849,104672,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,162177,FALSE,High
+Teresa,Accommodation,476406,56274,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,420132,FALSE,High
+Gregory,Transport,264315,46225,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,218090,FALSE,High
+Sara,Accommodation,303604,824,Urban,Morning,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,302780,FALSE,High
+Cindy,Accommodation,15853,12403,Rural,Evening,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,3450,FALSE,High
+Donna,Transport,304984,10434,Urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,294550,FALSE,High
+Kelly,Groceries,154225,139012,Urban,Morning,cash,Weekend,Student,Elder,Lessthan 200k,Yes,15213,FALSE,High
+Michelle,Subscriptions,22762,7166,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,15596,FALSE,High
+Mark,Utilities,207381,159346,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,48035,FALSE,High
+Anne,Food,104367,49503,Urban,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,54864,FALSE,High
+Tyler,Transport,38906,5654,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,33252,FALSE,High
+Chad,Groceries,387083,315509,Rural,Evening,cash,NormalDay,Parent,Elder,200K and above,Yes,71574,FALSE,High
+Kelsey,Utilities,148074,37682,Rural,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,110392,FALSE,High
+Crystal,Groceries,436096,1495,Rural,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,434601,FALSE,High
+Karen,Accommodation,244658,229275,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,15383,FALSE,High
+Hannah,Food,460986,270683,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,190303,FALSE,High
+Megan,Accommodation,465042,253675,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,211367,FALSE,High
+John,Accommodation,435502,171686,Urban,Afternoon,Mobile_money,Weekend,Parent,Youth,200K and above,Yes,263816,FALSE,High
+Tracey,Groceries,197966,147359,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,50607,FALSE,High
+Summer,Accommodation,227025,127041,Rural,Evening,cash,Weekend,Student,Elder,200K and above,Yes,99984,FALSE,High
+Michelle,Groceries,144382,26679,Rural,Afternoon,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,117703,FALSE,High
+Andrew,Transport,241172,111169,Rural,Morning,card,NormalDay,Student,Youth,200K and above,Yes,130003,FALSE,High
+Dana,Groceries,416481,211996,Urban,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,204485,FALSE,High
+John,Accommodation,20874,689,Urban,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,20185,FALSE,High
+Jordan,Subscriptions,123976,116744,Rural,Afternoon,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,7232,FALSE,High
+Christopher,Groceries,326052,195409,Rural,Afternoon,Mobile_money,Weekend,Business,Youth,200K and above,Yes,130643,FALSE,High
+Kristin,Food,299951,44562,Rural,Morning,card,Weekend,Parent,Elder,200K and above,Yes,255389,FALSE,High
+Barry,Accommodation,71028,18764,Rural,Afternoon,card,NormalDay,Business,Youth,Lessthan 200k,Yes,52264,FALSE,High
+David,Groceries,188272,88678,Urban,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,99594,FALSE,High
+Jennifer,Food,16579,10001,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,6578,FALSE,High
+Maxwell,Food,491909,379784,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,112125,FALSE,High
+Emily,Subscriptions,456715,237246,Rural,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,219469,FALSE,High
+Mark,Food,70334,4230,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,66104,FALSE,High
+Jeffrey,Transport,118915,49953,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,68962,FALSE,High
+Crystal,Subscriptions,99452,39525,Urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,59927,FALSE,High
+Meghan,Food,410317,124669,Urban,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,285648,FALSE,High
+Johnny,Utilities,471271,306648,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,164623,FALSE,High
+Rebecca,Food,325017,15388,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,309629,FALSE,High
+Sarah,Subscriptions,391252,310542,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,80710,FALSE,High
+Judith,Food,165536,138047,Urban,Afternoon,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,27489,FALSE,High
+Amy,Accommodation,183879,51472,Rural,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,132407,FALSE,High
+Benjamin,Accommodation,31858,24297,Urban,Evening,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,7561,FALSE,High
+Brandon,Groceries,102704,46640,Rural,Afternoon,Mobile_money,Weekend,Student,Youth,Lessthan 200k,Yes,56064,FALSE,High
+Chad,Utilities,13218,4319,Urban,Morning,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,8899,FALSE,High
+Martin,Food,206639,203053,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,3586,FALSE,High
+Jeremy,Subscriptions,147166,140762,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,6404,FALSE,High
+Laurie,Accommodation,280749,181293,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,99456,FALSE,High
+Tina,Groceries,109129,4131,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,104998,FALSE,High
+Claudia,Groceries,299996,180969,Rural,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,119027,FALSE,High
+Dawn,Groceries,169640,20228,Urban,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,149412,FALSE,High
+Robin,Transport,50319,13988,Urban,Evening,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,36331,FALSE,High
+Benjamin,Food,328979,9455,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,319524,FALSE,High
+Tracy,Food,205059,150379,Rural,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,54680,FALSE,High
+Eric,Food,135952,9809,Urban,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,126143,FALSE,High
+Michael,Utilities,454417,61629,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,392788,FALSE,High
+Christopher,Transport,71448,33590,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,37858,FALSE,High
+Jessica,Subscriptions,178876,37528,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,141348,FALSE,High
+Richard,Groceries,252640,215253,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,37387,FALSE,High
+Andrew,Transport,315778,101148,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,214630,FALSE,High
+Joshua,Food,126307,14499,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,111808,FALSE,High
+William,Utilities,108454,56146,Urban,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,52308,FALSE,High
+Robert,Utilities,310823,213157,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,97666,FALSE,High
+Robert,Subscriptions,286081,46497,Rural,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,239584,FALSE,High
+Victor,Transport,471691,129703,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,200K and above,Yes,341988,FALSE,High
+Daniel,Subscriptions,50364,39380,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,10984,FALSE,High
+Rhonda,Accommodation,4198,4119,Urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,79,TRUE,Low
+Aaron,Utilities,36913,19786,Urban,Evening,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,17127,FALSE,High
+John,Transport,177845,159096,Urban,Afternoon,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,18749,FALSE,High
+Rachel,Groceries,383384,155485,Rural,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,227899,FALSE,High
+Ethan,Food,344985,166251,Rural,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,178734,FALSE,High
+Michael,Accommodation,22885,7142,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,15743,FALSE,High
+Amy,Accommodation,348840,57327,Rural,Evening,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,291513,FALSE,High
+Marcus,Transport,365863,121797,Urban,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,244066,FALSE,High
+Pamela,Transport,338598,156086,Rural,Morning,Mobile_money,Weekend,Business,Youth,200K and above,Yes,182512,FALSE,High
+Kevin,Transport,175115,2832,Urban,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,172283,FALSE,High
+Juan,Subscriptions,279404,268465,Rural,Evening,cash,NormalDay,Student,Youth,200K and above,Yes,10939,FALSE,High
+Hannah,Subscriptions,377925,230672,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,147253,FALSE,High
+Ebony,Transport,289653,196161,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,93492,FALSE,High
+Matthew,Accommodation,430640,79129,Rural,Evening,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,351511,FALSE,High
+Steven,Groceries,261698,206574,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,55124,FALSE,High
+Jennifer,Groceries,215827,163366,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,52461,FALSE,High
+Mary,Groceries,403781,165689,Urban,Morning,card,Weekend,Parent,Youth,200K and above,Yes,238092,FALSE,High
+Nicole,Utilities,339072,289826,Rural,Evening,cash,NormalDay,Student,Elder,200K and above,Yes,49246,FALSE,High
+Amber,Groceries,383667,127697,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,255970,FALSE,High
+Dustin,Subscriptions,413643,339991,Urban,Afternoon,card,Weekend,Business,Youth,200K and above,Yes,73652,FALSE,High
+Christian,Food,233528,170299,Rural,Afternoon,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,63229,FALSE,High
+Brian,Groceries,133725,9094,Rural,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,124631,FALSE,High
+Adam,Transport,428418,111378,Rural,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,317040,FALSE,High
+Mary,Transport,221646,164928,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,56718,FALSE,High
+Dennis,Food,176393,104981,Urban,Afternoon,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,71412,FALSE,High
+Elizabeth,Accommodation,47538,39336,Urban,Afternoon,card,Weekend,Student,Elder,Lessthan 200k,Yes,8202,FALSE,High
+Denise,Accommodation,70272,38890,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,31382,FALSE,High
+Jordan,Groceries,167925,10464,Rural,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,157461,FALSE,High
+Jon,Accommodation,473693,298922,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,174771,FALSE,High
+Sarah,Subscriptions,308089,233817,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,74272,FALSE,High
+Daniel,Accommodation,114792,24257,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,90535,FALSE,High
+Catherine,Transport,327064,50390,Urban,Evening,card,NormalDay,Parent,Youth,200K and above,Yes,276674,FALSE,High
+Patricia,Food,477399,23432,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,453967,FALSE,High
+Kristen,Groceries,335837,173895,Urban,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,161942,FALSE,High
+Autumn,Transport,205178,57947,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,147231,FALSE,High
+William,Accommodation,380875,222648,Rural,Afternoon,card,Weekend,Business,Youth,200K and above,Yes,158227,FALSE,High
+Andre,Accommodation,384357,76511,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,307846,FALSE,High
+Brandi,Utilities,156372,34952,Urban,Afternoon,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,121420,FALSE,High
+Penny,Accommodation,167958,163983,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,3975,FALSE,High
+Daniel,Transport,465236,57022,Rural,Afternoon,card,Weekend,Student,Youth,200K and above,Yes,408214,FALSE,High
+Vanessa,Transport,103154,76727,Urban,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,26427,FALSE,High
+Joshua,Utilities,327766,60207,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,267559,FALSE,High
+Daniel,Transport,43215,10766,Rural,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,32449,FALSE,High
+Renee,Groceries,416834,364850,Urban,Afternoon,card,NormalDay,Employee,Youth,200K and above,Yes,51984,FALSE,High
+Richard,Transport,491135,158679,Rural,Morning,card,NormalDay,Parent,Elder,200K and above,Yes,332456,FALSE,High
+Austin,Utilities,495279,468825,Rural,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,26454,FALSE,High
+Melinda,Subscriptions,41238,9260,Urban,Morning,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,31978,FALSE,High
+Tara,Utilities,37960,18611,Urban,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,19349,FALSE,High
+Brittany,Subscriptions,401231,10714,Urban,Evening,cash,NormalDay,Employee,Youth,200K and above,Yes,390517,FALSE,High
+Adrienne,Utilities,312882,172516,Rural,Afternoon,card,NormalDay,Student,Elder,200K and above,Yes,140366,FALSE,High
+Brandy,Transport,432329,130252,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,302077,FALSE,High
+Catherine,Transport,75875,51766,Urban,Morning,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,24109,FALSE,High
+John,Accommodation,302941,286458,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,16483,FALSE,High
+Joseph,Food,229119,193364,Urban,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,35755,FALSE,High
+Sean,Accommodation,110687,110624,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,63,TRUE,Low
+Nathan,Transport,21896,16880,Rural,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,5016,FALSE,High
+Kevin,Transport,224257,63185,Urban,Morning,card,NormalDay,Employee,Youth,200K and above,Yes,161072,FALSE,High
+Rebecca,Food,46963,44719,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,2244,FALSE,High
+Thomas,Accommodation,103350,25995,Rural,Evening,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,77355,FALSE,High
+Eric,Groceries,313029,124302,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,188727,FALSE,High
+Peter,Transport,230822,186781,Urban,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,44041,FALSE,High
+Elizabeth,Transport,169070,126629,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,42441,FALSE,High
+Leah,Transport,461961,284153,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,177808,FALSE,High
+Larry,Accommodation,437236,121799,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,315437,FALSE,High
+Maria,Utilities,89408,57966,Urban,Afternoon,card,Weekend,Business,Elder,Lessthan 200k,Yes,31442,FALSE,High
+George,Food,206984,115308,Urban,Morning,cash,Weekend,Student,Elder,200K and above,Yes,91676,FALSE,High
+Ronald,Accommodation,243154,49747,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,193407,FALSE,High
+William,Transport,270337,217130,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,53207,FALSE,High
+Michael,Utilities,469339,161291,Rural,Morning,card,Weekend,Parent,Elder,200K and above,Yes,308048,FALSE,High
+Brian,Accommodation,326425,73501,Urban,Afternoon,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,252924,FALSE,High
+Tyler,Food,168763,68904,Urban,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,99859,FALSE,High
+Ariana,Transport,11613,6344,Rural,Evening,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,5269,FALSE,High
+Pamela,Transport,321854,236068,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,85786,FALSE,High
+Oscar,Utilities,165851,123188,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,42663,FALSE,High
+Mitchell,Food,122412,118389,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,4023,FALSE,High
+Daniel,Accommodation,118772,17870,Urban,Morning,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,100902,FALSE,High
+Katrina,Transport,253825,150968,Urban,Morning,cash,NormalDay,Business,Youth,200K and above,Yes,102857,FALSE,High
+Christopher,Food,443288,232061,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,211227,FALSE,High
+Karen,Groceries,443324,175744,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,267580,FALSE,High
+Meghan,Groceries,7108,5788,Rural,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,1320,FALSE,Medium
+Emma,Groceries,228973,180543,Rural,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,48430,FALSE,High
+Steven,Subscriptions,38999,20112,Rural,Morning,Mobile_money,Weekend,Employee,Youth,Lessthan 200k,Yes,18887,FALSE,High
+Aaron,Utilities,102866,22074,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,80792,FALSE,High
+James,Transport,159039,138962,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,20077,FALSE,High
+Jennifer,Accommodation,83803,74952,Urban,Evening,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,8851,FALSE,High
+Andrea,Food,217135,212442,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,4693,FALSE,High
+Adam,Accommodation,320757,251956,Rural,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,68801,FALSE,High
+Donald,Groceries,288182,12575,Urban,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,275607,FALSE,High
+David,Transport,210605,148709,Urban,Afternoon,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,61896,FALSE,High
+Logan,Transport,286216,199029,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,87187,FALSE,High
+Sarah,Transport,416124,260321,Rural,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,155803,FALSE,High
+Kristina,Accommodation,192714,88528,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,104186,FALSE,High
+Maria,Food,241638,196907,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,44731,FALSE,High
+Elizabeth,Food,284062,101922,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,182140,FALSE,High
+Alexis,Utilities,244346,784,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,243562,FALSE,High
+Michael,Utilities,66896,16168,Rural,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,50728,FALSE,High
+Andrew,Accommodation,177745,30714,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,147031,FALSE,High
+Ashley,Groceries,141772,80825,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,60947,FALSE,High
+Christine,Utilities,131078,67092,Urban,Afternoon,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,63986,FALSE,High
+Kathleen,Subscriptions,405124,207079,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,198045,FALSE,High
+Janet,Utilities,309458,221573,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,87885,FALSE,High
+Peter,Groceries,276568,196474,Urban,Evening,cash,Weekend,Business,Elder,200K and above,Yes,80094,FALSE,High
+Carla,Utilities,200554,145674,Urban,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,54880,FALSE,High
+Nathaniel,Transport,31257,1692,Urban,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,29565,FALSE,High
+Joyce,Transport,409347,392218,Urban,Evening,cash,Weekend,Employee,Elder,200K and above,Yes,17129,FALSE,High
+Ashley,Utilities,464964,4466,Urban,Morning,cash,Weekend,Business,Elder,200K and above,Yes,460498,FALSE,High
+Kelly,Subscriptions,184608,134589,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,50019,FALSE,High
+Daniel,Groceries,32854,18214,Urban,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,14640,FALSE,High
+Peter,Groceries,69651,65712,Urban,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,3939,FALSE,High
+Robert,Groceries,73535,24120,Urban,Evening,card,Weekend,Student,Youth,Lessthan 200k,Yes,49415,FALSE,High
+Daniel,Transport,182323,131365,Urban,Morning,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,50958,FALSE,High
+Laura,Food,84922,36654,Urban,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,48268,FALSE,High
+Mike,Food,218422,62285,Urban,Evening,cash,NormalDay,Parent,Elder,200K and above,Yes,156137,FALSE,High
+Gina,Subscriptions,129353,20521,Urban,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,108832,FALSE,High
+Courtney,Accommodation,215385,202063,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,13322,FALSE,High
+Christopher,Accommodation,232856,47930,Urban,Afternoon,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,184926,FALSE,High
+Mary,Subscriptions,369799,136973,Rural,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,232826,FALSE,High
+Jon,Food,77784,16047,Urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,61737,FALSE,High
+Mark,Transport,387391,296432,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,90959,FALSE,High
+Allison,Subscriptions,93145,8362,Urban,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,84783,FALSE,High
+Blake,Subscriptions,156075,135083,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,20992,FALSE,High
+Mason,Groceries,161193,42910,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,118283,FALSE,High
+Andrew,Subscriptions,333067,65153,Urban,Morning,cash,Weekend,Student,Elder,200K and above,Yes,267914,FALSE,High
+Angela,Groceries,298677,216664,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,82013,FALSE,High
+Gloria,Groceries,14022,3960,Urban,Morning,cash,Weekend,Student,Elder,Lessthan 200k,Yes,10062,FALSE,High
+Chelsea,Subscriptions,196745,20145,Rural,Evening,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,176600,FALSE,High
+James,Utilities,106335,85995,Urban,Morning,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,20340,FALSE,High
+Judith,Utilities,109706,65401,Rural,Afternoon,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,44305,FALSE,High
+Glenn,Subscriptions,92251,68869,Urban,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,23382,FALSE,High
+Christopher,Subscriptions,56413,31842,Urban,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,24571,FALSE,High
+Brandon,Utilities,25268,2477,Rural,Afternoon,card,Weekend,Business,Elder,Lessthan 200k,Yes,22791,FALSE,High
+Edward,Food,70657,66664,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,3993,FALSE,High
+Danielle,Food,409030,276574,Urban,Evening,card,NormalDay,Employee,Youth,200K and above,Yes,132456,FALSE,High
+Michael,Transport,131619,72912,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,58707,FALSE,High
+Miguel,Groceries,270444,98225,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,172219,FALSE,High
+Jose,Food,34426,15523,Urban,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,18903,FALSE,High
+Erika,Subscriptions,381144,209737,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,171407,FALSE,High
+Chad,Transport,222094,161302,Rural,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,60792,FALSE,High
+Joshua,Groceries,336700,32096,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,304604,FALSE,High
+Janice,Food,166165,110547,Urban,Evening,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,55618,FALSE,High
+Karen,Groceries,488598,436387,Rural,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,52211,FALSE,High
+Travis,Groceries,128197,58684,Rural,Morning,card,Weekend,Employee,Elder,Lessthan 200k,Yes,69513,FALSE,High
+Melinda,Groceries,10221,9188,Urban,Evening,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,1033,FALSE,Medium
+Cory,Transport,242307,188313,Rural,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,53994,FALSE,High
+Lisa,Groceries,264003,155613,Urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,108390,FALSE,High
+Scott,Accommodation,431366,388105,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,43261,FALSE,High
+Michael,Groceries,427339,249461,Rural,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,177878,FALSE,High
+Rhonda,Groceries,361778,299762,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,62016,FALSE,High
+Gary,Food,60317,2871,Urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,57446,FALSE,High
+Christopher,Groceries,180646,142994,Rural,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,37652,FALSE,High
+Rebecca,Accommodation,194267,97758,Rural,Evening,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,96509,FALSE,High
+Dean,Utilities,125033,69582,Urban,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,55451,FALSE,High
+Suzanne,Accommodation,186354,80865,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,105489,FALSE,High
+Lauren,Subscriptions,119780,10779,Urban,Morning,Mobile_money,Weekend,Employee,Elder,Lessthan 200k,Yes,109001,FALSE,High
+Katelyn,Utilities,261306,252852,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,8454,FALSE,High
+Kristina,Utilities,132689,28135,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,104554,FALSE,High
+Kenneth,Food,8021,7188,Rural,Afternoon,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,833,FALSE,Low
+John,Subscriptions,9768,6983,Urban,Evening,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,2785,FALSE,High
+Annette,Utilities,253124,161792,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,91332,FALSE,High
+Michael,Transport,239682,87792,Rural,Morning,card,Weekend,Student,Elder,200K and above,Yes,151890,FALSE,High
+Kevin,Subscriptions,95088,13709,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,81379,FALSE,High
+James,Accommodation,455473,324360,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,131113,FALSE,High
+Melissa,Utilities,1042,801,Rural,Evening,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,241,TRUE,Low
+Penny,Transport,294705,132366,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,162339,FALSE,High
+Gordon,Accommodation,357155,144846,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,212309,FALSE,High
+Robert,Utilities,254654,142050,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,112604,FALSE,High
+Jamie,Utilities,105507,4617,Urban,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,100890,FALSE,High
+David,Subscriptions,296538,256489,Rural,Morning,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,40049,FALSE,High
+Matthew,Groceries,459069,322090,Urban,Morning,cash,Weekend,Business,Youth,200K and above,Yes,136979,FALSE,High
+Abigail,Transport,334043,68057,Urban,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,265986,FALSE,High
+Glenda,Accommodation,90114,51462,Rural,Evening,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,38652,FALSE,High
+James,Utilities,488171,348063,Urban,Morning,card,Weekend,Business,Elder,200K and above,Yes,140108,FALSE,High
+Anthony,Subscriptions,174203,4713,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,169490,FALSE,High
+Nicholas,Groceries,191982,998,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,190984,FALSE,High
+Brittany,Accommodation,245182,225671,Rural,Evening,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,19511,FALSE,High
+Phillip,Utilities,466985,367076,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,99909,FALSE,High
+Kathleen,Groceries,94593,88014,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,6579,FALSE,High
+Desiree,Groceries,208620,199983,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,8637,FALSE,High
+David,Transport,234322,130397,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,103925,FALSE,High
+William,Groceries,94173,61102,Urban,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,33071,FALSE,High
+Barbara,Food,43346,14784,Rural,Morning,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,28562,FALSE,High
+James,Transport,51322,20845,Urban,Afternoon,cash,Weekend,Student,Youth,Lessthan 200k,Yes,30477,FALSE,High
+Maureen,Accommodation,210096,34428,Rural,Afternoon,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,175668,FALSE,High
+Aaron,Utilities,478645,78036,Rural,Afternoon,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,400609,FALSE,High
+Victoria,Utilities,240492,65448,Urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,175044,FALSE,High
+Kaitlyn,Accommodation,469966,393227,Urban,Evening,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,76739,FALSE,High
+Charles,Utilities,151557,107222,Rural,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,44335,FALSE,High
+Melanie,Accommodation,90509,85315,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,5194,FALSE,High
+Cassandra,Transport,146647,135267,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,11380,FALSE,High
+Amanda,Transport,307389,75464,Urban,Evening,cash,NormalDay,Employee,Elder,200K and above,Yes,231925,FALSE,High
+Jonathan,Utilities,317279,17828,Urban,Evening,cash,Weekend,Employee,Youth,200K and above,Yes,299451,FALSE,High
+Richard,Utilities,164201,55510,Urban,Evening,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,108691,FALSE,High
+Terri,Food,170102,12675,Urban,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,157427,FALSE,High
+Joseph,Accommodation,87397,83900,Urban,Afternoon,card,Weekend,Employee,Youth,Lessthan 200k,Yes,3497,FALSE,High
+Caitlin,Transport,462767,114269,Urban,Evening,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,348498,FALSE,High
+Kristen,Groceries,326588,187124,Rural,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,139464,FALSE,High
+Theresa,Accommodation,160886,66190,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,94696,FALSE,High
+Jose,Groceries,464030,406926,Urban,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,57104,FALSE,High
+Christine,Food,402955,32688,Rural,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,370267,FALSE,High
+Ethan,Food,114307,103818,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,10489,FALSE,High
+Richard,Groceries,215453,41339,Rural,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,174114,FALSE,High
+Nicholas,Transport,20208,7393,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,12815,FALSE,High
+Kenneth,Groceries,308450,66414,Urban,Evening,cash,Weekend,Student,Elder,200K and above,Yes,242036,FALSE,High
+Erika,Transport,443718,167208,Urban,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,276510,FALSE,High
+Wendy,Groceries,445241,135669,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,309572,FALSE,High
+Matthew,Groceries,259056,249141,Rural,Morning,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,9915,FALSE,High
+Christian,Transport,354202,131630,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,222572,FALSE,High
+Michele,Utilities,281229,8454,Urban,Morning,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,272775,FALSE,High
+Troy,Utilities,400377,188825,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,211552,FALSE,High
+Melissa,Subscriptions,176229,90600,Urban,Morning,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,85629,FALSE,High
+Joshua,Subscriptions,315238,36532,Rural,Morning,cash,Weekend,Student,Elder,200K and above,Yes,278706,FALSE,High
+Vincent,Subscriptions,324265,2511,Rural,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,321754,FALSE,High
+Jeffery,Utilities,16836,650,Urban,Evening,cash,Weekend,Student,Elder,Lessthan 200k,Yes,16186,FALSE,High
+Tracy,Utilities,190274,86576,Rural,Afternoon,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,103698,FALSE,High
+Jonathan,Utilities,400264,8041,Rural,Afternoon,card,NormalDay,Employee,Elder,200K and above,Yes,392223,FALSE,High
+Hailey,Subscriptions,86739,26925,Urban,Afternoon,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,59814,FALSE,High
+Patricia,Food,27527,23397,Rural,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,4130,FALSE,High
+Logan,Groceries,330843,193081,Urban,Afternoon,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,137762,FALSE,High
+Kristi,Accommodation,54251,17094,Urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,37157,FALSE,High
+Brianna,Food,327164,173415,Urban,Evening,cash,NormalDay,Parent,Youth,200K and above,Yes,153749,FALSE,High
+Mary,Accommodation,2782,2411,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,371,TRUE,Low
+Shari,Groceries,466142,315372,Rural,Evening,cash,NormalDay,Parent,Youth,200K and above,Yes,150770,FALSE,High
+David,Accommodation,168420,81759,Urban,Morning,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,86661,FALSE,High
+David,Transport,257980,250930,Urban,Evening,cash,NormalDay,Student,Youth,200K and above,Yes,7050,FALSE,High
+Sarah,Utilities,345160,23240,Urban,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,321920,FALSE,High
+Christopher,Subscriptions,483976,290437,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,193539,FALSE,High
+Derrick,Subscriptions,212080,129426,Urban,Morning,cash,Weekend,Business,Youth,200K and above,Yes,82654,FALSE,High
+Cameron,Subscriptions,303331,231001,Urban,Evening,card,Weekend,Parent,Youth,200K and above,Yes,72330,FALSE,High
+Renee,Subscriptions,151211,117795,Urban,Morning,card,Weekend,Parent,Elder,Lessthan 200k,Yes,33416,FALSE,High
+Cory,Accommodation,30270,13900,Urban,Afternoon,card,Weekend,Parent,Youth,Lessthan 200k,Yes,16370,FALSE,High
+Hannah,Groceries,17468,14825,Urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,2643,FALSE,High
+Michael,Transport,178907,38922,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,139985,FALSE,High
+Maxwell,Utilities,205126,66169,Rural,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,138957,FALSE,High
+Robin,Subscriptions,422517,179206,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,243311,FALSE,High
+Jessica,Subscriptions,113865,22855,Rural,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,91010,FALSE,High
+Audrey,Accommodation,130998,128243,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,2755,FALSE,High
+Ryan,Food,413907,356134,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,57773,FALSE,High
+Susan,Transport,240314,167018,Rural,Evening,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,73296,FALSE,High
+Lisa,Groceries,424121,304754,Urban,Morning,Mobile_money,Weekend,Business,Elder,200K and above,Yes,119367,FALSE,High
+Ronald,Subscriptions,220391,156960,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,63431,FALSE,High
+Damon,Subscriptions,32286,10485,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,21801,FALSE,High
+Jennifer,Food,219655,59441,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,160214,FALSE,High
+Kayla,Utilities,498078,176494,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,321584,FALSE,High
+Brad,Utilities,105369,1864,Urban,Morning,Mobile_money,Weekend,Parent,Elder,Lessthan 200k,Yes,103505,FALSE,High
+Sydney,Food,471141,364783,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,106358,FALSE,High
+Michael,Accommodation,97477,69743,Urban,Afternoon,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,27734,FALSE,High
+Connie,Food,329121,295766,Urban,Morning,card,Weekend,Employee,Elder,200K and above,Yes,33355,FALSE,High
+Ashley,Accommodation,61823,60940,Rural,Evening,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,883,FALSE,Low
+Douglas,Groceries,252170,31737,Rural,Morning,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,220433,FALSE,High
+Rebecca,Utilities,377694,14636,Urban,Evening,cash,NormalDay,Employee,Elder,200K and above,Yes,363058,FALSE,High
+Victoria,Transport,153986,121050,Rural,Afternoon,Mobile_money,NormalDay,Business,Elder,Lessthan 200k,Yes,32936,FALSE,High
+David,Transport,219000,178068,Urban,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,40932,FALSE,High
+Briana,Subscriptions,441045,306709,Rural,Morning,card,NormalDay,Student,Elder,200K and above,Yes,134336,FALSE,High
+Danielle,Accommodation,41555,4954,Urban,Evening,cash,Weekend,Student,Elder,Lessthan 200k,Yes,36601,FALSE,High
+Jacqueline,Subscriptions,213033,64430,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,148603,FALSE,High
+Whitney,Accommodation,97357,87016,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,10341,FALSE,High
+Lindsay,Groceries,290378,174235,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,116143,FALSE,High
+David,Utilities,139577,13378,Urban,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,126199,FALSE,High
+Donald,Utilities,435765,40706,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,395059,FALSE,High
+Nicole,Transport,27144,24003,Urban,Afternoon,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,3141,FALSE,High
+Johnny,Transport,415107,98973,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,316134,FALSE,High
+Andrew,Transport,211775,177552,Urban,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,34223,FALSE,High
+Tracey,Food,495754,169473,Rural,Morning,cash,Weekend,Business,Youth,200K and above,Yes,326281,FALSE,High
+Dawn,Utilities,466877,387507,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,79370,FALSE,High
+Jessica,Subscriptions,11907,9652,Urban,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,2255,FALSE,High
+Alicia,Accommodation,498796,104928,Urban,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,393868,FALSE,High
+Donna,Accommodation,301570,83367,Rural,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,218203,FALSE,High
+David,Food,464265,348804,Urban,Evening,cash,NormalDay,Parent,Elder,200K and above,Yes,115461,FALSE,High
+Jordan,Food,21900,16289,Urban,Morning,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,5611,FALSE,High
+Robert,Groceries,55993,32973,Rural,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,23020,FALSE,High
+Kim,Subscriptions,434380,146335,Rural,Morning,card,NormalDay,Employee,Youth,200K and above,Yes,288045,FALSE,High
+Andrew,Accommodation,347017,59524,Urban,Evening,cash,NormalDay,Business,Youth,200K and above,Yes,287493,FALSE,High
+Kelly,Food,109131,102564,Urban,Afternoon,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,6567,FALSE,High
+Amber,Groceries,299947,115375,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,184572,FALSE,High
+Joseph,Groceries,423062,74463,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,348599,FALSE,High
+Robin,Subscriptions,282988,97354,Rural,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,185634,FALSE,High
+Samantha,Transport,21136,7106,Urban,Morning,cash,NormalDay,Employee,Elder,Lessthan 200k,Yes,14030,FALSE,High
+Natasha,Transport,343948,96024,Rural,Morning,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,247924,FALSE,High
+Matthew,Utilities,59914,14969,Rural,Afternoon,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,44945,FALSE,High
+Jeffrey,Groceries,463704,89140,Urban,Morning,cash,Weekend,Business,Elder,200K and above,Yes,374564,FALSE,High
+Joseph,Utilities,451973,91191,Rural,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,360782,FALSE,High
+Angela,Transport,475453,214443,Urban,Morning,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,261010,FALSE,High
+Mark,Food,471964,77069,Urban,Morning,card,NormalDay,Business,Elder,200K and above,Yes,394895,FALSE,High
+Amanda,Transport,41452,13344,Rural,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,28108,FALSE,High
+Heather,Food,179370,37397,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,141973,FALSE,High
+Linda,Subscriptions,336600,50443,Rural,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,286157,FALSE,High
+Brandi,Accommodation,473562,184837,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,288725,FALSE,High
+Wendy,Groceries,149540,6608,Rural,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,142932,FALSE,High
+Mark,Food,13690,12133,Urban,Evening,card,NormalDay,Business,Elder,Lessthan 200k,Yes,1557,FALSE,Medium
+Amanda,Food,389433,146242,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,243191,FALSE,High
+Daniel,Subscriptions,94297,54432,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,39865,FALSE,High
+Donald,Accommodation,61412,42956,Urban,Afternoon,card,Weekend,Business,Youth,Lessthan 200k,Yes,18456,FALSE,High
+Daniel,Transport,177852,17222,Rural,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,160630,FALSE,High
+Michele,Utilities,177785,15756,Rural,Morning,cash,Weekend,Business,Youth,Lessthan 200k,Yes,162029,FALSE,High
+Richard,Food,395978,20163,Urban,Morning,card,NormalDay,Parent,Youth,200K and above,Yes,375815,FALSE,High
+Lisa,Food,277874,10958,Urban,Evening,Mobile_money,Weekend,Student,Elder,200K and above,Yes,266916,FALSE,High
+Pamela,Transport,172653,19337,Urban,Evening,cash,Weekend,Student,Elder,Lessthan 200k,Yes,153316,FALSE,High
+Diana,Utilities,314493,71094,Urban,Evening,Mobile_money,Weekend,Student,Elder,200K and above,Yes,243399,FALSE,High
+Tiffany,Groceries,72000,56350,Rural,Afternoon,card,Weekend,Parent,Elder,Lessthan 200k,Yes,15650,FALSE,High
+Christine,Utilities,495309,367953,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,127356,FALSE,High
+Mary,Food,225331,90349,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,134982,FALSE,High
+Gerald,Accommodation,83769,4633,Urban,Morning,card,NormalDay,Parent,Elder,Lessthan 200k,Yes,79136,FALSE,High
+Kevin,Groceries,293072,10315,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,282757,FALSE,High
+Troy,Subscriptions,371077,23445,Rural,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,347632,FALSE,High
+Ashley,Subscriptions,330094,46352,Urban,Evening,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,283742,FALSE,High
+Michael,Food,426652,5738,Urban,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,420914,FALSE,High
+Joseph,Subscriptions,18796,5243,Urban,Evening,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,13553,FALSE,High
+Sheri,Groceries,60388,18558,Rural,Morning,card,NormalDay,Student,Elder,Lessthan 200k,Yes,41830,FALSE,High
+Madison,Subscriptions,370097,340186,Urban,Evening,cash,NormalDay,Parent,Youth,200K and above,Yes,29911,FALSE,High
+Nicholas,Subscriptions,17205,5723,Urban,Morning,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,11482,FALSE,High
+Stacey,Groceries,162889,12598,Urban,Evening,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,150291,FALSE,High
+Jay,Utilities,53525,9310,Rural,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,44215,FALSE,High
+Pamela,Groceries,450222,45621,Urban,Afternoon,card,NormalDay,Student,Youth,200K and above,Yes,404601,FALSE,High
+Peter,Utilities,424604,406660,Urban,Morning,Mobile_money,Weekend,Student,Elder,200K and above,Yes,17944,FALSE,High
+Audrey,Utilities,359426,198651,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,160775,FALSE,High
+Jason,Subscriptions,408252,61324,Rural,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,346928,FALSE,High
+Charlotte,Groceries,169864,114037,Urban,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,55827,FALSE,High
+Michelle,Subscriptions,166709,119560,Urban,Morning,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,47149,FALSE,High
+Joshua,Food,356180,45792,Urban,Morning,card,Weekend,Student,Elder,200K and above,Yes,310388,FALSE,High
+Michelle,Accommodation,480433,344522,Rural,Afternoon,card,NormalDay,Business,Elder,200K and above,Yes,135911,FALSE,High
+Jesus,Subscriptions,302278,194623,Urban,Morning,cash,NormalDay,Business,Elder,200K and above,Yes,107655,FALSE,High
+Jose,Transport,170418,12658,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,157760,FALSE,High
+Justin,Subscriptions,81560,11672,Rural,Afternoon,card,Weekend,Employee,Youth,Lessthan 200k,Yes,69888,FALSE,High
+Jessica,Accommodation,313596,144886,Urban,Morning,cash,Weekend,Parent,Youth,200K and above,Yes,168710,FALSE,High
+Amanda,Subscriptions,326086,309793,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,16293,FALSE,High
+Amanda,Subscriptions,176229,16982,Rural,Morning,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,159247,FALSE,High
+Dawn,Food,119256,53157,Rural,Afternoon,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,66099,FALSE,High
+Carol,Subscriptions,321488,108519,Rural,Morning,card,NormalDay,Business,Youth,200K and above,Yes,212969,FALSE,High
+Anthony,Transport,149401,70882,Urban,Afternoon,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,78519,FALSE,High
+Ronald,Transport,478124,239848,Rural,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,238276,FALSE,High
+Leroy,Utilities,215072,171579,Rural,Afternoon,cash,Weekend,Parent,Elder,200K and above,Yes,43493,FALSE,High
+Michael,Transport,489851,102751,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,200K and above,Yes,387100,FALSE,High
+Benjamin,Subscriptions,39208,34160,Rural,Evening,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,5048,FALSE,High
+Rachel,Transport,281608,229379,Rural,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,52229,FALSE,High
+Brenda,Food,247430,238491,Urban,Morning,card,NormalDay,Student,Youth,200K and above,Yes,8939,FALSE,High
+Christopher,Subscriptions,447164,278843,Rural,Morning,cash,NormalDay,Employee,Elder,200K and above,Yes,168321,FALSE,High
+Albert,Subscriptions,351484,332529,Rural,Morning,Mobile_money,Weekend,Student,Elder,200K and above,Yes,18955,FALSE,High
+Debra,Accommodation,427640,330239,Rural,Afternoon,cash,Weekend,Business,Elder,200K and above,Yes,97401,FALSE,High
+Christine,Subscriptions,365362,157044,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,208318,FALSE,High
+Robin,Transport,147960,32624,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,115336,FALSE,High
+William,Subscriptions,116431,23910,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,92521,FALSE,High
+Scott,Accommodation,288245,131328,Urban,Morning,cash,Weekend,Student,Elder,200K and above,Yes,156917,FALSE,High
+Elizabeth,Food,213272,52037,Urban,Afternoon,cash,Weekend,Student,Youth,200K and above,Yes,161235,FALSE,High
+Leslie,Food,117838,37146,Urban,Afternoon,cash,Weekend,Employee,Youth,Lessthan 200k,Yes,80692,FALSE,High
+Jason,Food,242303,238948,Rural,Evening,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,3355,FALSE,High
+Todd,Accommodation,152202,4064,Rural,Evening,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,148138,FALSE,High
+Robert,Transport,419731,236649,Rural,Morning,cash,Weekend,Business,Elder,200K and above,Yes,183082,FALSE,High
+Erin,Subscriptions,308546,22420,Urban,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,286126,FALSE,High
+Desiree,Transport,334488,191841,Rural,Afternoon,cash,Weekend,Parent,Elder,200K and above,Yes,142647,FALSE,High
+Joe,Subscriptions,317722,37612,Urban,Afternoon,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,280110,FALSE,High
+William,Food,283520,226760,Rural,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,56760,FALSE,High
+Albert,Subscriptions,47801,38344,Rural,Morning,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,9457,FALSE,High
+Emma,Utilities,444649,279383,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,165266,FALSE,High
+Thomas,Food,346554,265920,Urban,Afternoon,cash,NormalDay,Parent,Youth,200K and above,Yes,80634,FALSE,High
+Catherine,Food,234954,44747,Urban,Afternoon,cash,NormalDay,Business,Youth,200K and above,Yes,190207,FALSE,High
+Joseph,Accommodation,173892,171935,Rural,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,1957,FALSE,Medium
+Patricia,Utilities,99549,16830,Rural,Afternoon,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,82719,FALSE,High
+Michael,Transport,239079,186889,Urban,Afternoon,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,52190,FALSE,High
+Alex,Groceries,91510,52913,Rural,Afternoon,card,NormalDay,Student,Youth,Lessthan 200k,Yes,38597,FALSE,High
+James,Accommodation,314535,85650,Urban,Afternoon,card,Weekend,Business,Elder,200K and above,Yes,228885,FALSE,High
+William,Utilities,340777,41549,Rural,Evening,cash,NormalDay,Parent,Elder,200K and above,Yes,299228,FALSE,High
+Tammy,Transport,210319,208328,Urban,Afternoon,cash,NormalDay,Parent,Elder,200K and above,Yes,1991,FALSE,Medium
+Jennifer,Food,327099,42666,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,284433,FALSE,High
+Tammy,Utilities,55334,7199,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,48135,FALSE,High
+Katelyn,Groceries,174047,144516,Urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,29531,FALSE,High
+Daniel,Groceries,409175,160105,Urban,Afternoon,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,249070,FALSE,High
+Dennis,Groceries,436885,152239,Rural,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,284646,FALSE,High
+Meghan,Groceries,2522,1686,Urban,Morning,card,NormalDay,Business,Youth,Lessthan 200k,Yes,836,FALSE,Low
+Jon,Transport,447878,173774,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,274104,FALSE,High
+Tara,Accommodation,240656,105935,Rural,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,134721,FALSE,High
+Anna,Subscriptions,62789,19525,Urban,Afternoon,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,43264,FALSE,High
+Jose,Subscriptions,82426,34792,Rural,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,47634,FALSE,High
+Allen,Accommodation,288434,146970,Urban,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,141464,FALSE,High
+William,Groceries,228369,151702,Rural,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,76667,FALSE,High
+James,Utilities,421600,415860,Urban,Afternoon,cash,Weekend,Employee,Youth,200K and above,Yes,5740,FALSE,High
+Angela,Food,413642,264395,Rural,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,149247,FALSE,High
+Karen,Accommodation,172118,61467,Urban,Morning,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,110651,FALSE,High
+Christina,Groceries,385939,5022,Urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,380917,FALSE,High
+Elizabeth,Groceries,99638,27944,Urban,Afternoon,cash,Weekend,Student,Youth,Lessthan 200k,Yes,71694,FALSE,High
+Caitlin,Utilities,433482,145430,Urban,Morning,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,288052,FALSE,High
+Jamie,Subscriptions,442917,292994,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,149923,FALSE,High
+Joseph,Utilities,359786,53851,Urban,Morning,cash,NormalDay,Business,Youth,200K and above,Yes,305935,FALSE,High
+Rachel,Transport,476680,35298,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,441382,FALSE,High
+Amanda,Food,198229,182000,Rural,Afternoon,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,16229,FALSE,High
+Patrick,Groceries,292041,262613,Rural,Morning,cash,Weekend,Parent,Elder,200K and above,Yes,29428,FALSE,High
+Samuel,Subscriptions,455531,309682,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,145849,FALSE,High
+Jodi,Utilities,96737,18602,Urban,Morning,card,NormalDay,Parent,Youth,Lessthan 200k,Yes,78135,FALSE,High
+Melissa,Food,253167,65485,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,187682,FALSE,High
+Christopher,Food,87919,45961,Urban,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,41958,FALSE,High
+Andrea,Utilities,451178,225007,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,226171,FALSE,High
+Frank,Utilities,298136,39494,Urban,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,258642,FALSE,High
+Patrick,Utilities,176583,101254,Urban,Morning,Mobile_money,Weekend,Student,Elder,Lessthan 200k,Yes,75329,FALSE,High
+Adam,Subscriptions,483125,454006,Urban,Afternoon,card,NormalDay,Student,Elder,200K and above,Yes,29119,FALSE,High
+Erica,Subscriptions,398201,156220,Urban,Afternoon,cash,Weekend,Employee,Elder,200K and above,Yes,241981,FALSE,High
+Carrie,Subscriptions,492326,74936,Rural,Evening,cash,Weekend,Parent,Elder,200K and above,Yes,417390,FALSE,High
+Ashlee,Groceries,68809,39256,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,29553,FALSE,High
+Bryan,Accommodation,61833,60491,Urban,Evening,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,1342,FALSE,Medium
+Robert,Food,149583,113519,Urban,Morning,cash,Weekend,Parent,Youth,Lessthan 200k,Yes,36064,FALSE,High
+Christine,Transport,201827,65161,Urban,Afternoon,card,NormalDay,Parent,Youth,200K and above,Yes,136666,FALSE,High
+Rebecca,Subscriptions,377429,187061,Urban,Afternoon,card,Weekend,Parent,Youth,200K and above,Yes,190368,FALSE,High
+Austin,Accommodation,473600,378733,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,94867,FALSE,High
+Steven,Transport,52433,29312,Rural,Afternoon,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,23121,FALSE,High
+Corey,Utilities,307772,48661,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,259111,FALSE,High
+Marvin,Transport,280283,30835,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,249448,FALSE,High
+Marcus,Subscriptions,209298,101254,Rural,Morning,card,NormalDay,Business,Youth,200K and above,Yes,108044,FALSE,High
+Carrie,Groceries,107633,103044,Rural,Evening,card,NormalDay,Student,Youth,Lessthan 200k,Yes,4589,FALSE,High
+Joshua,Groceries,90773,79416,Urban,Morning,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,11357,FALSE,High
+Heather,Groceries,469639,116410,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,353229,FALSE,High
+Amanda,Utilities,117029,53949,Rural,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,63080,FALSE,High
+Donald,Groceries,171815,170574,Rural,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,1241,FALSE,Medium
+Edward,Accommodation,24998,6574,Rural,Morning,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,18424,FALSE,High
+Cynthia,Groceries,269169,154410,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,114759,FALSE,High
+Madeline,Food,158392,88644,Rural,Morning,cash,NormalDay,Employee,Youth,Lessthan 200k,Yes,69748,FALSE,High
+Yolanda,Food,136437,117779,Urban,Morning,card,NormalDay,Business,Youth,Lessthan 200k,Yes,18658,FALSE,High
+Darin,Accommodation,490980,143021,Urban,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,347959,FALSE,High
+Stacey,Groceries,489384,11099,Urban,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,478285,FALSE,High
+Brian,Food,276921,9048,Urban,Morning,cash,NormalDay,Student,Elder,200K and above,Yes,267873,FALSE,High
+Abigail,Subscriptions,323843,300895,Urban,Afternoon,cash,Weekend,Student,Elder,200K and above,Yes,22948,FALSE,High
+Michael,Transport,450897,425338,Rural,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,25559,FALSE,High
+Megan,Food,312482,95527,Rural,Evening,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,216955,FALSE,High
+Tina,Accommodation,382187,252601,Urban,Morning,Mobile_money,NormalDay,Student,Youth,200K and above,Yes,129586,FALSE,High
+David,Subscriptions,411191,351670,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,59521,FALSE,High
+Teresa,Subscriptions,426970,392776,Urban,Morning,cash,NormalDay,Parent,Elder,200K and above,Yes,34194,FALSE,High
+Chad,Transport,353102,166485,Rural,Afternoon,Mobile_money,Weekend,Employee,Youth,200K and above,Yes,186617,FALSE,High
+Brandon,Food,385162,179384,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,200K and above,Yes,205778,FALSE,High
+Cathy,Subscriptions,62655,34671,Rural,Afternoon,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,27984,FALSE,High
+Carolyn,Food,107016,90599,Rural,Afternoon,Mobile_money,Weekend,Parent,Youth,Lessthan 200k,Yes,16417,FALSE,High
+Matthew,Food,458630,22771,Urban,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,435859,FALSE,High
+Kenneth,Accommodation,484748,33490,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,451258,FALSE,High
+Kathleen,Accommodation,8391,6422,Urban,Afternoon,cash,NormalDay,Business,Youth,Lessthan 200k,Yes,1969,FALSE,Medium
+Yvonne,Accommodation,318419,25029,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,293390,FALSE,High
+Paul,Utilities,350969,127949,Rural,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,223020,FALSE,High
+Paige,Accommodation,208402,200704,Rural,Morning,Mobile_money,NormalDay,Parent,Elder,200K and above,Yes,7698,FALSE,High
+Mitchell,Groceries,327063,265191,Rural,Evening,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,61872,FALSE,High
+John,Utilities,341275,268414,Urban,Afternoon,cash,NormalDay,Student,Elder,200K and above,Yes,72861,FALSE,High
+Lori,Food,217083,97558,Rural,Morning,card,NormalDay,Parent,Elder,200K and above,Yes,119525,FALSE,High
+Joshua,Utilities,363765,212721,Urban,Afternoon,cash,Weekend,Parent,Youth,200K and above,Yes,151044,FALSE,High
+Jennifer,Transport,325072,25419,Urban,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,299653,FALSE,High
+Samuel,Subscriptions,72506,38559,Rural,Morning,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,33947,FALSE,High
+Kenneth,Transport,123385,19507,Rural,Afternoon,cash,Weekend,Student,Elder,Lessthan 200k,Yes,103878,FALSE,High
+Jason,Subscriptions,123385,46090,Rural,Afternoon,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,77295,FALSE,High
+Louis,Utilities,5000,3290,Urban,Morning,cash,Weekend,Parent,Elder,Lessthan 200k,Yes,1710,FALSE,Medium
+Jessica,Transport,10000,7094,Rural,Morning,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,2906,FALSE,High
+Carl,Accommodation,34576,17722,Urban,Morning,cash,Weekend,Student,Youth,Lessthan 200k,Yes,16854,FALSE,High
+Amber,Transport,6000,5630,Urban,Morning,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,370,TRUE,Low
+Megan,Transport,7000,3461,Urban,Evening,cash,Weekend,Employee,Elder,Lessthan 200k,Yes,3539,FALSE,High
+Alejandro,Utilities,4000,1964,Rural,Morning,Mobile_money,NormalDay,Student,Youth,Lessthan 200k,Yes,2036,FALSE,High
+Kimberly,Utilities,5000,4570,Urban,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,430,TRUE,Low
+Regina,Accommodation,202000,53238,Urban,Morning,Mobile_money,Weekend,Business,Elder,200K and above,Yes,148762,FALSE,High
+Nicholas,Subscriptions,40000,12465,Rural,Morning,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,27535,FALSE,High
+Paul,Food,5000,3661,Rural,Morning,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,1339,FALSE,Medium
+Tyler,Food,5000,570,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,4430,FALSE,High
+Evan,Food,43000,36237,Rural,Evening,card,NormalDay,Employee,Youth,Lessthan 200k,Yes,6763,FALSE,High
+Richard,Accommodation,40000,16733,Rural,Afternoon,Mobile_money,NormalDay,Business,Youth,Lessthan 200k,Yes,23267,FALSE,High
+John,Food,56800,6225,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,50575,FALSE,High
+Valerie,Food,40000,16456,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,23544,FALSE,High
+Michelle,Accommodation,57090,5231,Urban,Morning,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,51859,FALSE,High
+Melanie,Transport,45679,33498,Rural,Morning,cash,NormalDay,Parent,Youth,Lessthan 200k,Yes,12181,FALSE,High
+Alan,Transport,4000,2360,Rural,Evening,Mobile_money,NormalDay,Employee,Youth,Lessthan 200k,Yes,1640,FALSE,Medium
+Jessica,Utilities,469469,34060,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,435409,FALSE,High
+Randy,Utilities,461311,14665,Rural,Morning,Mobile_money,Weekend,Parent,Youth,200K and above,Yes,446646,FALSE,High
+Kimberly,Subscriptions,181519,32337,Rural,Afternoon,Mobile_money,NormalDay,Parent,Elder,Lessthan 200k,Yes,149182,FALSE,High
+Michael,Entertainment,238799,231346,Rural,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,7453,FALSE,High
+Mary,Entertainment,172726,121510,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,Lessthan 200k,Yes,51216,FALSE,High
+Dawn,Entertainment,383436,25680,Urban,Afternoon,Mobile_money,Weekend,Student,Youth,200K and above,Yes,357756,FALSE,High
+Holly,Subscriptions,192197,156560,Urban,Evening,cash,Weekend,Business,Elder,Lessthan 200k,Yes,35637,FALSE,High
+Michael,Subscriptions,254309,46500,Urban,Afternoon,cash,Weekend,Business,Youth,200K and above,Yes,207809,FALSE,High
+Reginald,Subscriptions,495138,282312,Rural,Morning,card,NormalDay,Employee,Elder,200K and above,Yes,212826,FALSE,High
+Kenneth,Transport,474365,352942,Urban,Morning,Mobile_money,NormalDay,Business,Youth,200K and above,Yes,121423,FALSE,High
+Erica,Transport,51902,4620,Urban,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,47282,FALSE,High
+Sophia,Transport,202113,114394,Rural,Morning,cash,Weekend,Student,Youth,200K and above,Yes,87719,FALSE,High
+Lisa,Food,222588,178935,Urban,Afternoon,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,43653,FALSE,High
+Melissa,Food,244587,155406,Rural,Morning,Mobile_money,NormalDay,Business,Elder,200K and above,Yes,89181,FALSE,High
+Jason,Food,136826,64753,Urban,Morning,card,NormalDay,Student,Youth,Lessthan 200k,Yes,72073,FALSE,High
+Bradley,Transport,444822,152496,Urban,Morning,cash,Weekend,Student,Youth,200K and above,Yes,292326,FALSE,High
+Aaron,Transport,388452,83506,Rural,Afternoon,Mobile_money,Weekend,Parent,Youth,200K and above,Yes,304946,FALSE,High
+Stephanie,Utilities,379676,76569,Urban,Morning,cash,Weekend,Employee,Youth,200K and above,Yes,303107,FALSE,High
+Sophia,Utilities,149575,100179,Urban,Afternoon,cash,NormalDay,Parent,Elder,Lessthan 200k,Yes,49396,FALSE,High
+Stephen,Utilities,215746,108065,Rural,Afternoon,cash,NormalDay,Business,Elder,200K and above,Yes,107681,FALSE,High
+Shawn,Groceries,2387,691,Urban,Afternoon,cash,Weekend,Business,Elder,Lessthan 200k,Yes,1696,FALSE,Medium
+Sharon,Groceries,196090,115970,Urban,Morning,card,NormalDay,Employee,Elder,Lessthan 200k,Yes,80120,FALSE,High
+Samantha,Groceries,290875,8420,Rural,Morning,cash,NormalDay,Student,Youth,200K and above,Yes,282455,FALSE,High
+David,Groceries,186476,112998,Rural,Morning,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,73478,FALSE,High
+Michelle,Transport,124517,30122,Rural,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,94395,FALSE,High
+Keith,Transport,328570,295953,Rural,Morning,card,NormalDay,Student,Youth,200K and above,Yes,32617,FALSE,High
+Jean,Accommodation,413929,150506,Rural,Morning,Mobile_money,NormalDay,Employee,Youth,200K and above,Yes,263423,FALSE,High
+William,Accommodation,356023,271706,Urban,Morning,Mobile_money,Weekend,Student,Youth,200K and above,Yes,84317,FALSE,High
+Elizabeth,Food,461863,72991,Rural,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,388872,FALSE,High
+Mike,Food,484909,416744,Urban,Evening,cash,Weekend,Employee,Youth,200K and above,Yes,68165,FALSE,High
+David,Food,85530,36150,Urban,Afternoon,Mobile_money,NormalDay,Parent,Youth,Lessthan 200k,Yes,49380,FALSE,High
+Lynn,Food,52380,6878,Urban,Afternoon,cash,NormalDay,Student,Youth,Lessthan 200k,Yes,45502,FALSE,High
+Scott,Food,419172,257715,Rural,Morning,card,Weekend,Parent,Elder,200K and above,Yes,161457,FALSE,High
+Colleen,Entertainment,339915,214488,Urban,Evening,cash,NormalDay,Business,Elder,200K and above,Yes,125427,FALSE,High
+Chad,Entertainment,97965,7092,Rural,Evening,cash,Weekend,Business,Elder,Lessthan 200k,Yes,90873,FALSE,High
+Crystal,Entertainment,403333,333891,Urban,Afternoon,Mobile_money,NormalDay,Student,Elder,200K and above,Yes,69442,FALSE,High
+Laura,Subscriptions,309036,219533,Urban,Morning,Mobile_money,Weekend,Business,Elder,200K and above,Yes,89503,FALSE,High
+Troy,Subscriptions,64191,17006,Urban,Evening,Mobile_money,NormalDay,Employee,Elder,Lessthan 200k,Yes,47185,FALSE,High
+Danielle,Subscriptions,423801,86028,Rural,Afternoon,Mobile_money,Weekend,Employee,Elder,200K and above,Yes,337773,FALSE,High
+Cassie,Entertainment,114586,16953,Rural,Morning,cash,Weekend,Business,Elder,Lessthan 200k,Yes,97633,FALSE,High
+Brian,Entertainment,11357,10384,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,973,FALSE,Low
+Brian,Food,221908,92222,Urban,Morning,cash,Weekend,Employee,Elder,200K and above,Yes,129686,FALSE,High
+Christy,Food,42437,24133,Urban,Afternoon,cash,NormalDay,Business,Elder,Lessthan 200k,Yes,18304,FALSE,High
+Joseph,Food,12158,8299,Rural,Morning,card,NormalDay,Employee,Elder,Lessthan 200k,Yes,3859,FALSE,High
+Brandi,Food,491713,53877,Urban,Morning,Mobile_money,Weekend,Parent,Elder,200K and above,Yes,437836,FALSE,High
+Keith,Food,356125,290265,Rural,Evening,Mobile_money,NormalDay,Employee,Elder,200K and above,Yes,65860,FALSE,High
+Cody,Food,152866,100555,Rural,Evening,cash,Weekend,Business,Youth,Lessthan 200k,Yes,52311,FALSE,High
+Jenna,Subscriptions,374708,285775,Urban,Morning,cash,NormalDay,Employee,Youth,200K and above,Yes,88933,FALSE,High
+Vanessa,Subscriptions,78925,49538,Urban,Morning,Mobile_money,Weekend,Business,Youth,Lessthan 200k,Yes,29387,FALSE,High
+Danielle,Subscriptions,156186,31561,Rural,Afternoon,cash,Weekend,Business,Youth,Lessthan 200k,Yes,124625,FALSE,High
+Elizabeth,Subscriptions,366211,173467,Urban,Afternoon,cash,NormalDay,Employee,Youth,200K and above,Yes,192744,FALSE,High
+Richard,Entertainment,377482,134559,Urban,Afternoon,cash,NormalDay,Student,Youth,200K and above,Yes,242923,FALSE,High
+Pamela,Entertainment,319609,306701,Urban,Evening,cash,Weekend,Student,Elder,200K and above,Yes,12908,FALSE,High
+Sydney,Food,499615,230916,Urban,Morning,cash,NormalDay,Parent,Youth,200K and above,Yes,268699,FALSE,High
+Kristie,Food,319039,20075,Urban,Evening,cash,Weekend,Business,Elder,200K and above,Yes,298964,FALSE,High
+Charlene,Entertainment,60608,8762,Urban,Morning,cash,NormalDay,Student,Elder,Lessthan 200k,Yes,51846,FALSE,High
+Mallory,Subscriptions,287035,146006,Urban,Evening,cash,Weekend,Student,Youth,200K and above,Yes,141029,FALSE,High
+David,Subscriptions,424676,160403,Rural,Afternoon,cash,NormalDay,Employee,Elder,200K and above,Yes,264273,FALSE,High
