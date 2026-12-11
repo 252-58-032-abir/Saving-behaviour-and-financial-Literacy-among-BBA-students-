@@ -1,0 +1,1336 @@
+product_description,total_amount_paid,amount_paid_4pdt,location,time_of_day,transaction_type,day_of_the_week,occupation,age_bracket,monthly_income_range,will_save,amount_saved,churn,saving_behaviour,savings_rate,will_save_flag,churn_flag,is_weekend,payment_band,amount_difference
+Transport,5000,4000,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Food,3000,2500,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Transport,2000,1000,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Accomodation,400000,400000,Urban,Evening,Card,,Employee,Elder,200K and above,No,0,True,,0.0,0,0,False,Very High,0
+Utilities,40000,35000,Urban,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,5000,False,High,12.5,1,0,False,Low,5000
+Transport,3000,2500,Rural,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Food,2000,1500,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Clothing,2000,1000,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,4500,4000,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Transport,20000,18000,Rural,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,2000,False,High,10.0,1,0,False,Low,2000
+Groceries,2000,1000,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,3000,3000,Rural,Afternoon,Mobile_Money,,Student,Elder,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Transport,50000,44000,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,6000,False,High,12.0,1,0,False,Medium,6000
+Groceries,40000,30000,Rural,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,10000,False,High,25.0,1,0,False,Low,10000
+Groceries,3000,2500,Urban,Morning,Card,,Business,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Food,3000,2500,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Transport,2000,1500,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Groceries,30000,25000,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,16.666666666666664,1,0,False,Low,5000
+Transport,20000,19000,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,1000,False,Medium,5.0,1,0,False,Low,1000
+Food,1200,1000,Urban,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,200,True,Low,16.666666666666664,1,0,False,Low,200
+Food,1000,500,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,500,False,Low,50.0,1,0,False,Low,500
+Groceries,2000,1500,Rural,Evening,Card,,Student,Elder,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Transport,4000,3000,Rural,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,25.0,1,0,False,Low,1000
+Groceries,6000,5000,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,5000,4500,Urban,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Transport,7000,6000,Urban,Evening,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,1000,False,Medium,14.285714285714285,1,0,False,Low,1000
+Transport,8000,7500,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,500,False,Low,6.25,1,0,False,Low,500
+Groceries,4000,2000,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Groceries,4000,2000,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Accomodation,100000,50000,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,50000,False,High,50.0,1,0,False,Medium,50000
+Accomodation,2000,1000,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,2000,500,Rural,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,1500,False,Medium,75.0,1,0,False,Low,1500
+Transport,4000,1000,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,3000,False,High,75.0,1,0,False,Low,3000
+Groceries,3000,2500,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Groceries,5000,2300,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,2700,False,High,54.0,1,0,False,Low,2700
+Transport,6000,5000,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Accomodation,15000,10000,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Food,1500,1100,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,400,True,Low,26.666666666666668,1,0,False,Low,400
+Food,1500,1200,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,300,True,Low,20.0,1,0,False,Low,300
+Transport,20000,15000,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,5000,False,High,25.0,1,0,False,Low,5000
+Transport,20000,16000,Urban,Afternoon,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,4000,False,High,20.0,1,0,False,Low,4000
+Utilities,3000,2500,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Utilities,3000,2300,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,700,False,Low,23.333333333333332,1,0,False,Low,700
+Transport,2000,1000,Urban,Morning,Card,,Business,Elder,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Groceries,4000,3200,Rural,Morning,Card,,Business,Elder,Lessthan 200k,Yes,800,False,Low,20.0,1,0,False,Low,800
+Groceries,4000,3400,Rural,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,600,False,Low,15.0,1,0,False,Low,600
+Transport,20000,13000,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,7000,False,High,35.0,1,0,False,Low,7000
+Groceries,4000,3000,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,1000,False,Medium,25.0,1,0,False,Low,1000
+Accomodation,5000,2500,Urban,Evening,Card,,Business,Elder,Lessthan 200k,Yes,2500,False,High,50.0,1,0,False,Low,2500
+Accomodation,420000,400000,Rural,Evening,Card,,Student,Elder,200K and above,Yes,20000,False,High,4.761904761904762,1,0,False,Very High,20000
+Transport,2300,2000,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,300,True,Low,13.043478260869565,1,0,False,Low,300
+Food,4000,3000,Rural,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,25.0,1,0,False,Low,1000
+Food,5000,2000,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,3000,False,High,60.0,1,0,False,Low,3000
+Food,5000,2300,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,2700,False,High,54.0,1,0,False,Low,2700
+Groceries,4000,4000,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Groceries,20000,15000,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,5000,False,High,25.0,1,0,False,Low,5000
+Accomodation,200000,150000,Urban,Morning,Mobile_Money,,Parent,Elder,200K and above,Yes,50000,False,High,25.0,1,0,False,High,50000
+Accomodation,210000,200000,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,10000,False,High,4.761904761904762,1,0,False,High,10000
+Entertainment,50000,48000,Urban,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,2000,False,High,4.0,1,0,False,Medium,2000
+Subscriptions,60000,50000,Rural,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,10000,False,High,16.666666666666664,1,0,False,Medium,10000
+Subscriptions,40000,35000,Rural,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,5000,False,High,12.5,1,0,False,Low,5000
+Accomodation,4000,2000,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Groceries,34000,30000,Urban,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,4000,False,High,11.76470588235294,1,0,False,Low,4000
+Groceries,34000,31000,Urban,Evening,Card,,Business,Youth,Lessthan 200k,Yes,3000,False,High,8.823529411764707,1,0,False,Low,3000
+Food,2000,1000,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,3000,2300,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,700,False,Low,23.333333333333332,1,0,False,Low,700
+Food,56000,50000,Rural,Morning,Card,,Business,Elder,Lessthan 200k,Yes,6000,False,High,10.714285714285714,1,0,False,Medium,6000
+Transport,3500,3000,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,500,False,Low,14.285714285714285,1,0,False,Low,500
+Groceries,53000,50000,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,3000,False,High,5.660377358490567,1,0,False,Medium,3000
+Subscriptions,4000,2000,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Subscriptions,4000,2500,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,1500,False,Medium,37.5,1,0,False,Low,1500
+Entertainment,5000,4000,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Food,3000,2500,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Food,3000,2500,Rural,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Accomodation,2500,2000,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Accomodation,2500,2000,Rural,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Accomodation,2000,1500,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Food,40000,35000,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,12.5,1,0,False,Low,5000
+Food,5000,4500,Urban,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Food,3400,3000,Urban,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Accomodation,5000,2500,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,2500,False,High,50.0,1,0,False,Low,2500
+Groceries,20000,10000,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Subscriptions,20000,10000,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Subscriptions,30000,25000,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,16.666666666666664,1,0,False,Low,5000
+Transport,4000,3500,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,12.5,1,0,False,Low,500
+Transport,4000,2000,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Transport,4000,2500,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,1500,False,Medium,37.5,1,0,False,Low,1500
+Food,40000,30000,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,10000,False,High,25.0,1,0,False,Low,10000
+Food,3400,3000,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Groceries,3400,3000,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Groceries,3000,3000,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Entertainment,10000,5000,Rural,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,5000,False,High,50.0,1,0,False,Low,5000
+Entertainment,10000,5000,Rural,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,50.0,1,0,False,Low,5000
+Accomodation,20000,3400,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,16600,False,High,83.0,1,0,False,Low,16600
+Food,5000,3000,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,2000,False,High,40.0,1,0,False,Low,2000
+Food,5000,4000,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Transport,1500,1000,Rural,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,500,False,Low,33.33333333333333,1,0,False,Low,500
+Transport,15000,10000,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Groceries,4500,4000,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Groceries,4500,4000,Urban,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Transport,5000,4500,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Food,4000,3500,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,500,False,Low,12.5,1,0,False,Low,500
+Food,50000,10000,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,40000,False,High,80.0,1,0,False,Medium,40000
+Utilities,40000,30000,Rural,Afternoon,Card,,Parent,Elder,Lessthan 200k,Yes,10000,False,High,25.0,1,0,False,Low,10000
+Utilities,2000,1500,Rural,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Utilities,5500,5000,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,500,False,Low,9.090909090909092,1,0,False,Low,500
+Groceries,6000,5000,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,7000,5000,Urban,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,2000,False,High,28.57142857142857,1,0,False,Low,2000
+Food,3000,1000,Urban,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,2000,False,High,66.66666666666666,1,0,False,Low,2000
+Utilities,2000,1000,Urban,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Utilities,20000,10500,Rural,Evening,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,9500,False,High,47.5,1,0,False,Low,9500
+Food,1000,200,Rural,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,800,False,Low,80.0,1,0,False,Low,800
+Food,1200,1000,Rural,Morning,Card,,Student,Youth,Lessthan 200k,Yes,200,True,Low,16.666666666666664,1,0,False,Low,200
+Groceries,3000,3000,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Groceries,20000,10000,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Groceries,3000,2500,Urban,Morning,Card,,Business,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Utilities,4000,3500,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,12.5,1,0,False,Low,500
+Utilities,4500,4000,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Accomodation,500000,450000,Rural,Evening,Cash,,Employee,Youth,200K and above,Yes,50000,False,High,10.0,1,0,False,Very High,50000
+Accomodation,550000,500000,Rural,Morning,Cash,,Business,Youth,200K and above,Yes,50000,False,High,9.090909090909092,1,0,False,Very High,50000
+Transport,14000,10000,Rural,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,4000,False,High,28.57142857142857,1,0,False,Low,4000
+Transport,14000,10000,Rural,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,4000,False,High,28.57142857142857,1,0,False,Low,4000
+Food,5000,4000,Rural,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Food,5000,3000,Urban,Evening,Card,,Business,Elder,Lessthan 200k,Yes,2000,False,High,40.0,1,0,False,Low,2000
+Food,5500,5000,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,500,False,Low,9.090909090909092,1,0,False,Low,500
+Utilities,4500,3000,Rural,Evening,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,1500,False,Medium,33.33333333333333,1,0,False,Low,1500
+Utilities,34000,30000,Rural,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,4000,False,High,11.76470588235294,1,0,False,Low,4000
+Transport,4500,4000,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Transport,5600,5000,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,600,False,Low,10.714285714285714,1,0,False,Low,600
+Transport,6700,6000,Rural,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,700,False,Low,10.44776119402985,1,0,False,Low,700
+Groceries,4500,4000,Urban,Morning,Card,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Groceries,3400,3000,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Groceries,30000,25000,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,16.666666666666664,1,0,False,Low,5000
+Transport,6000,5000,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Transport,5000,4500,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Transport,5000,4000,Urban,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Accomodation,100000,90000,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,10000,False,High,10.0,1,0,False,Medium,10000
+Accomodation,100000,95000,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,5000,False,High,5.0,1,0,False,Medium,5000
+Accomodation,100000,90000,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,10000,False,High,10.0,1,0,False,Medium,10000
+Food,2000,1000,Rural,Evening,Card,,Parent,Elder,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Accomodation,3500,2500,Rural,Evening,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,1000,False,Medium,28.57142857142857,1,0,False,Low,1000
+Utilities,23400,23000,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,400,True,Low,1.7094017094017095,1,0,False,Low,400
+Utilities,34000,30000,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,4000,False,High,11.76470588235294,1,0,False,Low,4000
+Utilities,67000,60000,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,7000,False,High,10.44776119402985,1,0,False,Medium,7000
+Entertainment,15000,10000,Urban,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Entertainment,15000,10000,Urban,Evening,Card,,Employee,Elder,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Subscriptions,20000,10000,Urban,Morning,Card,,Parent,Elder,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Subscriptions,20000,10000,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Utilities,40000,25000,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,15000,False,High,37.5,1,0,False,Low,15000
+Utilities,15000,10000,Rural,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Food,3000,400,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,2600,False,High,86.66666666666667,1,0,False,Low,2600
+Food,6000,5500,Rural,Morning,Card,,Employee,Elder,Lessthan 200k,Yes,500,False,Low,8.333333333333332,1,0,False,Low,500
+Transport,1500,1000,Rural,Morning,Card,,Student,Youth,Lessthan 200k,Yes,500,False,Low,33.33333333333333,1,0,False,Low,500
+Transport,1500,1000,Rural,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,500,False,Low,33.33333333333333,1,0,False,Low,500
+Food,2000,1500,Urban,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Food,2500,2000,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Food,3000,1500,Urban,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,1500,False,Medium,50.0,1,0,False,Low,1500
+Food,3000,1500,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,1500,False,Medium,50.0,1,0,False,Low,1500
+Food,3000,1500,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,1500,False,Medium,50.0,1,0,False,Low,1500
+Food,2500,2000,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Groceries,2500,2000,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Groceries,4000,2000,Rural,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Groceries,4000,2000,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Utilities,3400,3000,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Utilities,5600,5000,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,600,False,Low,10.714285714285714,1,0,False,Low,600
+Utilities,3400,2400,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,29.411764705882355,1,0,False,Low,1000
+Subscriptions,230000,200000,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,30000,False,High,13.043478260869565,1,0,False,High,30000
+Subscriptions,20000,10000,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,10000,False,High,50.0,1,0,False,Low,10000
+Subscriptions,200000,100000,Rural,Afternoon,Card,,Business,Youth,200K and above,Yes,100000,False,High,50.0,1,0,False,High,100000
+Entertainment,15000,10000,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Entertainment,15000,10000,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Entertainment,15000,10000,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,5000,False,High,33.33333333333333,1,0,False,Low,5000
+Entertainment,15000,11000,Rural,Morning,Card,,Business,Youth,Lessthan 200k,Yes,4000,False,High,26.666666666666668,1,0,False,Low,4000
+Transport,2000,500,Rural,Morning,Card,,Employee,Youth,Lessthan 200k,Yes,1500,False,Medium,75.0,1,0,False,Low,1500
+Transport,2000,500,Urban,Morning,Card,,Student,Youth,Lessthan 200k,Yes,1500,False,Medium,75.0,1,0,False,Low,1500
+Utilities,7000,5000,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,2000,False,High,28.57142857142857,1,0,False,Low,2000
+Subscriptions,80900,80000,Rural,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,900,False,Low,1.1124845488257107,1,0,False,Medium,900
+Entertainment,3400,3000,Rural,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Food,4000,400,Rural,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,3600,False,High,90.0,1,0,False,Low,3600
+Food,3000,3000,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Utilities,4000,3000,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,25.0,1,0,False,Low,1000
+Utilities,67000,60000,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,7000,False,High,10.44776119402985,1,0,False,Medium,7000
+Subscriptions,3400,3000,Urban,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Subscriptions,5000,4500,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Transport,5000,4000,Urban,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Transport,4000,3500,Rural,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,12.5,1,0,False,Low,500
+Subscriptions,45000,40000,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,11.11111111111111,1,0,False,Low,5000
+Subscriptions,34000,30000,Rural,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,4000,False,High,11.76470588235294,1,0,False,Low,4000
+Food,2000,1000,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,6000,5000,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,6700,6000,Urban,Evening,Card,,Student,Youth,Lessthan 200k,Yes,700,False,Low,10.44776119402985,1,0,False,Low,700
+Subscriptions,5400,5000,Urban,Evening,Card,,Business,Youth,Lessthan 200k,Yes,400,True,Low,7.4074074074074066,1,0,False,Low,400
+Subscriptions,5000,4500,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Entertainment,56000,50000,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,6000,False,High,10.714285714285714,1,0,False,Medium,6000
+Entertainment,4900,4000,Urban,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,900,False,Low,18.367346938775512,1,0,False,Low,900
+Entertainment,5000,4500,Rural,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Subscriptions,6000,5000,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Subscriptions,6000,4500,Rural,Evening,Card,,Employee,Elder,Lessthan 200k,Yes,1500,False,Medium,25.0,1,0,False,Low,1500
+Utilities,4000,3500,Urban,Evening,Card,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,12.5,1,0,False,Low,500
+Utilities,3000,2500,Urban,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Utilities,3000,2500,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,16.666666666666664,1,0,False,Low,500
+Utilities,2000,1500,Urban,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Utilities,2000,1500,Rural,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Food,2500,2000,Rural,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Food,3000,2000,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,33.33333333333333,1,0,False,Low,1000
+Food,3000,1000,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,2000,False,High,66.66666666666666,1,0,False,Low,2000
+Food,2500,500,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,2000,False,High,80.0,1,0,False,Low,2000
+Food,6000,5000,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,6000,5000,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,7000,7000,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Food,6000,5000,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,16.666666666666664,1,0,False,Low,1000
+Food,10000,9000,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,10.0,1,0,False,Low,1000
+Subscriptions,50000,45000,Urban,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,10.0,1,0,False,Medium,5000
+Subscriptions,20000,15000,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,5000,False,High,25.0,1,0,False,Low,5000
+Subscriptions,4000,2000,Rural,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,2000,False,High,50.0,1,0,False,Low,2000
+Subscriptions,45000,42000,Urban,Evening,Card,,Business,Youth,Lessthan 200k,Yes,3000,False,High,6.666666666666667,1,0,False,Low,3000
+Subscriptions,5000,4000,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Food,5000,4000,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,20.0,1,0,False,Low,1000
+Food,6000,3000,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,3000,False,High,50.0,1,0,False,Low,3000
+Food,7000,5000,Rural,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,2000,False,High,28.57142857142857,1,0,False,Low,2000
+Groceries,10000,8000,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,2000,False,High,20.0,1,0,False,Low,2000
+Groceries,10000,8000,Rural,Evening,Card,,Student,Elder,Lessthan 200k,Yes,2000,False,High,20.0,1,0,False,Low,2000
+Groceries,10000,8000,Urban,Evening,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,2000,False,High,20.0,1,0,False,Low,2000
+Transport,4000,3000,Rural,Evening,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,1000,False,Medium,25.0,1,0,False,Low,1000
+Transport,3000,2000,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,33.33333333333333,1,0,False,Low,1000
+Transport,3500,3000,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,500,False,Low,14.285714285714285,1,0,False,Low,500
+Transport,3500,3000,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,500,False,Low,14.285714285714285,1,0,False,Low,500
+Transport,3400,3000,Rural,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,400,True,Low,11.76470588235294,1,0,False,Low,400
+Groceries,5000,4500,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,500,False,Low,10.0,1,0,False,Low,500
+Groceries,5000,5000,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Food,45000,40000,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,11.11111111111111,1,0,False,Low,5000
+Food,4500,4000,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Food,30000,25000,Urban,Evening,Card,,Parent,Youth,Lessthan 200k,Yes,5000,False,High,16.666666666666664,1,0,False,Low,5000
+Accomodation,100000,90000,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,10000,False,High,10.0,1,0,False,Medium,10000
+Accomodation,100000,90000,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,10000,False,High,10.0,1,0,False,Medium,10000
+Accomodation,200000,190000,Urban,Morning,Card,,Student,Youth,200K and above,Yes,10000,False,High,5.0,1,0,False,High,10000
+Accomodation,40000,20000,Urban,Morning,Card,,Employee,Youth,Lessthan 200k,Yes,20000,False,High,50.0,1,0,False,Low,20000
+Food,23000,20000,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,3000,False,High,13.043478260869565,1,0,False,Low,3000
+Food,39400,30400,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,9000,False,High,22.84263959390863,1,0,False,Low,9000
+Accomodation,40000,28000,Urban,Evening,Card,,Student,Youth,Lessthan 200k,Yes,12000,False,High,30.0,1,0,False,Low,12000
+Transport,4000,4000,Urban,Evening,Card,,Student,Youth,Lessthan 200k,No,0,True,,0.0,0,0,False,Low,0
+Transport,45000,40000,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,5000,False,High,11.11111111111111,1,0,False,Low,5000
+Utilities,34500,30000,Rural,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,4500,False,High,13.043478260869565,1,0,False,Low,4500
+Utilities,45600,45000,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,600,False,Low,1.3157894736842104,1,0,False,Medium,600
+Food,4500,4000,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,500,False,Low,11.11111111111111,1,0,False,Low,500
+Food,4500,3000,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,1500,False,Medium,33.33333333333333,1,0,False,Low,1500
+Food,100000,80000,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,20000,False,High,20.0,1,0,False,Medium,20000
+Transport,2000,1500,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,25.0,1,0,False,Low,500
+Food,1500,1000,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,500,False,Low,33.33333333333333,1,0,False,Low,500
+Food,2500,2000,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,500,False,Low,20.0,1,0,False,Low,500
+Food,2400,2000,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,400,True,Low,16.666666666666664,1,0,False,Low,400
+Transport,2000,1000,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Transport,2000,500,Rural,Morning,Card,,Student,Youth,Lessthan 200k,Yes,1500,False,Medium,75.0,1,0,False,Low,1500
+Transport,2000,1000,Urban,Morning,Card,,Student,Youth,Lessthan 200k,Yes,1000,False,Medium,50.0,1,0,False,Low,1000
+Food,5000,3000,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,2000,False,High,40.0,1,0,False,Low,2000
+Food,46000,45000,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,1000,False,Medium,2.1739130434782608,1,0,False,Medium,1000
+Food,45000,44000,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,1000,False,Medium,2.2222222222222223,1,0,False,Low,1000
+Food,30000,25000,Rural,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,5000,False,High,16.666666666666664,1,0,False,Low,5000
+Food,279772,3634,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,276138,False,High,98.70108516935218,1,0,False,High,276138
+Accommodation,344534,210107,Urban,Evening,Card,,Student,Youth,200K and above,Yes,134427,False,High,39.017049115617034,1,0,False,Very High,134427
+Transport,284943,96664,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,188279,False,High,66.07602222198827,1,0,False,High,188279
+Groceries,34932,20423,Urban,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,14509,False,High,41.534982251230964,1,0,False,Low,14509
+Transport,185193,95725,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,89468,False,High,48.310681289249594,1,0,False,Medium,89468
+Utilities,59052,49665,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,9387,False,High,15.89615931721195,1,0,False,Medium,9387
+Transport,218448,27132,Rural,Morning,Card,,Employee,Elder,200K and above,Yes,191316,False,High,87.57965282355526,1,0,False,High,191316
+Food,28219,24378,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,3841,False,High,13.611396576774515,1,0,False,Low,3841
+Subscriptions,467422,80514,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,386908,False,High,82.77488008694499,1,0,False,Very High,386908
+Accommodation,478680,361905,Rural,Morning,Cash,,Business,Youth,200K and above,Yes,116775,False,High,24.395211832539484,1,0,False,Very High,116775
+Subscriptions,284958,214690,Rural,Morning,Cash,,Business,Youth,200K and above,Yes,70268,False,High,24.659072565079764,1,0,False,High,70268
+Transport,368683,72852,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,295831,False,High,80.2399351204151,1,0,False,Very High,295831
+Food,155344,49780,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,105564,False,High,67.95499021526419,1,0,False,Medium,105564
+Groceries,170488,126320,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,44168,False,High,25.90680869034771,1,0,False,Medium,44168
+Food,341907,194757,Rural,Evening,Card,,Business,Elder,200K and above,Yes,147150,False,High,43.038019110459864,1,0,False,Very High,147150
+Accommodation,459366,408116,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,51250,False,High,11.156681164909896,1,0,False,Very High,51250
+Subscriptions,423861,50913,Rural,Morning,Cash,,Student,Youth,200K and above,Yes,372948,False,High,87.98827917642812,1,0,False,Very High,372948
+Transport,468898,43733,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,425165,False,High,90.67323810295629,1,0,False,Very High,425165
+Accommodation,422331,94434,Rural,Evening,Mobile_Money,,Parent,Elder,200K and above,Yes,327897,False,High,77.63981332177842,1,0,False,Very High,327897
+Food,15534,2347,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,13187,False,High,84.891206385992,1,0,False,Low,13187
+Transport,393937,106333,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,287604,False,High,73.0076128924168,1,0,False,Very High,287604
+Utilities,423229,186138,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,237091,False,High,56.01955442561828,1,0,False,Very High,237091
+Utilities,138092,26049,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,112043,False,High,81.1364887176665,1,0,False,Medium,112043
+Food,37284,12550,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,24734,False,High,66.33944855702177,1,0,False,Low,24734
+Utilities,302809,29025,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,273784,False,High,90.41474989184601,1,0,False,High,273784
+Subscriptions,479954,401168,Urban,Afternoon,Card,,Student,Youth,200K and above,Yes,78786,False,High,16.415323135133782,1,0,False,Very High,78786
+Food,249540,154506,Urban,Afternoon,Mobile_Money,,Business,Youth,200K and above,Yes,95034,False,High,38.083673960086564,1,0,False,High,95034
+Accommodation,74621,47350,Urban,Morning,Card,,Business,Elder,Lessthan 200k,Yes,27271,False,High,36.5460125165838,1,0,False,Medium,27271
+Groceries,329747,238820,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,90927,False,High,27.57477702602298,1,0,False,High,90927
+Accommodation,273146,182365,Rural,Evening,Cash,,Business,Youth,200K and above,Yes,90781,False,High,33.235339342329745,1,0,False,High,90781
+Food,164624,31835,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,132789,False,High,80.6619933910001,1,0,False,Medium,132789
+Transport,438919,426022,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,12897,False,High,2.938355368530412,1,0,False,Very High,12897
+Utilities,78109,9530,Urban,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,68579,False,High,87.79910125593722,1,0,False,Medium,68579
+Groceries,358598,357470,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,1128,False,Medium,0.31455836340414617,1,0,False,Very High,1128
+Transport,478212,422724,Urban,Evening,Mobile_Money,,Student,Youth,200K and above,Yes,55488,False,High,11.60322200195729,1,0,False,Very High,55488
+Food,75085,39998,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,35087,False,High,46.7297063328228,1,0,False,Medium,35087
+Transport,228224,219035,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,9189,False,High,4.0263074873808185,1,0,False,High,9189
+Groceries,160240,13401,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,146839,False,High,91.63691962056915,1,0,False,Medium,146839
+Transport,15818,11819,Urban,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,3999,False,High,25.28132507270199,1,0,False,Low,3999
+Utilities,339115,312875,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,26240,False,High,7.7377880659953115,1,0,False,Very High,26240
+Transport,456142,422341,Urban,Evening,Card,,Business,Youth,200K and above,Yes,33801,False,High,7.410192440073486,1,0,False,Very High,33801
+Food,93720,87535,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,6185,False,High,6.599445155783185,1,0,False,Medium,6185
+Groceries,10996,8832,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,2164,False,High,19.679883594034195,1,0,False,Low,2164
+Transport,268070,74522,Urban,Morning,Card,,Student,Youth,200K and above,Yes,193548,False,High,72.2005446338643,1,0,False,High,193548
+Food,57258,54316,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,2942,False,High,5.138146634531419,1,0,False,Medium,2942
+Accommodation,182786,38494,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,144292,False,High,78.94040024947206,1,0,False,Medium,144292
+Subscriptions,358682,248580,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,110102,False,High,30.696271348994376,1,0,False,Very High,110102
+Accommodation,265684,48982,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,216702,False,High,81.56381264961384,1,0,False,High,216702
+Utilities,177626,80542,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,97084,False,High,54.65641291252407,1,0,False,Medium,97084
+Utilities,28240,27000,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,1240,False,Medium,4.390934844192635,1,0,False,Low,1240
+Transport,200851,123460,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,77391,False,High,38.531548262144575,1,0,False,High,77391
+Utilities,493894,115852,Rural,Evening,Card,,Student,Youth,200K and above,Yes,378042,False,High,76.54314488533977,1,0,False,Very High,378042
+Groceries,105976,91990,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,13986,False,High,13.19732769683702,1,0,False,Medium,13986
+Transport,233499,94001,Rural,Afternoon,Card,,Business,Youth,200K and above,Yes,139498,False,High,59.74244001044973,1,0,False,High,139498
+Accommodation,94627,22792,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,71835,False,High,75.91385122639416,1,0,False,Medium,71835
+Food,120801,57674,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,63127,False,High,52.25701773991938,1,0,False,Medium,63127
+Utilities,368706,35837,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,332869,False,High,90.2803317548399,1,0,False,Very High,332869
+Groceries,241874,236553,Rural,Evening,Cash,,Employee,Youth,200K and above,Yes,5321,False,High,2.199905736044387,1,0,False,High,5321
+Accommodation,446599,166898,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,279701,False,High,62.62911470916863,1,0,False,Very High,279701
+Food,187012,13405,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,173607,False,High,92.83201078005689,1,0,False,High,173607
+Food,314872,73831,Rural,Evening,Cash,,Business,Youth,200K and above,Yes,241041,False,High,76.5520592494728,1,0,False,High,241041
+Food,294039,51729,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,242310,False,High,82.4074357483191,1,0,False,High,242310
+Utilities,118928,70339,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,48589,False,High,40.85581191981703,1,0,False,Medium,48589
+Groceries,72513,48635,Rural,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,23878,False,High,32.92926785541903,1,0,False,Medium,23878
+Utilities,444293,123171,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,321122,False,High,72.27707841446973,1,0,False,Very High,321122
+Utilities,314165,183489,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,130676,False,High,41.5947034201773,1,0,False,High,130676
+Subscriptions,243675,188390,Rural,Evening,Card,,Business,Youth,200K and above,Yes,55285,False,High,22.68800656612291,1,0,False,High,55285
+Food,301417,286809,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,14608,False,High,4.84644197241695,1,0,False,High,14608
+Accommodation,45213,19222,Rural,Evening,Card,,Business,Youth,Lessthan 200k,Yes,25991,False,High,57.485678897662176,1,0,False,Medium,25991
+Subscriptions,87060,71512,Urban,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,15548,False,High,17.858947852056055,1,0,False,Medium,15548
+Transport,63337,29980,Rural,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,33357,False,High,52.66589829009899,1,0,False,Medium,33357
+Transport,482035,215889,Urban,Morning,Card,,Student,Youth,200K and above,Yes,266146,False,High,55.21300320516145,1,0,False,Very High,266146
+Food,320650,55043,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,265607,False,High,82.83393107749883,1,0,False,High,265607
+Utilities,7731,2306,Rural,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,5425,False,High,70.17203466563188,1,0,False,Low,5425
+Utilities,39103,37487,Urban,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,1616,False,Medium,4.132675242308774,1,0,False,Low,1616
+Subscriptions,329691,16976,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,312715,False,High,94.85093617963487,1,0,False,High,312715
+Transport,295627,246416,Rural,Morning,Card,,Student,Elder,200K and above,Yes,49211,False,High,16.64631444353865,1,0,False,High,49211
+Accommodation,158785,45662,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,113123,False,High,71.24287558648487,1,0,False,Medium,113123
+Food,394343,236598,Urban,Evening,Mobile_Money,,Student,Youth,200K and above,Yes,157745,False,High,40.001977973490085,1,0,False,Very High,157745
+Transport,75919,4377,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,71542,False,High,94.23464481882006,1,0,False,Medium,71542
+Groceries,331798,165385,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,166413,False,High,50.15491353172713,1,0,False,High,166413
+Transport,84739,9790,Urban,Afternoon,Card,,Business,Youth,Lessthan 200k,Yes,74949,False,High,88.44687806086927,1,0,False,Medium,74949
+Transport,399935,109946,Urban,Morning,Card,,Student,Elder,200K and above,Yes,289989,False,High,72.50903271781665,1,0,False,Very High,289989
+Food,497910,422883,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,75027,False,High,15.068385852864976,1,0,False,Very High,75027
+Subscriptions,498877,406599,Rural,Afternoon,Card,,Business,Youth,200K and above,Yes,92278,False,High,18.497144586741822,1,0,False,Very High,92278
+Accommodation,375692,91636,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,284056,False,High,75.60874333230412,1,0,False,Very High,284056
+Subscriptions,45570,18334,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,27236,False,High,59.76739082729866,1,0,False,Medium,27236
+Food,185613,95276,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,90337,False,High,48.66954362032831,1,0,False,High,90337
+Accommodation,93736,83989,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,9747,False,High,10.39835282068789,1,0,False,Medium,9747
+Food,432933,196924,Urban,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,236009,False,High,54.51397791344157,1,0,False,Very High,236009
+Subscriptions,449347,163663,Rural,Morning,Card,,Employee,Elder,200K and above,Yes,285684,False,High,63.577591482751636,1,0,False,Very High,285684
+Food,309490,166149,Urban,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,143341,False,High,46.31522827878122,1,0,False,High,143341
+Food,304712,133045,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,171667,False,High,56.337459634015076,1,0,False,High,171667
+Utilities,172143,5042,Urban,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,167101,False,High,97.07103977507072,1,0,False,Medium,167101
+Utilities,398698,107473,Urban,Afternoon,Cash,,Student,Youth,200K and above,Yes,291225,False,High,73.04400824684348,1,0,False,Very High,291225
+Accommodation,11138,5049,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,6089,False,High,54.66870174178487,1,0,False,Low,6089
+Groceries,115376,103136,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,12240,False,High,10.608792123145195,1,0,False,Medium,12240
+Accommodation,433802,135603,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,298199,False,High,68.7408080184047,1,0,False,Very High,298199
+Utilities,120301,109317,Rural,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,10984,False,High,9.130431168485716,1,0,False,Medium,10984
+Utilities,374582,215418,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,159164,False,High,42.49109674250231,1,0,False,Very High,159164
+Subscriptions,204572,187414,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,17158,False,High,8.387267074672975,1,0,False,High,17158
+Accommodation,121868,39255,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,82613,False,High,67.78891915843371,1,0,False,Medium,82613
+Utilities,104484,55389,Urban,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,49095,False,High,46.98805558745837,1,0,False,Medium,49095
+Utilities,128650,67733,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,60917,False,High,47.350952195880296,1,0,False,Medium,60917
+Food,252876,225119,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,27757,False,High,10.97652604438539,1,0,False,High,27757
+Transport,203020,1811,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,201209,False,High,99.10796965816175,1,0,False,High,201209
+Food,490096,49585,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,440511,False,High,89.88259443047892,1,0,False,Very High,440511
+Transport,66698,61978,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,4720,False,High,7.076673963237279,1,0,False,Medium,4720
+Transport,98173,60473,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,37700,False,High,38.40159718048751,1,0,False,Medium,37700
+Food,478359,8962,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,469397,False,High,98.12651167846744,1,0,False,Very High,469397
+Food,61879,40845,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,21034,False,High,33.99214596228123,1,0,False,Medium,21034
+Utilities,61071,48982,Rural,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,12089,False,High,19.79499271339916,1,0,False,Medium,12089
+Food,417615,69035,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,348580,False,High,83.46922404607115,1,0,False,Very High,348580
+Food,30634,3709,Urban,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,26925,False,High,87.89253770320559,1,0,False,Low,26925
+Utilities,492871,13506,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,479365,False,High,97.25972921920746,1,0,False,Very High,479365
+Accommodation,143528,124196,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,19332,False,High,13.469148876874199,1,0,False,Medium,19332
+Utilities,47286,25327,Rural,Morning,Card,,Business,Youth,Lessthan 200k,Yes,21959,False,High,46.4386922133401,1,0,False,Medium,21959
+Food,80513,10980,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,69533,False,High,86.36245078434538,1,0,False,Medium,69533
+Accommodation,18210,1177,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,17033,False,High,93.53651839648545,1,0,False,Low,17033
+Utilities,8150,1078,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,7072,False,High,86.77300613496932,1,0,False,Low,7072
+Transport,493209,123704,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,369505,False,High,74.91854365999,1,0,False,Very High,369505
+Groceries,304189,130035,Urban,Evening,Mobile_Money,,Employee,Youth,200K and above,Yes,174154,False,High,57.25190588745812,1,0,False,High,174154
+Subscriptions,50001,24990,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,25011,False,High,50.02099958000839,1,0,False,Medium,25011
+Accommodation,465676,160113,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,305563,False,High,65.61708140423815,1,0,False,Very High,305563
+Transport,74733,8540,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,66193,False,High,88.57265197436206,1,0,False,Medium,66193
+Utilities,465249,443788,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,21461,False,High,4.612798737880146,1,0,False,Very High,21461
+Transport,206717,9305,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,197412,False,High,95.49867693513355,1,0,False,High,197412
+Accommodation,401526,135180,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,266346,False,High,66.33343793428071,1,0,False,Very High,266346
+Food,72466,57785,Rural,Afternoon,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,14681,False,High,20.259156017994645,1,0,False,Medium,14681
+Accommodation,64242,40927,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,23315,False,High,36.29245664829862,1,0,False,Medium,23315
+Accommodation,234425,158965,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,75460,False,High,32.18939959475312,1,0,False,High,75460
+Transport,496599,349542,Urban,Evening,Cash,,Parent,Elder,200K and above,Yes,147057,False,High,29.61282644548217,1,0,False,Very High,147057
+Groceries,254751,164454,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,90297,False,High,35.44519943003168,1,0,False,High,90297
+Utilities,2812,1279,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,1533,False,Medium,54.51635846372689,1,0,False,Low,1533
+Subscriptions,357132,190714,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,166418,False,High,46.59845659308043,1,0,False,Very High,166418
+Subscriptions,68895,43396,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,25499,False,High,37.0113941505189,1,0,False,Medium,25499
+Subscriptions,484713,120464,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,364249,False,High,75.14735523907962,1,0,False,Very High,364249
+Transport,294716,39259,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,255457,False,High,86.67904016069707,1,0,False,High,255457
+Groceries,402231,135335,Rural,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,266896,False,High,66.35391106105696,1,0,False,Very High,266896
+Transport,180066,25573,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,154493,False,High,85.7979851832106,1,0,False,Medium,154493
+Food,366811,43194,Rural,Afternoon,Cash,,Parent,Elder,200K and above,Yes,323617,False,High,88.224453465136,1,0,False,Very High,323617
+Utilities,445230,263671,Urban,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,181559,False,High,40.77869865013589,1,0,False,Very High,181559
+Groceries,208716,173439,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,35277,False,High,16.901914563330074,1,0,False,High,35277
+Utilities,68928,33282,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,35646,False,High,51.71483286908079,1,0,False,Medium,35646
+Accommodation,296889,121084,Urban,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,175805,False,High,59.21573382644693,1,0,False,High,175805
+Utilities,357106,115339,Rural,Evening,Cash,,Parent,Youth,200K and above,Yes,241767,False,High,67.70174682027186,1,0,False,Very High,241767
+Subscriptions,424018,184287,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,239731,False,High,56.53792999353801,1,0,False,Very High,239731
+Accommodation,391998,53024,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,338974,False,High,86.4734003744917,1,0,False,Very High,338974
+Accommodation,360368,322598,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,37770,False,High,10.48095280380056,1,0,False,Very High,37770
+Food,322590,185569,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,137021,False,High,42.47527821693171,1,0,False,High,137021
+Utilities,82131,1865,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,80266,False,High,97.72923743775188,1,0,False,Medium,80266
+Food,162217,67436,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,94781,False,High,58.42852475387906,1,0,False,Medium,94781
+Food,209202,125295,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,83907,False,High,40.10812516132733,1,0,False,High,83907
+Utilities,28317,20863,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,7454,False,High,26.323409965744958,1,0,False,Low,7454
+Accommodation,103161,30125,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,73036,False,High,70.79807291515205,1,0,False,Medium,73036
+Accommodation,65077,39756,Urban,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,25321,False,High,38.909292069394716,1,0,False,Medium,25321
+Accommodation,350275,12296,Urban,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,337979,False,High,96.48961530226251,1,0,False,Very High,337979
+Transport,141192,122383,Rural,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,18809,False,High,13.321576293274406,1,0,False,Medium,18809
+Accommodation,429379,279780,Rural,Evening,Card,,Student,Elder,200K and above,Yes,149599,False,High,34.84078168704105,1,0,False,Very High,149599
+Subscriptions,456614,102328,Rural,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,354286,False,High,77.58982422790366,1,0,False,Very High,354286
+Transport,326667,169561,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,157106,False,High,48.09362439426082,1,0,False,High,157106
+Utilities,81831,24634,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,57197,False,High,69.89649399371876,1,0,False,Medium,57197
+Transport,63604,54103,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,9501,False,High,14.937739764794667,1,0,False,Medium,9501
+Groceries,320787,159326,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,161461,False,High,50.33277533067113,1,0,False,High,161461
+Groceries,383771,343914,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,39857,False,High,10.385620591446463,1,0,False,Very High,39857
+Utilities,74362,62360,Rural,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,12002,False,High,16.13996396008714,1,0,False,Medium,12002
+Subscriptions,241954,183931,Urban,Afternoon,Card,,Business,Youth,200K and above,Yes,58023,False,High,23.981004653777163,1,0,False,High,58023
+Accommodation,78314,27116,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,51198,False,High,65.37528411267462,1,0,False,Medium,51198
+Utilities,17831,13970,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,3861,False,High,21.653300431832204,1,0,False,Low,3861
+Subscriptions,202038,139751,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,62287,False,High,30.829348934358887,1,0,False,High,62287
+Groceries,164335,90216,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,74119,False,High,45.102382328779626,1,0,False,Medium,74119
+Subscriptions,338234,153185,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,185049,False,High,54.7103484569854,1,0,False,High,185049
+Subscriptions,402865,72056,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,330809,False,High,82.11410770357315,1,0,False,Very High,330809
+Subscriptions,170795,163907,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,6888,False,High,4.032904944524137,1,0,False,Medium,6888
+Utilities,176303,7000,Urban,Evening,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,169303,False,High,96.02956274141677,1,0,False,Medium,169303
+Transport,388679,63837,Rural,Afternoon,Card,,Student,Elder,200K and above,Yes,324842,False,High,83.57590711100934,1,0,False,Very High,324842
+Utilities,43585,27674,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,15911,False,High,36.505678559137316,1,0,False,Low,15911
+Accommodation,79246,41572,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,37674,False,High,47.5405698710345,1,0,False,Medium,37674
+Accommodation,136954,122373,Rural,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,14581,False,High,10.64664047782467,1,0,False,Medium,14581
+Utilities,432076,131271,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,300805,False,High,69.61853933104362,1,0,False,Very High,300805
+Utilities,352285,345916,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,6369,False,High,1.80791120825468,1,0,False,Very High,6369
+Food,473278,268034,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,205244,False,High,43.36647805306818,1,0,False,Very High,205244
+Groceries,231501,6861,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,224640,False,High,97.03629789936113,1,0,False,High,224640
+Transport,232453,222183,Rural,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,10270,False,High,4.418097421844416,1,0,False,High,10270
+Transport,102136,101874,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,262,True,Low,0.2565207174747396,1,0,False,Medium,262
+Utilities,84300,34242,Urban,Evening,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,50058,False,High,59.380782918149464,1,0,False,Medium,50058
+Food,255995,162819,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,93176,False,High,36.39758589034942,1,0,False,High,93176
+Groceries,344312,202369,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,141943,False,High,41.22510978414926,1,0,False,Very High,141943
+Transport,255375,34804,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,220571,False,High,86.37141458639256,1,0,False,High,220571
+Food,164313,72796,Urban,Afternoon,Card,,Parent,Elder,Lessthan 200k,Yes,91517,False,High,55.69674949638799,1,0,False,Medium,91517
+Food,154874,12718,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,142156,False,High,91.78816328111884,1,0,False,Medium,142156
+Transport,73436,5830,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,67606,False,High,92.06111443978429,1,0,False,Medium,67606
+Utilities,77117,7559,Urban,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,69558,False,High,90.19801081473605,1,0,False,Medium,69558
+Utilities,396346,138654,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,257692,False,High,65.01692965237444,1,0,False,Very High,257692
+Groceries,337525,237894,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,99631,False,High,29.518109769646696,1,0,False,High,99631
+Food,126268,5929,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,120339,False,High,95.30443184338074,1,0,False,Medium,120339
+Subscriptions,161388,30574,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,130814,False,High,81.05559273304087,1,0,False,Medium,130814
+Groceries,273837,89914,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,183923,False,High,67.16513838524378,1,0,False,High,183923
+Transport,129034,26617,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,102417,False,High,79.37210347660306,1,0,False,Medium,102417
+Utilities,73540,6306,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,67234,False,High,91.42507478923035,1,0,False,Medium,67234
+Groceries,137258,70003,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,67255,False,High,48.99896545192266,1,0,False,Medium,67255
+Food,111545,91586,Rural,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,19959,False,High,17.893226948765072,1,0,False,Medium,19959
+Subscriptions,393104,384773,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,8331,False,High,2.1192864992470186,1,0,False,Very High,8331
+Groceries,377076,39850,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,337226,False,High,89.43183867443167,1,0,False,Very High,337226
+Transport,357786,341207,Urban,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,16579,False,High,4.63377549708485,1,0,False,Very High,16579
+Transport,110732,106882,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,3850,False,High,3.4768630567496297,1,0,False,Medium,3850
+Food,343413,180894,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,162519,False,High,47.32464991133126,1,0,False,Very High,162519
+Subscriptions,430313,402092,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,28221,False,High,6.55824946027659,1,0,False,Very High,28221
+Accommodation,105682,44426,Rural,Evening,Card,,Parent,Elder,Lessthan 200k,Yes,61256,False,High,57.962566946121385,1,0,False,Medium,61256
+Transport,234190,85771,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,148419,False,High,63.375464366539994,1,0,False,High,148419
+Subscriptions,40850,2243,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,38607,False,High,94.50917992656058,1,0,False,Low,38607
+Groceries,428306,22286,Rural,Evening,Cash,,Business,Elder,200K and above,Yes,406020,False,High,94.7967107628658,1,0,False,Very High,406020
+Accommodation,140507,61771,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,78736,False,High,56.03706576896524,1,0,False,Medium,78736
+Utilities,279427,210024,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,69403,False,High,24.837614117461808,1,0,False,High,69403
+Utilities,340220,115699,Rural,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,224521,False,High,65.99288695549939,1,0,False,Very High,224521
+Subscriptions,24015,15019,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,8996,False,High,37.459920882781596,1,0,False,Low,8996
+Food,11510,6622,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,4888,False,High,42.467419635099915,1,0,False,Low,4888
+Subscriptions,212082,147870,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,64212,False,High,30.276968342433584,1,0,False,High,64212
+Food,464548,257836,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,206712,False,High,44.497446980721044,1,0,False,Very High,206712
+Transport,254395,27216,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,227179,False,High,89.3016765266613,1,0,False,High,227179
+Transport,106275,30960,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,75315,False,High,70.86803105151729,1,0,False,Medium,75315
+Subscriptions,440072,327199,Urban,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,112873,False,High,25.648757476049372,1,0,False,Very High,112873
+Accommodation,289666,281895,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,7771,False,High,2.682744954533842,1,0,False,High,7771
+Transport,83663,12302,Rural,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,71361,False,High,85.29576993414054,1,0,False,Medium,71361
+Accommodation,120297,39170,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,81127,False,High,67.43892200137992,1,0,False,Medium,81127
+Groceries,222358,211995,Rural,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,10363,False,High,4.660502433013429,1,0,False,High,10363
+Groceries,351702,344118,Urban,Afternoon,Mobile_Money,,Employee,#NAME?,200K and above,Yes,7584,False,High,2.1563710186464675,1,0,False,Very High,7584
+Utilities,258051,236557,Rural,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,21494,False,High,8.329361250295484,1,0,False,High,21494
+Transport,152355,47088,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,105267,False,High,69.0932361917889,1,0,False,Medium,105267
+Accommodation,491559,52094,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,439465,False,High,89.4022894505034,1,0,False,Very High,439465
+Utilities,408366,403637,Urban,Morning,Card,,Business,Elder,200K and above,Yes,4729,False,High,1.1580298065950643,1,0,False,Very High,4729
+Accommodation,406851,73904,Rural,Afternoon,Card,,Student,Elder,200K and above,Yes,332947,False,High,81.83511899933883,1,0,False,Very High,332947
+Food,367117,179683,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,187434,False,High,51.055658005485995,1,0,False,Very High,187434
+Groceries,477490,172624,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,304866,False,High,63.84761984544179,1,0,False,Very High,304866
+Utilities,105826,69256,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,36570,False,High,34.556725190406894,1,0,False,Medium,36570
+Food,34154,33917,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,237,True,Low,0.6939157931721028,1,0,False,Low,237
+Subscriptions,290049,147394,Urban,Afternoon,Mobile_Money,,Business,Youth,200K and above,Yes,142655,False,High,49.1830690676403,1,0,False,High,142655
+Food,393913,341885,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,52028,False,High,13.207992627813756,1,0,False,Very High,52028
+Groceries,252862,196898,Rural,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,55964,False,High,22.132230228345897,1,0,False,High,55964
+Accommodation,336930,266936,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,69994,False,High,20.774048021844298,1,0,False,High,69994
+Subscriptions,202514,86079,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,116435,False,High,57.49479048362088,1,0,False,High,116435
+Groceries,65375,37436,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,27939,False,High,42.73652007648184,1,0,False,Medium,27939
+Groceries,60185,41444,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,18741,False,High,31.138988119963447,1,0,False,Medium,18741
+Groceries,486688,449424,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,37264,False,High,7.656650667368006,1,0,False,Very High,37264
+Accommodation,31384,5567,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,25817,False,High,82.26166199337241,1,0,False,Low,25817
+Accommodation,400328,345801,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,54527,False,High,13.620581123478747,1,0,False,Very High,54527
+Subscriptions,159698,87465,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,72233,False,High,45.23099850968703,1,0,False,Medium,72233
+Transport,219874,47710,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,172164,False,High,78.30120887417338,1,0,False,High,172164
+Groceries,391599,270364,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,121235,False,High,30.95896567662328,1,0,False,Very High,121235
+Groceries,490267,244121,Urban,Afternoon,Card,,Employee,Elder,200K and above,Yes,246146,False,High,50.20652012066894,1,0,False,Very High,246146
+Groceries,159415,38676,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,120739,False,High,75.7387949691058,1,0,False,Medium,120739
+Food,15181,12428,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,2753,False,High,18.13451024306699,1,0,False,Low,2753
+Food,326640,14690,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,311950,False,High,95.50269409747735,1,0,False,High,311950
+Accommodation,492316,3183,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,489133,False,High,99.35346403529441,1,0,False,Very High,489133
+Food,388292,8869,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,379423,False,High,97.71589422393457,1,0,False,Very High,379423
+Accommodation,450096,176671,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,273425,False,High,60.74815150545662,1,0,False,Very High,273425
+Accommodation,66356,46061,Urban,Evening,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,20295,False,High,30.58502622219543,1,0,False,Medium,20295
+Accommodation,363007,14557,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,348450,False,High,95.98988449258555,1,0,False,Very High,348450
+Accommodation,353817,269283,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,84534,False,High,23.89201197229076,1,0,False,Very High,84534
+Accommodation,261433,260378,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,1055,False,Medium,0.40354507655881233,1,0,False,High,1055
+Groceries,27623,5421,Rural,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,22202,False,High,80.37504977735944,1,0,False,Low,22202
+Subscriptions,12606,11155,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,1451,False,Medium,11.510391876884023,1,0,False,Low,1451
+Transport,284778,276835,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,7943,False,High,2.789190176207432,1,0,False,High,7943
+Accommodation,317788,258183,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,59605,False,High,18.756214835047263,1,0,False,High,59605
+Transport,309537,231092,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,78445,False,High,25.34268924231998,1,0,False,High,78445
+Accommodation,173526,34763,Rural,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,138763,False,High,79.96669087053236,1,0,False,Medium,138763
+Groceries,322868,244067,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,78801,False,High,24.406568628665585,1,0,False,High,78801
+Food,148519,63676,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,84843,False,High,57.12602427972179,1,0,False,Medium,84843
+Food,2625,2180,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,445,True,Low,16.952380952380953,1,0,False,Low,445
+Subscriptions,415989,10864,Rural,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,405125,False,High,97.38839248153197,1,0,False,Very High,405125
+Utilities,220627,91526,Rural,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,129101,False,High,58.51550354217751,1,0,False,High,129101
+Groceries,254482,140897,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,113585,False,High,44.633805141424546,1,0,False,High,113585
+Utilities,287342,118532,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,168810,False,High,58.74880804059275,1,0,False,High,168810
+Transport,263359,53756,Rural,Afternoon,Cash,,Parent,Elder,200K and above,Yes,209603,False,High,79.5883186069206,1,0,False,High,209603
+Groceries,235976,8147,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,227829,False,High,96.5475302573143,1,0,False,High,227829
+Food,133699,87376,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,46323,False,High,34.64722997180233,1,0,False,Medium,46323
+Groceries,303482,17494,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,285988,False,High,94.23557245569754,1,0,False,High,285988
+Utilities,311899,221535,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,90364,False,High,28.972199333758685,1,0,False,High,90364
+Utilities,37407,10741,Urban,Morning,Card,,Business,Elder,Lessthan 200k,Yes,26666,False,High,71.28612291817039,1,0,False,Low,26666
+Transport,197350,184791,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,12559,False,High,6.363820623258171,1,0,False,High,12559
+Subscriptions,343109,290639,Urban,Morning,Card,,Business,Youth,200K and above,Yes,52470,False,High,15.292516372348148,1,0,False,Very High,52470
+Transport,54416,30126,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,24290,False,High,44.63760658629815,1,0,False,Medium,24290
+Utilities,486008,166414,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,319594,False,High,65.7589998518543,1,0,False,Very High,319594
+Food,392051,327666,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,64385,False,High,16.422608283106026,1,0,False,Very High,64385
+Utilities,106644,12980,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,93664,False,High,87.82866359101308,1,0,False,Medium,93664
+Subscriptions,381181,198245,Urban,Evening,Cash,,Parent,Youth,200K and above,Yes,182936,False,High,47.991898861695624,1,0,False,Very High,182936
+Groceries,264307,114857,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,149450,False,High,56.54409455670868,1,0,False,High,149450
+Groceries,159731,95818,Urban,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,63913,False,High,40.012896682547535,1,0,False,Medium,63913
+Transport,106506,25374,Urban,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,81132,False,High,76.17599008506562,1,0,False,Medium,81132
+Accommodation,454248,280668,Rural,Morning,Mobile_Money,,Parent,Elder,200K and above,Yes,173580,False,High,38.21260632958208,1,0,False,Very High,173580
+Utilities,337959,277631,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,60328,False,High,17.850686029962215,1,0,False,High,60328
+Subscriptions,98906,27116,Rural,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,71790,False,High,72.58406972276707,1,0,False,Medium,71790
+Groceries,183718,44227,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,139491,False,High,75.92669199534069,1,0,False,Medium,139491
+Food,499847,39602,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,460245,False,High,92.07717561573841,1,0,False,Very High,460245
+Accommodation,192896,1891,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,191005,False,High,99.01967899800928,1,0,False,High,191005
+Subscriptions,57861,32841,Rural,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,25020,False,High,43.241561673666205,1,0,False,Medium,25020
+Food,25328,24344,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,984,False,Low,3.885028427037271,1,0,False,Low,984
+Groceries,58192,11153,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,47039,False,High,80.83413527632665,1,0,False,Medium,47039
+Food,304466,220164,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,84302,False,High,27.688477531152905,1,0,False,High,84302
+Groceries,262459,127258,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,135201,False,High,51.513188726620164,1,0,False,High,135201
+Subscriptions,45398,33812,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,11586,False,High,25.52094805938588,1,0,False,Medium,11586
+Groceries,316305,82865,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,233440,False,High,73.80218460030666,1,0,False,High,233440
+Transport,149027,16094,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,132933,False,High,89.20061465372046,1,0,False,Medium,132933
+Groceries,231811,216606,Rural,Morning,Cash,,Student,Youth,200K and above,Yes,15205,False,High,6.559222815138195,1,0,False,High,15205
+Transport,386345,102050,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,284295,False,High,73.58578472608679,1,0,False,Very High,284295
+Transport,197101,26051,Rural,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,171050,False,High,86.78291840224047,1,0,False,High,171050
+Utilities,390672,45058,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,345614,False,High,88.46653970594258,1,0,False,Very High,345614
+Groceries,347713,70357,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,277356,False,High,79.76578385047438,1,0,False,Very High,277356
+Food,132403,66646,Rural,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,65757,False,High,49.66428253136258,1,0,False,Medium,65757
+Subscriptions,254753,150534,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,104219,False,High,40.90982245547648,1,0,False,High,104219
+Groceries,452326,426834,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,25492,False,High,5.635758280532182,1,0,False,Very High,25492
+Subscriptions,451302,286636,Rural,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,164666,False,High,36.486875750606025,1,0,False,Very High,164666
+Accommodation,357083,38220,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,318863,False,High,89.29660611118423,1,0,False,Very High,318863
+Utilities,277915,65398,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,212517,False,High,76.46834463774896,1,0,False,High,212517
+Subscriptions,9214,7976,Urban,Morning,Card,,Business,Elder,Lessthan 200k,Yes,1238,False,Medium,13.43607553722596,1,0,False,Low,1238
+Accommodation,337238,131751,Urban,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,205487,False,High,60.932338585805866,1,0,False,High,205487
+Accommodation,380477,164028,Urban,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,216449,False,High,56.88885267703435,1,0,False,Very High,216449
+Utilities,215679,118044,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,97635,False,High,45.268663152184494,1,0,False,High,97635
+Transport,208552,35278,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,173274,False,High,83.08431470328743,1,0,False,High,173274
+Groceries,347472,285569,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,61903,False,High,17.815248422894506,1,0,False,Very High,61903
+Subscriptions,391858,363423,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,28435,False,High,7.256455144465597,1,0,False,Very High,28435
+Food,220778,5865,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,214913,False,High,97.34348531103643,1,0,False,High,214913
+Food,103472,92489,Rural,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,10983,False,High,10.614465749188186,1,0,False,Medium,10983
+Subscriptions,115456,84314,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,31142,False,High,26.97304600886918,1,0,False,Medium,31142
+Food,415982,193843,Urban,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,222139,False,High,53.401108701818835,1,0,False,Very High,222139
+Utilities,220752,96093,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,124659,False,High,56.470156555773,1,0,False,High,124659
+Food,202300,98546,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,103754,False,High,51.287197231833915,1,0,False,High,103754
+Utilities,117922,56881,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,61041,False,High,51.763877817540404,1,0,False,Medium,61041
+Transport,489649,1342,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,488307,False,High,99.72592612258985,1,0,False,Very High,488307
+Food,333640,287797,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,45843,False,High,13.740258961755186,1,0,False,High,45843
+Accommodation,152298,124569,Rural,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,27729,False,High,18.20706772249143,1,0,False,Medium,27729
+Subscriptions,197583,145172,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,52411,False,High,26.526067526052344,1,0,False,High,52411
+Accommodation,223218,118419,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,104799,False,High,46.949170765798456,1,0,False,High,104799
+Utilities,138895,120177,Urban,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,18718,False,High,13.476367039850246,1,0,False,Medium,18718
+Groceries,278861,55696,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,223165,False,High,80.02732544170752,1,0,False,High,223165
+Utilities,237294,91689,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,145605,False,High,61.360590659687986,1,0,False,High,145605
+Food,313414,219536,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,93878,False,High,29.953352434798703,1,0,False,High,93878
+Transport,132847,108390,Urban,Morning,Card,,Student,Elder,Lessthan 200k,Yes,24457,False,High,18.40990011065361,1,0,False,Medium,24457
+Accommodation,78666,39658,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,39008,False,High,49.58686090560089,1,0,False,Medium,39008
+Food,373496,138726,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,234770,False,High,62.85743354681175,1,0,False,Very High,234770
+Accommodation,144043,117412,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,26631,False,High,18.488229209333323,1,0,False,Medium,26631
+Transport,247875,230613,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,17262,False,High,6.963993948562784,1,0,False,High,17262
+Subscriptions,24037,9057,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,14980,False,High,62.32058909181678,1,0,False,Low,14980
+Transport,203572,134068,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,69504,False,High,34.14221995166329,1,0,False,High,69504
+Food,115883,2817,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,113066,False,High,97.56909986797028,1,0,False,Medium,113066
+Accommodation,340532,303224,Rural,Morning,Card,,Employee,Elder,200K and above,Yes,37308,False,High,10.955798573995983,1,0,False,Very High,37308
+Transport,491690,69003,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,422687,False,High,85.96615753828631,1,0,False,Very High,422687
+Transport,308025,127903,Urban,Morning,Card,,Business,Youth,200K and above,Yes,180122,False,High,58.47642236831426,1,0,False,High,180122
+Groceries,398317,118277,Urban,Evening,Mobile_Money,,Student,Youth,200K and above,Yes,280040,False,High,70.30581170273928,1,0,False,Very High,280040
+Transport,327822,241871,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,85951,False,High,26.21880166675818,1,0,False,High,85951
+Accommodation,7668,4165,Rural,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,3503,False,High,45.683359415753785,1,0,False,Low,3503
+Food,349848,273050,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,76798,False,High,21.95181907571288,1,0,False,Very High,76798
+Subscriptions,315154,180621,Urban,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,134533,False,High,42.68801919061792,1,0,False,High,134533
+Accommodation,328432,40579,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,287853,False,High,87.6446265893701,1,0,False,High,287853
+Accommodation,44186,10919,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,33267,False,High,75.28855293531888,1,0,False,Low,33267
+Groceries,406089,115700,Urban,Evening,Mobile_Money,,Employee,Elder,200K and above,Yes,290389,False,High,71.50870868208693,1,0,False,Very High,290389
+Subscriptions,360213,82911,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,277302,False,High,76.98278518543195,1,0,False,Very High,277302
+Accommodation,60202,56360,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,3842,False,High,6.38184777914355,1,0,False,Medium,3842
+Transport,283152,235900,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,47252,False,High,16.687856698875517,1,0,False,High,47252
+Groceries,485190,309908,Urban,Afternoon,Card,,Parent,Elder,200K and above,Yes,175282,False,High,36.1264659205672,1,0,False,Very High,175282
+Utilities,314318,59478,Rural,Afternoon,Card,,Parent,Elder,200K and above,Yes,254840,False,High,81.07712571344943,1,0,False,High,254840
+Utilities,452783,137972,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,314811,False,High,69.52800789782302,1,0,False,Very High,314811
+Utilities,242898,140470,Rural,Evening,Cash,,Business,Youth,200K and above,Yes,102428,False,High,42.16914095628618,1,0,False,High,102428
+Subscriptions,180619,151738,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,28881,False,High,15.99001212497024,1,0,False,Medium,28881
+Utilities,120464,16850,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,103614,False,High,86.0124186478948,1,0,False,Medium,103614
+Accommodation,193515,125865,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,67650,False,High,34.958530346484764,1,0,False,High,67650
+Subscriptions,203851,58038,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,145813,False,High,71.52920515474538,1,0,False,High,145813
+Transport,375160,103739,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,271421,False,High,72.34806482567437,1,0,False,Very High,271421
+Transport,240305,187820,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,52485,False,High,21.840993737125736,1,0,False,High,52485
+Utilities,77603,8937,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,68666,False,High,88.48369264074843,1,0,False,Medium,68666
+Transport,482995,332929,Urban,Afternoon,Card,,Business,Elder,200K and above,Yes,150066,False,High,31.069886851830763,1,0,False,Very High,150066
+Transport,248826,103669,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,145157,False,High,58.33674937506531,1,0,False,High,145157
+Subscriptions,348864,150193,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,198671,False,High,56.94797972849018,1,0,False,Very High,198671
+Transport,222892,60406,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,162486,False,High,72.89898246684493,1,0,False,High,162486
+Subscriptions,94557,78277,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,16280,False,High,17.2171282929873,1,0,False,Medium,16280
+Utilities,389955,167406,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,222549,False,High,57.070431203600414,1,0,False,Very High,222549
+Transport,297946,88959,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,208987,False,High,70.14257617152101,1,0,False,High,208987
+Subscriptions,440980,282425,Urban,Evening,Cash,,Parent,Elder,200K and above,Yes,158555,False,High,35.955145358066126,1,0,False,Very High,158555
+Utilities,41774,2388,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,39386,False,High,94.28352563795663,1,0,False,Low,39386
+Subscriptions,235177,34684,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,200493,False,High,85.25195916267322,1,0,False,High,200493
+Groceries,268859,30420,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,238439,False,High,88.6855191754786,1,0,False,High,238439
+Transport,87754,53828,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,33926,False,High,38.6603459671354,1,0,False,Medium,33926
+Food,239002,135204,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,103798,False,High,43.42976209404105,1,0,False,High,103798
+Groceries,267258,178414,Urban,Morning,Card,,Business,Youth,200K and above,Yes,88844,False,High,33.242784126200156,1,0,False,High,88844
+Utilities,419204,380512,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,38692,False,High,9.229873760746559,1,0,False,Very High,38692
+Groceries,147368,28707,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,118661,False,High,80.52019434341241,1,0,False,Medium,118661
+Groceries,433356,190612,Rural,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,242744,False,High,56.014916142847916,1,0,False,Very High,242744
+Subscriptions,391739,163334,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,228405,False,High,58.30540232144361,1,0,False,Very High,228405
+Food,337159,121003,Urban,Afternoon,Card,,Parent,Elder,200K and above,Yes,216156,False,High,64.11099807509217,1,0,False,High,216156
+Transport,186355,49622,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,136733,False,High,73.37232701027608,1,0,False,High,136733
+Utilities,434697,226519,Urban,Morning,Card,,Student,Youth,200K and above,Yes,208178,False,High,47.890369613776954,1,0,False,Very High,208178
+Groceries,446521,234733,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,211788,False,High,47.43069194953877,1,0,False,Very High,211788
+Food,73326,40502,Urban,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,32824,False,High,44.76447644764476,1,0,False,Medium,32824
+Accommodation,455192,270123,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,185069,False,High,40.657348986801175,1,0,False,Very High,185069
+Subscriptions,247266,166189,Rural,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,81077,False,High,32.789384711201706,1,0,False,High,81077
+Transport,166099,161919,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,4180,False,High,2.5165714423325847,1,0,False,Medium,4180
+Utilities,492787,53186,Rural,Afternoon,Card,,Employee,Elder,200K and above,Yes,439601,False,High,89.20710164837953,1,0,False,Very High,439601
+Subscriptions,66731,29666,Rural,Morning,Card,,Student,Elder,Lessthan 200k,Yes,37065,False,High,55.54390013636841,1,0,False,Medium,37065
+Food,271342,188966,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,82376,False,High,30.35873547036581,1,0,False,High,82376
+Accommodation,33239,20941,Rural,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,12298,False,High,36.99870633893919,1,0,False,Low,12298
+Food,335918,250496,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,85422,False,High,25.429420275186203,1,0,False,High,85422
+Accommodation,227167,169734,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,57433,False,High,25.282281317268797,1,0,False,High,57433
+Food,63724,48771,Rural,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,14953,False,High,23.465256418303937,1,0,False,Medium,14953
+Accommodation,363359,183987,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,179372,False,High,49.364953117990744,1,0,False,Very High,179372
+Accommodation,72251,32057,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,40194,False,High,55.63106392991101,1,0,False,Medium,40194
+Food,213271,23241,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,190030,False,High,89.10259716510917,1,0,False,High,190030
+Groceries,492301,99212,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,393089,False,High,79.84728854907871,1,0,False,Very High,393089
+Transport,474637,334389,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,140248,False,High,29.548475993232724,1,0,False,Very High,140248
+Groceries,363441,33549,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,329892,False,High,90.76906568053687,1,0,False,Very High,329892
+Food,49545,20631,Urban,Afternoon,Card,,Parent,Elder,Lessthan 200k,Yes,28914,False,High,58.35906751438087,1,0,False,Medium,28914
+Groceries,429453,386737,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,42716,False,High,9.946606497102128,1,0,False,Very High,42716
+Groceries,408133,382050,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,26083,False,High,6.39080887847834,1,0,False,Very High,26083
+Transport,349964,195491,Urban,Afternoon,Cash,,Student,Youth,200K and above,Yes,154473,False,High,44.13968293881656,1,0,False,Very High,154473
+Accommodation,466738,39880,Urban,Evening,Mobile_Money,,Employee,Youth,200K and above,Yes,426858,False,High,91.45559178811239,1,0,False,Very High,426858
+Accommodation,362898,24286,Urban,Morning,Card,,Parent,Elder,200K and above,Yes,338612,False,High,93.30776140954208,1,0,False,Very High,338612
+Transport,43763,9399,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,34364,False,High,78.52295317962663,1,0,False,Low,34364
+Accommodation,254376,252220,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,2156,False,High,0.8475642356197126,1,0,False,High,2156
+Transport,194908,145502,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,49406,False,High,25.34836948714265,1,0,False,High,49406
+Subscriptions,39904,34612,Rural,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,5292,False,High,13.261828388131516,1,0,False,Low,5292
+Transport,468394,426415,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,41979,False,High,8.962326588299593,1,0,False,Very High,41979
+Transport,233268,44609,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,188659,False,High,80.87650256357495,1,0,False,High,188659
+Utilities,213081,4713,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,208368,False,High,97.78816506398975,1,0,False,High,208368
+Food,354127,81799,Rural,Morning,Cash,,Student,Youth,200K and above,Yes,272328,False,High,76.9012247018725,1,0,False,Very High,272328
+Food,72470,2165,Rural,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,70305,False,High,97.01255692010487,1,0,False,Medium,70305
+Utilities,240513,142812,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,97701,False,High,40.62192064462212,1,0,False,High,97701
+Transport,354238,235807,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,118431,False,High,33.432607456004156,1,0,False,Very High,118431
+Groceries,244528,73676,Rural,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,170852,False,High,69.87011712360139,1,0,False,High,170852
+Food,38934,16452,Rural,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,22482,False,High,57.74387424872862,1,0,False,Low,22482
+Transport,450151,156429,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,293722,False,High,65.24966066941982,1,0,False,Very High,293722
+Accommodation,276563,86793,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,189770,False,High,68.61727707610925,1,0,False,High,189770
+Food,191785,83398,Rural,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,108387,False,High,56.5148473551112,1,0,False,High,108387
+Food,253021,190269,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,62752,False,High,24.801103465720235,1,0,False,High,62752
+Food,422458,350847,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,71611,False,High,16.951034185646858,1,0,False,Very High,71611
+Groceries,221785,145187,Urban,Morning,Card,,Student,Youth,200K and above,Yes,76598,False,High,34.53705164911965,1,0,False,High,76598
+Utilities,184427,45234,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,139193,False,High,75.47322246742614,1,0,False,Medium,139193
+Food,142482,138741,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,3741,False,High,2.6255948119762498,1,0,False,Medium,3741
+Utilities,404691,69881,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,334810,False,High,82.73225745074637,1,0,False,Very High,334810
+Transport,59992,37804,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,22188,False,High,36.98493132417656,1,0,False,Medium,22188
+Transport,407323,26952,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,380371,False,High,93.38313819745018,1,0,False,Very High,380371
+Food,169694,98490,Urban,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,71204,False,High,41.960234304100325,1,0,False,Medium,71204
+Groceries,238528,43467,Urban,Morning,Card,,Student,Elder,200K and above,Yes,195061,False,High,81.77698215723102,1,0,False,High,195061
+Transport,269013,207296,Rural,Morning,Card,,Parent,Youth,200K and above,Yes,61717,False,High,22.942013954715943,1,0,False,High,61717
+Food,167889,88060,Rural,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,79829,False,High,47.54867799558041,1,0,False,Medium,79829
+Groceries,232480,63338,Rural,Evening,Cash,,Parent,Elder,200K and above,Yes,169142,False,High,72.75550584996559,1,0,False,High,169142
+Accommodation,168553,160179,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,8374,False,High,4.968170249120455,1,0,False,Medium,8374
+Food,210469,205867,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,4602,False,High,2.1865452869543733,1,0,False,High,4602
+Transport,112947,44619,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,68328,False,High,60.49563069404233,1,0,False,Medium,68328
+Subscriptions,358704,97288,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,261416,False,High,72.8779160533476,1,0,False,Very High,261416
+Accommodation,287739,91811,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,195928,False,High,68.09226416995958,1,0,False,High,195928
+Food,413249,404915,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,8334,False,High,2.016701794801681,1,0,False,Very High,8334
+Accommodation,15754,2875,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,12879,False,High,81.75066649739749,1,0,False,Low,12879
+Utilities,448790,356441,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,92349,False,High,20.577330154415204,1,0,False,Very High,92349
+Accommodation,386335,282780,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,103555,False,High,26.80445727153895,1,0,False,Very High,103555
+Groceries,257550,84366,Urban,Evening,Cash,,Student,Elder,200K and above,Yes,173184,False,High,67.24286546301688,1,0,False,High,173184
+Transport,97275,78364,Rural,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,18911,False,High,19.44076072988949,1,0,False,Medium,18911
+Food,213565,12485,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,201080,False,High,94.15400463559104,1,0,False,High,201080
+Food,218015,213095,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,4920,False,High,2.2567254546705504,1,0,False,High,4920
+Transport,44082,13951,Urban,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,30131,False,High,68.35216188013248,1,0,False,Low,30131
+Transport,145762,66656,Rural,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,79106,False,High,54.27066039159726,1,0,False,Medium,79106
+Groceries,275632,223937,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,51695,False,High,18.755079236082896,1,0,False,High,51695
+Subscriptions,237367,188872,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,48495,False,High,20.430388385917166,1,0,False,High,48495
+Utilities,482974,224142,Rural,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,258832,False,High,53.59129062848103,1,0,False,Very High,258832
+Accommodation,277518,245131,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,32387,False,High,11.670234002839456,1,0,False,High,32387
+Utilities,67263,21561,Urban,Morning,Card,,Business,Elder,Lessthan 200k,Yes,45702,False,High,67.9452299183801,1,0,False,Medium,45702
+Groceries,481964,18873,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,463091,False,High,96.08414736370351,1,0,False,Very High,463091
+Subscriptions,269937,200440,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,69497,False,High,25.74563694491678,1,0,False,High,69497
+Utilities,158313,136488,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,21825,False,High,13.785980936499215,1,0,False,Medium,21825
+Food,274552,129369,Rural,Morning,Card,,Employee,Youth,200K and above,Yes,145183,False,High,52.87996445117865,1,0,False,High,145183
+Subscriptions,243650,230393,Urban,Evening,Mobile_Money,,Parent,Elder,200K and above,Yes,13257,False,High,5.441001436486763,1,0,False,High,13257
+Transport,128335,58461,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,69874,False,High,54.446565629017805,1,0,False,Medium,69874
+Utilities,149385,116909,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,32476,False,High,21.739799846035414,1,0,False,Medium,32476
+Groceries,135985,68609,Rural,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,67376,False,High,49.54664117365886,1,0,False,Medium,67376
+Transport,434151,13066,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,421085,False,High,96.99044802384424,1,0,False,Very High,421085
+Utilities,382615,77950,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,304665,False,High,79.62704023626883,1,0,False,Very High,304665
+Food,69839,66713,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,3126,False,High,4.476009106659603,1,0,False,Medium,3126
+Accommodation,455176,276588,Urban,Morning,Card,,Parent,Elder,200K and above,Yes,178588,False,High,39.23493330052551,1,0,False,Very High,178588
+Subscriptions,409721,387956,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,21765,False,High,5.312151439638193,1,0,False,Very High,21765
+Utilities,417602,17512,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,400090,False,High,95.80653349361353,1,0,False,Very High,400090
+Food,471062,286088,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,184974,False,High,39.26744250226085,1,0,False,Very High,184974
+Food,269365,107519,Rural,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,161846,False,High,60.08427226996827,1,0,False,High,161846
+Utilities,62193,7797,Rural,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,54396,False,High,87.46321933336549,1,0,False,Medium,54396
+Food,484978,194697,Urban,Evening,Cash,,Student,Elder,200K and above,Yes,290281,False,High,59.85446762533558,1,0,False,Very High,290281
+Transport,393948,231132,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,162816,False,High,41.32931249809619,1,0,False,Very High,162816
+Accommodation,284860,63467,Rural,Evening,Cash,,Parent,Youth,200K and above,Yes,221393,False,High,77.71993259846943,1,0,False,High,221393
+Groceries,382033,342356,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,39677,False,High,10.385752016187084,1,0,False,Very High,39677
+Subscriptions,282658,2482,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,280176,False,High,99.12190703960263,1,0,False,High,280176
+Food,82834,30894,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,51940,False,High,62.70372069440086,1,0,False,Medium,51940
+Groceries,424260,46331,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,377929,False,High,89.07957384622637,1,0,False,Very High,377929
+Transport,215238,2655,Urban,Morning,Card,,Employee,Youth,200K and above,Yes,212583,False,High,98.76648175508042,1,0,False,High,212583
+Utilities,387344,236431,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,150913,False,High,38.96097525713578,1,0,False,Very High,150913
+Utilities,237839,179217,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,58622,False,High,24.647765925689228,1,0,False,High,58622
+Food,317616,115816,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,201800,False,High,63.535842023071886,1,0,False,High,201800
+Groceries,449328,2405,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,446923,False,High,99.46475625823452,1,0,False,Very High,446923
+Utilities,44487,25893,Rural,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,18594,False,High,41.796479870523974,1,0,False,Low,18594
+Groceries,457492,408682,Urban,Evening,Cash,,Employee,Elder,200K and above,Yes,48810,False,High,10.66903902144737,1,0,False,Very High,48810
+Food,266849,104672,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,162177,False,High,60.77482021667685,1,0,False,High,162177
+Accommodation,476406,56274,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,420132,False,High,88.18780619891437,1,0,False,Very High,420132
+Transport,264315,46225,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,218090,False,High,82.51139738569509,1,0,False,High,218090
+Accommodation,303604,824,Urban,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,302780,False,High,99.7285938261683,1,0,False,High,302780
+Accommodation,15853,12403,Rural,Evening,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,3450,False,High,21.762442439916736,1,0,False,Low,3450
+Transport,304984,10434,Urban,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,294550,False,High,96.57883692259266,1,0,False,High,294550
+Groceries,154225,139012,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,15213,False,High,9.864159507213486,1,0,False,Medium,15213
+Subscriptions,22762,7166,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,15596,False,High,68.51770494684123,1,0,False,Low,15596
+Utilities,207381,159346,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,48035,False,High,23.16268124852325,1,0,False,High,48035
+Food,104367,49503,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,54864,False,High,52.568340567420734,1,0,False,Medium,54864
+Transport,38906,5654,Urban,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,33252,False,High,85.46753714080091,1,0,False,Low,33252
+Groceries,387083,315509,Rural,Evening,Cash,,Parent,Elder,200K and above,Yes,71574,False,High,18.490607957466487,1,0,False,Very High,71574
+Utilities,148074,37682,Rural,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,110392,False,High,74.5519132325729,1,0,False,Medium,110392
+Groceries,436096,1495,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,434601,False,High,99.65718557381861,1,0,False,Very High,434601
+Accommodation,244658,229275,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,15383,False,High,6.2875524201129736,1,0,False,High,15383
+Food,460986,270683,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,190303,False,High,41.28173089855223,1,0,False,Very High,190303
+Accommodation,465042,253675,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,211367,False,High,45.45116355081907,1,0,False,Very High,211367
+Accommodation,435502,171686,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,263816,False,High,60.57744855362317,1,0,False,Very High,263816
+Groceries,197966,147359,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,50607,False,High,25.56348059767839,1,0,False,High,50607
+Accommodation,227025,127041,Rural,Evening,Cash,,Student,Elder,200K and above,Yes,99984,False,High,44.040964651470105,1,0,False,High,99984
+Groceries,144382,26679,Rural,Afternoon,Card,,Parent,Elder,Lessthan 200k,Yes,117703,False,High,81.52193486722722,1,0,False,Medium,117703
+Transport,241172,111169,Rural,Morning,Card,,Student,Youth,200K and above,Yes,130003,False,High,53.90468213557129,1,0,False,High,130003
+Groceries,416481,211996,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,204485,False,High,49.0982781927627,1,0,False,Very High,204485
+Accommodation,20874,689,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,20185,False,High,96.6992430775127,1,0,False,Low,20185
+Subscriptions,123976,116744,Rural,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,7232,False,High,5.833387107182035,1,0,False,Medium,7232
+Groceries,326052,195409,Rural,Afternoon,Mobile_Money,,Business,Youth,200K and above,Yes,130643,False,High,40.06814863886742,1,0,False,High,130643
+Food,299951,44562,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,255389,False,High,85.14357345033022,1,0,False,High,255389
+Accommodation,71028,18764,Rural,Afternoon,Card,,Business,Youth,Lessthan 200k,Yes,52264,False,High,73.5822492538154,1,0,False,Medium,52264
+Groceries,188272,88678,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,99594,False,High,52.89899719554687,1,0,False,High,99594
+Food,16579,10001,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,6578,False,High,39.6766994390494,1,0,False,Low,6578
+Food,491909,379784,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,112125,False,High,22.79385008202737,1,0,False,Very High,112125
+Subscriptions,456715,237246,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,219469,False,High,48.05381912133387,1,0,False,Very High,219469
+Food,70334,4230,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,66104,False,High,93.98583899678677,1,0,False,Medium,66104
+Transport,118915,49953,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,68962,False,High,57.99268384980869,1,0,False,Medium,68962
+Subscriptions,99452,39525,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,59927,False,High,60.25720950810442,1,0,False,Medium,59927
+Food,410317,124669,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,285648,False,High,69.61641852518906,1,0,False,Very High,285648
+Utilities,471271,306648,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,164623,False,High,34.93170596111367,1,0,False,Very High,164623
+Food,325017,15388,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,309629,False,High,95.26547842112875,1,0,False,High,309629
+Subscriptions,391252,310542,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,80710,False,High,20.628648543649618,1,0,False,Very High,80710
+Food,165536,138047,Urban,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,27489,False,High,16.60605548037889,1,0,False,Medium,27489
+Accommodation,183879,51472,Rural,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,132407,False,High,72.00767896279618,1,0,False,Medium,132407
+Accommodation,31858,24297,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,7561,False,High,23.73344214953858,1,0,False,Low,7561
+Groceries,102704,46640,Rural,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,56064,False,High,54.58794204704782,1,0,False,Medium,56064
+Utilities,13218,4319,Urban,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,8899,False,High,67.3248600393403,1,0,False,Low,8899
+Food,206639,203053,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,3586,False,High,1.7353936091444497,1,0,False,High,3586
+Subscriptions,147166,140762,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,6404,False,High,4.351548591386598,1,0,False,Medium,6404
+Accommodation,280749,181293,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,99456,False,High,35.42523748971501,1,0,False,High,99456
+Groceries,109129,4131,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,104998,False,High,96.21457174536557,1,0,False,Medium,104998
+Groceries,299996,180969,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,119027,False,High,39.6761956826091,1,0,False,High,119027
+Groceries,169640,20228,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,149412,False,High,88.0759254892714,1,0,False,Medium,149412
+Transport,50319,13988,Urban,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,36331,False,High,72.20135535284882,1,0,False,Medium,36331
+Food,328979,9455,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,319524,False,High,97.12595636803565,1,0,False,High,319524
+Food,205059,150379,Rural,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,54680,False,High,26.6654962718047,1,0,False,High,54680
+Food,135952,9809,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,126143,False,High,92.78495351300458,1,0,False,Medium,126143
+Utilities,454417,61629,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,392788,False,High,86.43778731869627,1,0,False,Very High,392788
+Transport,71448,33590,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,37858,False,High,52.9867875937745,1,0,False,Medium,37858
+Subscriptions,178876,37528,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,141348,False,High,79.02010331179142,1,0,False,Medium,141348
+Groceries,252640,215253,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,37387,False,High,14.798527549081697,1,0,False,High,37387
+Transport,315778,101148,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,214630,False,High,67.9686361937817,1,0,False,High,214630
+Food,126307,14499,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,111808,False,High,88.52082624082593,1,0,False,Medium,111808
+Utilities,108454,56146,Urban,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,52308,False,High,48.23058623932727,1,0,False,Medium,52308
+Utilities,310823,213157,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,97666,False,High,31.421741634306343,1,0,False,High,97666
+Subscriptions,286081,46497,Rural,Afternoon,Cash,,Parent,Elder,200K and above,Yes,239584,False,High,83.74691083993694,1,0,False,High,239584
+Transport,471691,129703,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,341988,False,High,72.50254933844403,1,0,False,Very High,341988
+Subscriptions,50364,39380,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,10984,False,High,21.809228814232387,1,0,False,Medium,10984
+Accommodation,4198,4119,Urban,Afternoon,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,79,True,Low,1.8818484992853741,1,0,False,Low,79
+Utilities,36913,19786,Urban,Evening,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,17127,False,High,46.39828786606345,1,0,False,Low,17127
+Transport,177845,159096,Urban,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,18749,False,High,10.542326182912086,1,0,False,Medium,18749
+Groceries,383384,155485,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,227899,False,High,59.44405608997767,1,0,False,Very High,227899
+Food,344985,166251,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,178734,False,High,51.80920909604766,1,0,False,Very High,178734
+Accommodation,22885,7142,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,15743,False,High,68.7917850120166,1,0,False,Low,15743
+Accommodation,348840,57327,Rural,Evening,Mobile_Money,,Business,Elder,200K and above,Yes,291513,False,High,83.56639146886825,1,0,False,Very High,291513
+Transport,365863,121797,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,244066,False,High,66.70967001309234,1,0,False,Very High,244066
+Transport,338598,156086,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,182512,False,High,53.90226758575065,1,0,False,Very High,182512
+Transport,175115,2832,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,172283,False,High,98.38277703223596,1,0,False,Medium,172283
+Subscriptions,279404,268465,Rural,Evening,Cash,,Student,Youth,200K and above,Yes,10939,False,High,3.915119325421254,1,0,False,High,10939
+Subscriptions,377925,230672,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,147253,False,High,38.96355096910763,1,0,False,Very High,147253
+Transport,289653,196161,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,93492,False,High,32.27724207931559,1,0,False,High,93492
+Accommodation,430640,79129,Rural,Evening,Mobile_Money,,Parent,Youth,200K and above,Yes,351511,False,High,81.62525543377299,1,0,False,Very High,351511
+Groceries,261698,206574,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,55124,False,High,21.06397450496374,1,0,False,High,55124
+Groceries,215827,163366,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,52461,False,High,24.30696808091666,1,0,False,High,52461
+Groceries,403781,165689,Urban,Morning,Card,,Parent,Youth,200K and above,Yes,238092,False,High,58.96562740693594,1,0,False,Very High,238092
+Utilities,339072,289826,Rural,Evening,Cash,,Student,Elder,200K and above,Yes,49246,False,High,14.523758965647415,1,0,False,Very High,49246
+Groceries,383667,127697,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,255970,False,High,66.71671006367501,1,0,False,Very High,255970
+Subscriptions,413643,339991,Urban,Afternoon,Card,,Business,Youth,200K and above,Yes,73652,False,High,17.805692348232654,1,0,False,Very High,73652
+Food,233528,170299,Rural,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,63229,False,High,27.07555410914323,1,0,False,High,63229
+Groceries,133725,9094,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,124631,False,High,93.19947653767059,1,0,False,Medium,124631
+Transport,428418,111378,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,317040,False,High,74.00249289245549,1,0,False,Very High,317040
+Transport,221646,164928,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,56718,False,High,25.589453452803117,1,0,False,High,56718
+Food,176393,104981,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,71412,False,High,40.48459972901419,1,0,False,Medium,71412
+Accommodation,47538,39336,Urban,Afternoon,Card,,Student,Elder,Lessthan 200k,Yes,8202,False,High,17.253565568597754,1,0,False,Medium,8202
+Accommodation,70272,38890,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,31382,False,High,44.65790072859745,1,0,False,Medium,31382
+Groceries,167925,10464,Rural,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,157461,False,High,93.7686467172845,1,0,False,Medium,157461
+Accommodation,473693,298922,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,174771,False,High,36.89541538507008,1,0,False,Very High,174771
+Subscriptions,308089,233817,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,74272,False,High,24.107319638156508,1,0,False,High,74272
+Accommodation,114792,24257,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,90535,False,High,78.86873649731689,1,0,False,Medium,90535
+Transport,327064,50390,Urban,Evening,Card,,Parent,Youth,200K and above,Yes,276674,False,High,84.59322945967762,1,0,False,High,276674
+Food,477399,23432,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,453967,False,High,95.09173668147608,1,0,False,Very High,453967
+Groceries,335837,173895,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,161942,False,High,48.220416452028815,1,0,False,High,161942
+Transport,205178,57947,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,147231,False,High,71.75769331994658,1,0,False,High,147231
+Accommodation,380875,222648,Rural,Afternoon,Card,,Business,Youth,200K and above,Yes,158227,False,High,41.54302592714145,1,0,False,Very High,158227
+Accommodation,384357,76511,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,307846,False,High,80.09376699266568,1,0,False,Very High,307846
+Utilities,156372,34952,Urban,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,121420,False,High,77.64817230706265,1,0,False,Medium,121420
+Accommodation,167958,163983,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,3975,False,High,2.366663094345015,1,0,False,Medium,3975
+Transport,465236,57022,Rural,Afternoon,Card,,Student,Youth,200K and above,Yes,408214,False,High,87.74342484244555,1,0,False,Very High,408214
+Transport,103154,76727,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,26427,False,High,25.618977451189483,1,0,False,Medium,26427
+Utilities,327766,60207,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,267559,False,High,81.63110267690975,1,0,False,High,267559
+Transport,43215,10766,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,32449,False,High,75.08735392803425,1,0,False,Low,32449
+Groceries,416834,364850,Urban,Afternoon,Card,,Employee,Youth,200K and above,Yes,51984,False,High,12.471151585523254,1,0,False,Very High,51984
+Transport,491135,158679,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,332456,False,High,67.69136795382124,1,0,False,Very High,332456
+Utilities,495279,468825,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,26454,False,High,5.341231911710369,1,0,False,Very High,26454
+Subscriptions,41238,9260,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,31978,False,High,77.54498278287016,1,0,False,Low,31978
+Utilities,37960,18611,Urban,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,19349,False,High,50.972075869336145,1,0,False,Low,19349
+Subscriptions,401231,10714,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,390517,False,High,97.32971779349053,1,0,False,Very High,390517
+Utilities,312882,172516,Rural,Afternoon,Card,,Student,Elder,200K and above,Yes,140366,False,High,44.86228034850199,1,0,False,High,140366
+Transport,432329,130252,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,302077,False,High,69.87201876348799,1,0,False,Very High,302077
+Transport,75875,51766,Urban,Morning,Card,,Parent,Elder,Lessthan 200k,Yes,24109,False,High,31.774629324546954,1,0,False,Medium,24109
+Accommodation,302941,286458,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,16483,False,High,5.44099346077289,1,0,False,High,16483
+Food,229119,193364,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,35755,False,High,15.605427747153225,1,0,False,High,35755
+Accommodation,110687,110624,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,63,True,Low,0.05691725315529376,1,0,False,Medium,63
+Transport,21896,16880,Rural,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,5016,False,High,22.908293752283523,1,0,False,Low,5016
+Transport,224257,63185,Urban,Morning,Card,,Employee,Youth,200K and above,Yes,161072,False,High,71.82473679751357,1,0,False,High,161072
+Food,46963,44719,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,2244,False,High,4.778229670165875,1,0,False,Medium,2244
+Accommodation,103350,25995,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,77355,False,High,74.84760522496371,1,0,False,Medium,77355
+Groceries,313029,124302,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,188727,False,High,60.29058010599657,1,0,False,High,188727
+Transport,230822,186781,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,44041,False,High,19.080070357244978,1,0,False,High,44041
+Transport,169070,126629,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,42441,False,High,25.102620216478382,1,0,False,Medium,42441
+Transport,461961,284153,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,177808,False,High,38.489829228008425,1,0,False,Very High,177808
+Accommodation,437236,121799,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,315437,False,High,72.14341911462002,1,0,False,Very High,315437
+Utilities,89408,57966,Urban,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,31442,False,High,35.166875447387255,1,0,False,Medium,31442
+Food,206984,115308,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,91676,False,High,44.291346191009936,1,0,False,High,91676
+Accommodation,243154,49747,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,193407,False,High,79.5409493571975,1,0,False,High,193407
+Transport,270337,217130,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,53207,False,High,19.68173058071962,1,0,False,High,53207
+Utilities,469339,161291,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,308048,False,High,65.63443481151151,1,0,False,Very High,308048
+Accommodation,326425,73501,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,252924,False,High,77.4830359194302,1,0,False,High,252924
+Food,168763,68904,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,99859,False,High,59.17114533398908,1,0,False,Medium,99859
+Transport,11613,6344,Rural,Evening,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,5269,False,High,45.37156634805821,1,0,False,Low,5269
+Transport,321854,236068,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,85786,False,High,26.653700124901352,1,0,False,High,85786
+Utilities,165851,123188,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,42663,False,High,25.72369174741183,1,0,False,Medium,42663
+Food,122412,118389,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,4023,False,High,3.2864425056367024,1,0,False,Medium,4023
+Accommodation,118772,17870,Urban,Morning,Card,,Parent,Elder,Lessthan 200k,Yes,100902,False,High,84.95436634897113,1,0,False,Medium,100902
+Transport,253825,150968,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,102857,False,High,40.522801142519455,1,0,False,High,102857
+Food,443288,232061,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,211227,False,High,47.65006045730992,1,0,False,Very High,211227
+Groceries,443324,175744,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,267580,False,High,60.357661665057606,1,0,False,Very High,267580
+Groceries,7108,5788,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,1320,False,Medium,18.570624648283623,1,0,False,Low,1320
+Groceries,228973,180543,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,48430,False,High,21.150965397666972,1,0,False,High,48430
+Subscriptions,38999,20112,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,18887,False,High,48.4294469088951,1,0,False,Low,18887
+Utilities,102866,22074,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,80792,False,High,78.54101452374934,1,0,False,Medium,80792
+Transport,159039,138962,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,20077,False,High,12.62394758518351,1,0,False,Medium,20077
+Accommodation,83803,74952,Urban,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,8851,False,High,10.561674403064329,1,0,False,Medium,8851
+Food,217135,212442,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,4693,False,High,2.161328205954821,1,0,False,High,4693
+Accommodation,320757,251956,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,68801,False,High,21.449570858936827,1,0,False,High,68801
+Groceries,288182,12575,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,275607,False,High,95.63643808426619,1,0,False,High,275607
+Transport,210605,148709,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,61896,False,High,29.389615631157856,1,0,False,High,61896
+Transport,286216,199029,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,87187,False,High,30.46195880034659,1,0,False,High,87187
+Transport,416124,260321,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,155803,False,High,37.441483788486124,1,0,False,Very High,155803
+Accommodation,192714,88528,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,104186,False,High,54.06249675685212,1,0,False,High,104186
+Food,241638,196907,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,44731,False,High,18.51157516615764,1,0,False,High,44731
+Food,284062,101922,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,182140,False,High,64.11980483133964,1,0,False,High,182140
+Utilities,244346,784,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,243562,False,High,99.67914350961343,1,0,False,High,243562
+Utilities,66896,16168,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,50728,False,High,75.83114087538866,1,0,False,Medium,50728
+Accommodation,177745,30714,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,147031,False,High,82.72018903485329,1,0,False,Medium,147031
+Groceries,141772,80825,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,60947,False,High,42.98944784583698,1,0,False,Medium,60947
+Utilities,131078,67092,Urban,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,63986,False,High,48.815209264712614,1,0,False,Medium,63986
+Subscriptions,405124,207079,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,198045,False,High,48.88503273071949,1,0,False,Very High,198045
+Utilities,309458,221573,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,87885,False,High,28.399653587885915,1,0,False,High,87885
+Groceries,276568,196474,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,80094,False,High,28.95996644586503,1,0,False,High,80094
+Utilities,200554,145674,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,54880,False,High,27.3642011627791,1,0,False,High,54880
+Transport,31257,1692,Urban,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,29565,False,High,94.58681255398791,1,0,False,Low,29565
+Transport,409347,392218,Urban,Evening,Cash,,Employee,Elder,200K and above,Yes,17129,False,High,4.184469411037579,1,0,False,Very High,17129
+Utilities,464964,4466,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,460498,False,High,99.0394955308368,1,0,False,Very High,460498
+Subscriptions,184608,134589,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,50019,False,High,27.094708788351536,1,0,False,Medium,50019
+Groceries,32854,18214,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,14640,False,High,44.56078407499848,1,0,False,Low,14640
+Groceries,69651,65712,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,3939,False,High,5.655338760391093,1,0,False,Medium,3939
+Groceries,73535,24120,Urban,Evening,Card,,Student,Youth,Lessthan 200k,Yes,49415,False,High,67.19929285374312,1,0,False,Medium,49415
+Transport,182323,131365,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,50958,False,High,27.94929877195965,1,0,False,Medium,50958
+Food,84922,36654,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,48268,False,High,56.83803961282118,1,0,False,Medium,48268
+Food,218422,62285,Urban,Evening,Cash,,Parent,Elder,200K and above,Yes,156137,False,High,71.48409958703793,1,0,False,High,156137
+Subscriptions,129353,20521,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,108832,False,High,84.13565978369269,1,0,False,Medium,108832
+Accommodation,215385,202063,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,13322,False,High,6.185203240708499,1,0,False,High,13322
+Accommodation,232856,47930,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,184926,False,High,79.41646339368536,1,0,False,High,184926
+Subscriptions,369799,136973,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,232826,False,High,62.960148621278044,1,0,False,Very High,232826
+Food,77784,16047,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,61737,False,High,79.36979327368097,1,0,False,Medium,61737
+Transport,387391,296432,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,90959,False,High,23.47989498981649,1,0,False,Very High,90959
+Subscriptions,93145,8362,Urban,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,84783,False,High,91.0225991733319,1,0,False,Medium,84783
+Subscriptions,156075,135083,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,20992,False,High,13.449943937209675,1,0,False,Medium,20992
+Groceries,161193,42910,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,118283,False,High,73.37973733350704,1,0,False,Medium,118283
+Subscriptions,333067,65153,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,267914,False,High,80.4384703377999,1,0,False,High,267914
+Groceries,298677,216664,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,82013,False,High,27.458759797373084,1,0,False,High,82013
+Groceries,14022,3960,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,10062,False,High,71.7586649550706,1,0,False,Low,10062
+Subscriptions,196745,20145,Rural,Evening,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,176600,False,High,89.76085796335357,1,0,False,High,176600
+Utilities,106335,85995,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,20340,False,High,19.128226830300466,1,0,False,Medium,20340
+Utilities,109706,65401,Rural,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,44305,False,High,40.38521138315133,1,0,False,Medium,44305
+Subscriptions,92251,68869,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,23382,False,High,25.346066709303965,1,0,False,Medium,23382
+Subscriptions,56413,31842,Urban,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,24571,False,High,43.55556343396026,1,0,False,Medium,24571
+Utilities,25268,2477,Rural,Afternoon,Card,,Business,Elder,Lessthan 200k,Yes,22791,False,High,90.19708722494855,1,0,False,Low,22791
+Food,70657,66664,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,3993,False,High,5.651244745743521,1,0,False,Medium,3993
+Food,409030,276574,Urban,Evening,Card,,Employee,Youth,200K and above,Yes,132456,False,High,32.38295479549178,1,0,False,Very High,132456
+Transport,131619,72912,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,58707,False,High,44.603742620746246,1,0,False,Medium,58707
+Groceries,270444,98225,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,172219,False,High,63.68009643401221,1,0,False,High,172219
+Food,34426,15523,Urban,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,18903,False,High,54.90908034624993,1,0,False,Low,18903
+Subscriptions,381144,209737,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,171407,False,High,44.97171672648658,1,0,False,Very High,171407
+Transport,222094,161302,Rural,Evening,Cash,,Business,Elder,200K and above,Yes,60792,False,High,27.3721937557971,1,0,False,High,60792
+Groceries,336700,32096,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,304604,False,High,90.46747846747847,1,0,False,High,304604
+Food,166165,110547,Urban,Evening,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,55618,False,High,33.471549363584394,1,0,False,Medium,55618
+Groceries,488598,436387,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,52211,False,High,10.685880826364414,1,0,False,Very High,52211
+Groceries,128197,58684,Rural,Morning,Card,,Employee,Elder,Lessthan 200k,Yes,69513,False,High,54.22357777483092,1,0,False,Medium,69513
+Groceries,10221,9188,Urban,Evening,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,1033,False,Medium,10.106643185598278,1,0,False,Low,1033
+Transport,242307,188313,Rural,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,53994,False,High,22.28330176181456,1,0,False,High,53994
+Groceries,264003,155613,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,108390,False,High,41.056351632367814,1,0,False,High,108390
+Accommodation,431366,388105,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,43261,False,High,10.028838619640862,1,0,False,Very High,43261
+Groceries,427339,249461,Rural,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,177878,False,High,41.62456504086919,1,0,False,Very High,177878
+Groceries,361778,299762,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,62016,False,High,17.142004212528125,1,0,False,Very High,62016
+Food,60317,2871,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,57446,False,High,95.24014788533913,1,0,False,Medium,57446
+Groceries,180646,142994,Rural,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,37652,False,High,20.84297465761766,1,0,False,Medium,37652
+Accommodation,194267,97758,Rural,Evening,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,96509,False,High,49.67853521184761,1,0,False,High,96509
+Utilities,125033,69582,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,55451,False,High,44.34909183975431,1,0,False,Medium,55451
+Accommodation,186354,80865,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,105489,False,High,56.6067806432918,1,0,False,High,105489
+Subscriptions,119780,10779,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,109001,False,High,91.00100183670061,1,0,False,Medium,109001
+Utilities,261306,252852,Urban,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,8454,False,High,3.2352873642396274,1,0,False,High,8454
+Utilities,132689,28135,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,104554,False,High,78.79628303778007,1,0,False,Medium,104554
+Food,8021,7188,Rural,Afternoon,Cash,,Employee,Elder,Lessthan 200k,Yes,833,False,Low,10.385238748285749,1,0,False,Low,833
+Subscriptions,9768,6983,Urban,Evening,Card,,Parent,Youth,Lessthan 200k,Yes,2785,False,High,28.511466011466013,1,0,False,Low,2785
+Utilities,253124,161792,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,91332,False,High,36.08192032363585,1,0,False,High,91332
+Transport,239682,87792,Rural,Morning,Card,,Student,Elder,200K and above,Yes,151890,False,High,63.37146719403209,1,0,False,High,151890
+Subscriptions,95088,13709,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,81379,False,High,85.58282853777554,1,0,False,Medium,81379
+Accommodation,455473,324360,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,131113,False,High,28.7861190454758,1,0,False,Very High,131113
+Utilities,1042,801,Rural,Evening,Cash,,Parent,Youth,Lessthan 200k,Yes,241,True,Low,23.128598848368522,1,0,False,Low,241
+Transport,294705,132366,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,162339,False,High,55.085254746271694,1,0,False,High,162339
+Accommodation,357155,144846,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,212309,False,High,59.444498887037845,1,0,False,Very High,212309
+Utilities,254654,142050,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,112604,False,High,44.21842971247261,1,0,False,High,112604
+Utilities,105507,4617,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,100890,False,High,95.62398703403565,1,0,False,Medium,100890
+Subscriptions,296538,256489,Rural,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,40049,False,High,13.505520371756742,1,0,False,High,40049
+Groceries,459069,322090,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,136979,False,High,29.838433873774967,1,0,False,Very High,136979
+Transport,334043,68057,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,265986,False,High,79.62627565912173,1,0,False,High,265986
+Accommodation,90114,51462,Rural,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,38652,False,High,42.89233637392636,1,0,False,Medium,38652
+Utilities,488171,348063,Urban,Morning,Card,,Business,Elder,200K and above,Yes,140108,False,High,28.70059876559648,1,0,False,Very High,140108
+Subscriptions,174203,4713,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,169490,False,High,97.29453568537856,1,0,False,Medium,169490
+Groceries,191982,998,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,190984,False,High,99.48015959829567,1,0,False,High,190984
+Accommodation,245182,225671,Rural,Evening,Mobile_Money,,Parent,Elder,200K and above,Yes,19511,False,High,7.95776198905303,1,0,False,High,19511
+Utilities,466985,367076,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,99909,False,High,21.394477338672548,1,0,False,Very High,99909
+Groceries,94593,88014,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,6579,False,High,6.955060099584536,1,0,False,Medium,6579
+Groceries,208620,199983,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,8637,False,High,4.140063272936439,1,0,False,High,8637
+Transport,234322,130397,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,103925,False,High,44.35136265480834,1,0,False,High,103925
+Groceries,94173,61102,Urban,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,33071,False,High,35.11728414726089,1,0,False,Medium,33071
+Food,43346,14784,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,28562,False,High,65.89304664790292,1,0,False,Low,28562
+Transport,51322,20845,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,30477,False,High,59.383889949729166,1,0,False,Medium,30477
+Accommodation,210096,34428,Rural,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,175668,False,High,83.61320539182088,1,0,False,High,175668
+Utilities,478645,78036,Rural,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,400609,False,High,83.69647651181982,1,0,False,Very High,400609
+Utilities,240492,65448,Urban,Morning,Card,,Student,Youth,200K and above,Yes,175044,False,High,72.78578913227884,1,0,False,High,175044
+Accommodation,469966,393227,Urban,Evening,Mobile_Money,,Employee,Elder,200K and above,Yes,76739,False,High,16.328628028410566,1,0,False,Very High,76739
+Utilities,151557,107222,Rural,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,44335,False,High,29.25302031578878,1,0,False,Medium,44335
+Accommodation,90509,85315,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,5194,False,High,5.738655824282668,1,0,False,Medium,5194
+Transport,146647,135267,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,11380,False,High,7.7601314721746775,1,0,False,Medium,11380
+Transport,307389,75464,Urban,Evening,Cash,,Employee,Elder,200K and above,Yes,231925,False,High,75.44999983733966,1,0,False,High,231925
+Utilities,317279,17828,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,299451,False,High,94.3809706914104,1,0,False,High,299451
+Utilities,164201,55510,Urban,Evening,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,108691,False,High,66.19387214450582,1,0,False,Medium,108691
+Food,170102,12675,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,157427,False,High,92.54858849396244,1,0,False,Medium,157427
+Accommodation,87397,83900,Urban,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,3497,False,High,4.001281508518599,1,0,False,Medium,3497
+Transport,462767,114269,Urban,Evening,Mobile_Money,,Student,Elder,200K and above,Yes,348498,False,High,75.30744413495344,1,0,False,Very High,348498
+Groceries,326588,187124,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,139464,False,High,42.70334488713608,1,0,False,High,139464
+Accommodation,160886,66190,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,94696,False,High,58.8590679114404,1,0,False,Medium,94696
+Groceries,464030,406926,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,57104,False,High,12.306100898648795,1,0,False,Very High,57104
+Food,402955,32688,Rural,Evening,Cash,,Business,Elder,200K and above,Yes,370267,False,High,91.8879279323994,1,0,False,Very High,370267
+Food,114307,103818,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,10489,False,High,9.176165939093844,1,0,False,Medium,10489
+Groceries,215453,41339,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,174114,False,High,80.81298473448966,1,0,False,High,174114
+Transport,20208,7393,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,12815,False,High,63.415479018210604,1,0,False,Low,12815
+Groceries,308450,66414,Urban,Evening,Cash,,Student,Elder,200K and above,Yes,242036,False,High,78.46847138920408,1,0,False,High,242036
+Transport,443718,167208,Urban,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,276510,False,High,62.31660649331332,1,0,False,Very High,276510
+Groceries,445241,135669,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,309572,False,High,69.52908649472982,1,0,False,Very High,309572
+Groceries,259056,249141,Rural,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,9915,False,High,3.8273577913655736,1,0,False,High,9915
+Transport,354202,131630,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,222572,False,High,62.83758984985969,1,0,False,Very High,222572
+Utilities,281229,8454,Urban,Morning,Mobile_Money,,Employee,Elder,200K and above,Yes,272775,False,High,96.9939088785296,1,0,False,High,272775
+Utilities,400377,188825,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,211552,False,High,52.8381999965033,1,0,False,Very High,211552
+Subscriptions,176229,90600,Urban,Morning,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,85629,False,High,48.58961918866929,1,0,False,Medium,85629
+Subscriptions,315238,36532,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,278706,False,High,88.41129559253643,1,0,False,High,278706
+Subscriptions,324265,2511,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,321754,False,High,99.2256333554346,1,0,False,High,321754
+Utilities,16836,650,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,16186,False,High,96.1392254692326,1,0,False,Low,16186
+Utilities,190274,86576,Rural,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,103698,False,High,54.49930100802002,1,0,False,High,103698
+Utilities,400264,8041,Rural,Afternoon,Card,,Employee,Elder,200K and above,Yes,392223,False,High,97.99107588991266,1,0,False,Very High,392223
+Subscriptions,86739,26925,Urban,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,59814,False,High,68.95859993774427,1,0,False,Medium,59814
+Food,27527,23397,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,4130,False,High,15.003451157045811,1,0,False,Low,4130
+Groceries,330843,193081,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,137762,False,High,41.6396901249233,1,0,False,High,137762
+Accommodation,54251,17094,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,37157,False,High,68.49090339348584,1,0,False,Medium,37157
+Food,327164,173415,Urban,Evening,Cash,,Parent,Youth,200K and above,Yes,153749,False,High,46.994473719602404,1,0,False,High,153749
+Accommodation,2782,2411,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,371,True,Low,13.335729690869877,1,0,False,Low,371
+Groceries,466142,315372,Rural,Evening,Cash,,Parent,Youth,200K and above,Yes,150770,False,High,32.34422128879183,1,0,False,Very High,150770
+Accommodation,168420,81759,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,86661,False,High,51.45529034556466,1,0,False,Medium,86661
+Transport,257980,250930,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,7050,False,High,2.7327699821691604,1,0,False,High,7050
+Utilities,345160,23240,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,321920,False,High,93.26689071734847,1,0,False,Very High,321920
+Subscriptions,483976,290437,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,193539,False,High,39.98937963865977,1,0,False,Very High,193539
+Subscriptions,212080,129426,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,82654,False,High,38.97302904564315,1,0,False,High,82654
+Subscriptions,303331,231001,Urban,Evening,Card,,Parent,Youth,200K and above,Yes,72330,False,High,23.845238369965482,1,0,False,High,72330
+Subscriptions,151211,117795,Urban,Morning,Card,,Parent,Elder,Lessthan 200k,Yes,33416,False,High,22.09892137476771,1,0,False,Medium,33416
+Accommodation,30270,13900,Urban,Afternoon,Card,,Parent,Youth,Lessthan 200k,Yes,16370,False,High,54.0799471423852,1,0,False,Low,16370
+Groceries,17468,14825,Urban,Afternoon,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,2643,False,High,15.130524387451338,1,0,False,Low,2643
+Transport,178907,38922,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,139985,False,High,78.24456281755326,1,0,False,Medium,139985
+Utilities,205126,66169,Rural,Morning,Cash,,Parent,Youth,200K and above,Yes,138957,False,High,67.74226572935659,1,0,False,High,138957
+Subscriptions,422517,179206,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,243311,False,High,57.58608529360949,1,0,False,Very High,243311
+Subscriptions,113865,22855,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,91010,False,High,79.92798489439248,1,0,False,Medium,91010
+Accommodation,130998,128243,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,2755,False,High,2.1030855432907374,1,0,False,Medium,2755
+Food,413907,356134,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,57773,False,High,13.957966403080885,1,0,False,Very High,57773
+Transport,240314,167018,Rural,Evening,Mobile_Money,,Business,Elder,200K and above,Yes,73296,False,High,30.500095708115214,1,0,False,High,73296
+Groceries,424121,304754,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,119367,False,High,28.144562518715176,1,0,False,Very High,119367
+Subscriptions,220391,156960,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,63431,False,High,28.78112082616804,1,0,False,High,63431
+Subscriptions,32286,10485,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,21801,False,High,67.52462367589668,1,0,False,Low,21801
+Food,219655,59441,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,160214,False,High,72.93892695363184,1,0,False,High,160214
+Utilities,498078,176494,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,321584,False,High,64.56498781315376,1,0,False,Very High,321584
+Utilities,105369,1864,Urban,Morning,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,103505,False,High,98.230978750866,1,0,False,Medium,103505
+Food,471141,364783,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,106358,False,High,22.574558359387105,1,0,False,Very High,106358
+Accommodation,97477,69743,Urban,Afternoon,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,27734,False,High,28.451839921212184,1,0,False,Medium,27734
+Food,329121,295766,Urban,Morning,Card,,Employee,Elder,200K and above,Yes,33355,False,High,10.134570568271243,1,0,False,High,33355
+Accommodation,61823,60940,Rural,Evening,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,883,False,Low,1.4282710318166378,1,0,False,Medium,883
+Groceries,252170,31737,Rural,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,220433,False,High,87.414442637903,1,0,False,High,220433
+Utilities,377694,14636,Urban,Evening,Cash,,Employee,Elder,200K and above,Yes,363058,False,High,96.12490534665629,1,0,False,Very High,363058
+Transport,153986,121050,Rural,Afternoon,Mobile_Money,,Business,Elder,Lessthan 200k,Yes,32936,False,High,21.38895743768914,1,0,False,Medium,32936
+Transport,219000,178068,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,40932,False,High,18.69041095890411,1,0,False,High,40932
+Subscriptions,441045,306709,Rural,Morning,Card,,Student,Elder,200K and above,Yes,134336,False,High,30.458569987189517,1,0,False,Very High,134336
+Accommodation,41555,4954,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,36601,False,High,88.07845024666105,1,0,False,Low,36601
+Subscriptions,213033,64430,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,148603,False,High,69.7558594208409,1,0,False,High,148603
+Accommodation,97357,87016,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,10341,False,High,10.621732386988095,1,0,False,Medium,10341
+Groceries,290378,174235,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,116143,False,High,39.99717609460772,1,0,False,High,116143
+Utilities,139577,13378,Urban,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,126199,False,High,90.41532630734291,1,0,False,Medium,126199
+Utilities,435765,40706,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,395059,False,High,90.65872660723096,1,0,False,Very High,395059
+Transport,27144,24003,Urban,Afternoon,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,3141,False,High,11.571618037135279,1,0,False,Low,3141
+Transport,415107,98973,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,316134,False,High,76.15723174988618,1,0,False,Very High,316134
+Transport,211775,177552,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,34223,False,High,16.160075551882894,1,0,False,High,34223
+Food,495754,169473,Rural,Morning,Cash,,Business,Youth,200K and above,Yes,326281,False,High,65.8151018448666,1,0,False,Very High,326281
+Utilities,466877,387507,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,79370,False,High,17.00019491215031,1,0,False,Very High,79370
+Subscriptions,11907,9652,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,2255,False,High,18.938439573360206,1,0,False,Low,2255
+Accommodation,498796,104928,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,393868,False,High,78.96374469723094,1,0,False,Very High,393868
+Accommodation,301570,83367,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,218203,False,High,72.35567198328746,1,0,False,High,218203
+Food,464265,348804,Urban,Evening,Cash,,Parent,Elder,200K and above,Yes,115461,False,High,24.869632645148783,1,0,False,Very High,115461
+Food,21900,16289,Urban,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,5611,False,High,25.621004566210047,1,0,False,Low,5611
+Groceries,55993,32973,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,23020,False,High,41.11228189237941,1,0,False,Medium,23020
+Subscriptions,434380,146335,Rural,Morning,Card,,Employee,Youth,200K and above,Yes,288045,False,High,66.31175468483816,1,0,False,Very High,288045
+Accommodation,347017,59524,Urban,Evening,Cash,,Business,Youth,200K and above,Yes,287493,False,High,82.84694986124599,1,0,False,Very High,287493
+Food,109131,102564,Urban,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,6567,False,High,6.017538554581192,1,0,False,Medium,6567
+Groceries,299947,115375,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,184572,False,High,61.534871160571704,1,0,False,High,184572
+Groceries,423062,74463,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,348599,False,High,82.3990337113709,1,0,False,Very High,348599
+Subscriptions,282988,97354,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,185634,False,High,65.59783453715352,1,0,False,High,185634
+Transport,21136,7106,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,14030,False,High,66.37963663890991,1,0,False,Low,14030
+Transport,343948,96024,Rural,Morning,Mobile_Money,,Parent,Elder,200K and above,Yes,247924,False,High,72.08182632258364,1,0,False,Very High,247924
+Utilities,59914,14969,Rural,Afternoon,Cash,,Parent,Youth,Lessthan 200k,Yes,44945,False,High,75.01585606035317,1,0,False,Medium,44945
+Groceries,463704,89140,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,374564,False,High,80.77652985525249,1,0,False,Very High,374564
+Utilities,451973,91191,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,360782,False,High,79.82379478420171,1,0,False,Very High,360782
+Transport,475453,214443,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,261010,False,High,54.897119168456186,1,0,False,Very High,261010
+Food,471964,77069,Urban,Morning,Card,,Business,Elder,200K and above,Yes,394895,False,High,83.67057656939936,1,0,False,Very High,394895
+Transport,41452,13344,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,28108,False,High,67.80854964778538,1,0,False,Low,28108
+Food,179370,37397,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,141973,False,High,79.15091709873447,1,0,False,Medium,141973
+Subscriptions,336600,50443,Rural,Afternoon,Cash,,Student,Elder,200K and above,Yes,286157,False,High,85.01396316102199,1,0,False,High,286157
+Accommodation,473562,184837,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,288725,False,High,60.96878550221513,1,0,False,Very High,288725
+Groceries,149540,6608,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,142932,False,High,95.58111542062323,1,0,False,Medium,142932
+Food,13690,12133,Urban,Evening,Card,,Business,Elder,Lessthan 200k,Yes,1557,False,Medium,11.373265157048941,1,0,False,Low,1557
+Food,389433,146242,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,243191,False,High,62.447455659895276,1,0,False,Very High,243191
+Subscriptions,94297,54432,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,39865,False,High,42.27600029693416,1,0,False,Medium,39865
+Accommodation,61412,42956,Urban,Afternoon,Card,,Business,Youth,Lessthan 200k,Yes,18456,False,High,30.05275841855012,1,0,False,Medium,18456
+Transport,177852,17222,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,160630,False,High,90.31666779119718,1,0,False,Medium,160630
+Utilities,177785,15756,Rural,Morning,Cash,,Business,Youth,Lessthan 200k,Yes,162029,False,High,91.13761003459234,1,0,False,Medium,162029
+Food,395978,20163,Urban,Morning,Card,,Parent,Youth,200K and above,Yes,375815,False,High,94.90805044724708,1,0,False,Very High,375815
+Food,277874,10958,Urban,Evening,Mobile_Money,,Student,Elder,200K and above,Yes,266916,False,High,96.05648603323809,1,0,False,High,266916
+Transport,172653,19337,Urban,Evening,Cash,,Student,Elder,Lessthan 200k,Yes,153316,False,High,88.80007877071351,1,0,False,Medium,153316
+Utilities,314493,71094,Urban,Evening,Mobile_Money,,Student,Elder,200K and above,Yes,243399,False,High,77.39409144241685,1,0,False,High,243399
+Groceries,72000,56350,Rural,Afternoon,Card,,Parent,Elder,Lessthan 200k,Yes,15650,False,High,21.73611111111111,1,0,False,Medium,15650
+Utilities,495309,367953,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,127356,False,High,25.712434056316358,1,0,False,Very High,127356
+Food,225331,90349,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,134982,False,High,59.90387474426511,1,0,False,High,134982
+Accommodation,83769,4633,Urban,Morning,Card,,Parent,Elder,Lessthan 200k,Yes,79136,False,High,94.46931442419033,1,0,False,Medium,79136
+Groceries,293072,10315,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,282757,False,High,96.4803870721188,1,0,False,High,282757
+Subscriptions,371077,23445,Rural,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,347632,False,High,93.68190429479596,1,0,False,Very High,347632
+Subscriptions,330094,46352,Urban,Evening,Mobile_Money,,Business,Youth,200K and above,Yes,283742,False,High,85.95793925366713,1,0,False,High,283742
+Food,426652,5738,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,420914,False,High,98.65511001940692,1,0,False,Very High,420914
+Subscriptions,18796,5243,Urban,Evening,Cash,,Student,Youth,Lessthan 200k,Yes,13553,False,High,72.10576718450734,1,0,False,Low,13553
+Groceries,60388,18558,Rural,Morning,Card,,Student,Elder,Lessthan 200k,Yes,41830,False,High,69.26872888653375,1,0,False,Medium,41830
+Subscriptions,370097,340186,Urban,Evening,Cash,,Parent,Youth,200K and above,Yes,29911,False,High,8.081935276427531,1,0,False,Very High,29911
+Subscriptions,17205,5723,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,11482,False,High,66.73641383318802,1,0,False,Low,11482
+Groceries,162889,12598,Urban,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,150291,False,High,92.26589886364334,1,0,False,Medium,150291
+Utilities,53525,9310,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,44215,False,High,82.60625875758991,1,0,False,Medium,44215
+Groceries,450222,45621,Urban,Afternoon,Card,,Student,Youth,200K and above,Yes,404601,False,High,89.86699894718605,1,0,False,Very High,404601
+Utilities,424604,406660,Urban,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,17944,False,High,4.2260553362662625,1,0,False,Very High,17944
+Utilities,359426,198651,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,160775,False,High,44.73104338584298,1,0,False,Very High,160775
+Subscriptions,408252,61324,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,346928,False,High,84.97888559027268,1,0,False,Very High,346928
+Groceries,169864,114037,Urban,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,55827,False,High,32.86570432816841,1,0,False,Medium,55827
+Subscriptions,166709,119560,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,47149,False,High,28.282216317055468,1,0,False,Medium,47149
+Food,356180,45792,Urban,Morning,Card,,Student,Elder,200K and above,Yes,310388,False,High,87.14357908922456,1,0,False,Very High,310388
+Accommodation,480433,344522,Rural,Afternoon,Card,,Business,Elder,200K and above,Yes,135911,False,High,28.289272385535547,1,0,False,Very High,135911
+Subscriptions,302278,194623,Urban,Morning,Cash,,Business,Elder,200K and above,Yes,107655,False,High,35.61456672334738,1,0,False,High,107655
+Transport,170418,12658,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,157760,False,High,92.57238085178795,1,0,False,Medium,157760
+Subscriptions,81560,11672,Rural,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,69888,False,High,85.689063266307,1,0,False,Medium,69888
+Accommodation,313596,144886,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,168710,False,High,53.798517838237736,1,0,False,High,168710
+Subscriptions,326086,309793,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,16293,False,High,4.996534656501659,1,0,False,High,16293
+Subscriptions,176229,16982,Rural,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,159247,False,High,90.36367453710797,1,0,False,Medium,159247
+Food,119256,53157,Rural,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,66099,False,High,55.426142080901585,1,0,False,Medium,66099
+Subscriptions,321488,108519,Rural,Morning,Card,,Business,Youth,200K and above,Yes,212969,False,High,66.2447742995073,1,0,False,High,212969
+Transport,149401,70882,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,78519,False,High,52.555873119992505,1,0,False,Medium,78519
+Transport,478124,239848,Rural,Afternoon,Cash,,Parent,Youth,200K and above,Yes,238276,False,High,49.8356074993098,1,0,False,Very High,238276
+Utilities,215072,171579,Rural,Afternoon,Cash,,Parent,Elder,200K and above,Yes,43493,False,High,20.222530129445023,1,0,False,High,43493
+Transport,489851,102751,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,387100,False,High,79.02402975598703,1,0,False,Very High,387100
+Subscriptions,39208,34160,Rural,Evening,Cash,,Parent,Elder,Lessthan 200k,Yes,5048,False,High,12.874923485003062,1,0,False,Low,5048
+Transport,281608,229379,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,52229,False,High,18.54670321865856,1,0,False,High,52229
+Food,247430,238491,Urban,Morning,Card,,Student,Youth,200K and above,Yes,8939,False,High,3.6127389564725374,1,0,False,High,8939
+Subscriptions,447164,278843,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,168321,False,High,37.641894249089816,1,0,False,Very High,168321
+Subscriptions,351484,332529,Rural,Morning,Mobile_Money,,Student,Elder,200K and above,Yes,18955,False,High,5.392848607617985,1,0,False,Very High,18955
+Accommodation,427640,330239,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,97401,False,High,22.77640071087831,1,0,False,Very High,97401
+Subscriptions,365362,157044,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,208318,False,High,57.0168764129822,1,0,False,Very High,208318
+Transport,147960,32624,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,115336,False,High,77.9507975128413,1,0,False,Medium,115336
+Subscriptions,116431,23910,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,92521,False,High,79.46423203442382,1,0,False,Medium,92521
+Accommodation,288245,131328,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,156917,False,High,54.438758694860276,1,0,False,High,156917
+Food,213272,52037,Urban,Afternoon,Cash,,Student,Youth,200K and above,Yes,161235,False,High,75.6006414344124,1,0,False,High,161235
+Food,117838,37146,Urban,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,80692,False,High,68.47706172881414,1,0,False,Medium,80692
+Food,242303,238948,Rural,Evening,Mobile_Money,,Employee,Youth,200K and above,Yes,3355,False,High,1.384629988072785,1,0,False,High,3355
+Accommodation,152202,4064,Rural,Evening,Cash,,Employee,Youth,Lessthan 200k,Yes,148138,False,High,97.32986425933956,1,0,False,Medium,148138
+Transport,419731,236649,Rural,Morning,Cash,,Business,Elder,200K and above,Yes,183082,False,High,43.61888924096623,1,0,False,Very High,183082
+Subscriptions,308546,22420,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,286126,False,High,92.73366045905634,1,0,False,High,286126
+Transport,334488,191841,Rural,Afternoon,Cash,,Parent,Elder,200K and above,Yes,142647,False,High,42.64637296405252,1,0,False,High,142647
+Subscriptions,317722,37612,Urban,Afternoon,Mobile_Money,,Business,Elder,200K and above,Yes,280110,False,High,88.16197808146745,1,0,False,High,280110
+Food,283520,226760,Rural,Afternoon,Cash,,Business,Youth,200K and above,Yes,56760,False,High,20.01975169300226,1,0,False,High,56760
+Subscriptions,47801,38344,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,9457,False,High,19.7841049350432,1,0,False,Medium,9457
+Utilities,444649,279383,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,165266,False,High,37.16774354603294,1,0,False,Very High,165266
+Food,346554,265920,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,80634,False,High,23.267369587423605,1,0,False,Very High,80634
+Food,234954,44747,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,190207,False,High,80.95499544591708,1,0,False,High,190207
+Accommodation,173892,171935,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,1957,False,Medium,1.125411174752145,1,0,False,Medium,1957
+Utilities,99549,16830,Rural,Afternoon,Cash,,Employee,Youth,Lessthan 200k,Yes,82719,False,High,83.09375282524184,1,0,False,Medium,82719
+Transport,239079,186889,Urban,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,52190,False,High,21.829604440373267,1,0,False,High,52190
+Groceries,91510,52913,Rural,Afternoon,Card,,Student,Youth,Lessthan 200k,Yes,38597,False,High,42.177904054201726,1,0,False,Medium,38597
+Accommodation,314535,85650,Urban,Afternoon,Card,,Business,Elder,200K and above,Yes,228885,False,High,72.76932614812343,1,0,False,High,228885
+Utilities,340777,41549,Rural,Evening,Cash,,Parent,Elder,200K and above,Yes,299228,False,High,87.80756917280216,1,0,False,Very High,299228
+Transport,210319,208328,Urban,Afternoon,Cash,,Parent,Elder,200K and above,Yes,1991,False,Medium,0.9466572206980824,1,0,False,High,1991
+Food,327099,42666,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,284433,False,High,86.95624260544973,1,0,False,High,284433
+Utilities,55334,7199,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,48135,False,High,86.98991578414717,1,0,False,Medium,48135
+Groceries,174047,144516,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,29531,False,High,16.967255971088267,1,0,False,Medium,29531
+Groceries,409175,160105,Urban,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,249070,False,High,60.87126535101118,1,0,False,Very High,249070
+Groceries,436885,152239,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,284646,False,High,65.15353010517642,1,0,False,Very High,284646
+Groceries,2522,1686,Urban,Morning,Card,,Business,Youth,Lessthan 200k,Yes,836,False,Low,33.1482950039651,1,0,False,Low,836
+Transport,447878,173774,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,274104,False,High,61.20059480483524,1,0,False,Very High,274104
+Accommodation,240656,105935,Rural,Morning,Cash,,Student,Elder,200K and above,Yes,134721,False,High,55.98073598829865,1,0,False,High,134721
+Subscriptions,62789,19525,Urban,Afternoon,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,43264,False,High,68.90378888021787,1,0,False,Medium,43264
+Subscriptions,82426,34792,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,47634,False,High,57.79001771285759,1,0,False,Medium,47634
+Accommodation,288434,146970,Urban,Afternoon,Cash,,Student,Youth,200K and above,Yes,141464,False,High,49.0455355471269,1,0,False,High,141464
+Groceries,228369,151702,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,76667,False,High,33.57154429891973,1,0,False,High,76667
+Utilities,421600,415860,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,5740,False,High,1.3614800759013284,1,0,False,Very High,5740
+Food,413642,264395,Rural,Afternoon,Cash,,Employee,Youth,200K and above,Yes,149247,False,High,36.08120065177134,1,0,False,Very High,149247
+Accommodation,172118,61467,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,110651,False,High,64.2878722736727,1,0,False,Medium,110651
+Groceries,385939,5022,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,380917,False,High,98.69875809389566,1,0,False,Very High,380917
+Groceries,99638,27944,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,71694,False,High,71.9544752002248,1,0,False,Medium,71694
+Utilities,433482,145430,Urban,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,288052,False,High,66.4507407458672,1,0,False,Very High,288052
+Subscriptions,442917,292994,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,149923,False,High,33.84900556989233,1,0,False,Very High,149923
+Utilities,359786,53851,Urban,Morning,Cash,,Business,Youth,200K and above,Yes,305935,False,High,85.03249153663567,1,0,False,Very High,305935
+Transport,476680,35298,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,441382,False,High,92.59503230678861,1,0,False,Very High,441382
+Food,198229,182000,Rural,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,16229,False,High,8.186995848236132,1,0,False,High,16229
+Groceries,292041,262613,Rural,Morning,Cash,,Parent,Elder,200K and above,Yes,29428,False,High,10.076667317260247,1,0,False,High,29428
+Subscriptions,455531,309682,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,145849,False,High,32.017359960134435,1,0,False,Very High,145849
+Utilities,96737,18602,Urban,Morning,Card,,Parent,Youth,Lessthan 200k,Yes,78135,False,High,80.77054281195406,1,0,False,Medium,78135
+Food,253167,65485,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,187682,False,High,74.13367461004002,1,0,False,High,187682
+Food,87919,45961,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,41958,False,High,47.72347274195566,1,0,False,Medium,41958
+Utilities,451178,225007,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,226171,False,High,50.12899565138371,1,0,False,Very High,226171
+Utilities,298136,39494,Urban,Afternoon,Cash,,Business,Elder,200K and above,Yes,258642,False,High,86.75302546488851,1,0,False,High,258642
+Utilities,176583,101254,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,75329,False,High,42.65925938510502,1,0,False,Medium,75329
+Subscriptions,483125,454006,Urban,Afternoon,Card,,Student,Elder,200K and above,Yes,29119,False,High,6.027218628719275,1,0,False,Very High,29119
+Subscriptions,398201,156220,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,241981,False,High,60.76855658323309,1,0,False,Very High,241981
+Subscriptions,492326,74936,Rural,Evening,Cash,,Parent,Elder,200K and above,Yes,417390,False,High,84.7791910238338,1,0,False,Very High,417390
+Groceries,68809,39256,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,29553,False,High,42.94932348965978,1,0,False,Medium,29553
+Accommodation,61833,60491,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,1342,False,Medium,2.1703621043779213,1,0,False,Medium,1342
+Food,149583,113519,Urban,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,36064,False,High,24.109691609340633,1,0,False,Medium,36064
+Transport,201827,65161,Urban,Afternoon,Card,,Parent,Youth,200K and above,Yes,136666,False,High,67.71442869388139,1,0,False,High,136666
+Subscriptions,377429,187061,Urban,Afternoon,Card,,Parent,Youth,200K and above,Yes,190368,False,High,50.43809564182933,1,0,False,Very High,190368
+Accommodation,473600,378733,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,94867,False,High,20.03103885135135,1,0,False,Very High,94867
+Transport,52433,29312,Rural,Afternoon,Card,,Employee,Youth,Lessthan 200k,Yes,23121,False,High,44.096275246505066,1,0,False,Medium,23121
+Utilities,307772,48661,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,259111,False,High,84.18926997907542,1,0,False,High,259111
+Transport,280283,30835,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,249448,False,High,88.9986192526839,1,0,False,High,249448
+Subscriptions,209298,101254,Rural,Morning,Card,,Business,Youth,200K and above,Yes,108044,False,High,51.62208907872985,1,0,False,High,108044
+Groceries,107633,103044,Rural,Evening,Card,,Student,Youth,Lessthan 200k,Yes,4589,False,High,4.263562290375629,1,0,False,Medium,4589
+Groceries,90773,79416,Urban,Morning,Cash,,Employee,Elder,Lessthan 200k,Yes,11357,False,High,12.51142961012636,1,0,False,Medium,11357
+Groceries,469639,116410,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,353229,False,High,75.21287627305227,1,0,False,Very High,353229
+Utilities,117029,53949,Rural,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,63080,False,High,53.901169795520765,1,0,False,Medium,63080
+Groceries,171815,170574,Rural,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,1241,False,Medium,0.7222885079882432,1,0,False,Medium,1241
+Accommodation,24998,6574,Rural,Morning,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,18424,False,High,73.70189615169214,1,0,False,Low,18424
+Groceries,269169,154410,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,114759,False,High,42.63455301316274,1,0,False,High,114759
+Food,158392,88644,Rural,Morning,Cash,,Employee,Youth,Lessthan 200k,Yes,69748,False,High,44.03505227536744,1,0,False,Medium,69748
+Food,136437,117779,Urban,Morning,Card,,Business,Youth,Lessthan 200k,Yes,18658,False,High,13.675176088597668,1,0,False,Medium,18658
+Accommodation,490980,143021,Urban,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,347959,False,High,70.87030021589474,1,0,False,Very High,347959
+Groceries,489384,11099,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,478285,False,High,97.73204681804064,1,0,False,Very High,478285
+Food,276921,9048,Urban,Morning,Cash,,Student,Elder,200K and above,Yes,267873,False,High,96.73264216148287,1,0,False,High,267873
+Subscriptions,323843,300895,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,22948,False,High,7.086149770104649,1,0,False,High,22948
+Transport,450897,425338,Rural,Afternoon,Cash,,Student,Youth,200K and above,Yes,25559,False,High,5.668478610414352,1,0,False,Very High,25559
+Food,312482,95527,Rural,Evening,Mobile_Money,,Business,Youth,200K and above,Yes,216955,False,High,69.42959914491075,1,0,False,High,216955
+Accommodation,382187,252601,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,129586,False,High,33.90643847121959,1,0,False,Very High,129586
+Subscriptions,411191,351670,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,59521,False,High,14.475268184371739,1,0,False,Very High,59521
+Subscriptions,426970,392776,Urban,Morning,Cash,,Parent,Elder,200K and above,Yes,34194,False,High,8.008525189123358,1,0,False,Very High,34194
+Transport,353102,166485,Rural,Afternoon,Mobile_Money,,Employee,Youth,200K and above,Yes,186617,False,High,52.8507343487151,1,0,False,Very High,186617
+Food,385162,179384,Urban,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,205778,False,High,53.42635047071103,1,0,False,Very High,205778
+Subscriptions,62655,34671,Rural,Afternoon,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,27984,False,High,44.663634187215706,1,0,False,Medium,27984
+Food,107016,90599,Rural,Afternoon,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,16417,False,High,15.34069671824774,1,0,False,Medium,16417
+Food,458630,22771,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,435859,False,High,95.03499553016593,1,0,False,Very High,435859
+Accommodation,484748,33490,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,451258,False,High,93.0912556627361,1,0,False,Very High,451258
+Accommodation,8391,6422,Urban,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,1969,False,Medium,23.465617923966153,1,0,False,Low,1969
+Accommodation,318419,25029,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,293390,False,High,92.1396022222292,1,0,False,High,293390
+Utilities,350969,127949,Rural,Morning,Cash,,Employee,Elder,200K and above,Yes,223020,False,High,63.5440736931182,1,0,False,Very High,223020
+Accommodation,208402,200704,Rural,Morning,Mobile_Money,,Parent,Elder,200K and above,Yes,7698,False,High,3.6938225160986935,1,0,False,High,7698
+Groceries,327063,265191,Rural,Evening,Mobile_Money,,Employee,Elder,200K and above,Yes,61872,False,High,18.917456269892956,1,0,False,High,61872
+Utilities,341275,268414,Urban,Afternoon,Cash,,Student,Elder,200K and above,Yes,72861,False,High,21.34964471467292,1,0,False,Very High,72861
+Food,217083,97558,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,119525,False,High,55.059585504162,1,0,False,High,119525
+Utilities,363765,212721,Urban,Afternoon,Cash,,Parent,Youth,200K and above,Yes,151044,False,High,41.52241144695064,1,0,False,Very High,151044
+Transport,325072,25419,Urban,Afternoon,Cash,,Employee,Elder,200K and above,Yes,299653,False,High,92.18050155042576,1,0,False,High,299653
+Subscriptions,72506,38559,Rural,Morning,Card,,Employee,Youth,Lessthan 200k,Yes,33947,False,High,46.81957355253358,1,0,False,Medium,33947
+Transport,123385,19507,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,103878,False,High,84.19013656441221,1,0,False,Medium,103878
+Subscriptions,123385,46090,Rural,Afternoon,Cash,,Student,Elder,Lessthan 200k,Yes,77295,False,High,62.64537828747416,1,0,False,Medium,77295
+Utilities,5000,3290,Urban,Morning,Cash,,Parent,Elder,Lessthan 200k,Yes,1710,False,Medium,34.2,1,0,False,Low,1710
+Transport,10000,7094,Rural,Morning,Card,,Employee,Youth,Lessthan 200k,Yes,2906,False,High,29.060000000000002,1,0,False,Low,2906
+Accommodation,34576,17722,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,16854,False,High,48.74479407681629,1,0,False,Low,16854
+Transport,6000,5630,Urban,Morning,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,370,True,Low,6.166666666666667,1,0,False,Low,370
+Transport,7000,3461,Urban,Evening,Cash,,Employee,Elder,Lessthan 200k,Yes,3539,False,High,50.55714285714286,1,0,False,Low,3539
+Utilities,4000,1964,Rural,Morning,Mobile_Money,,Student,Youth,Lessthan 200k,Yes,2036,False,High,50.9,1,0,False,Low,2036
+Utilities,5000,4570,Urban,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,430,True,Low,8.6,1,0,False,Low,430
+Accommodation,202000,53238,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,148762,False,High,73.64455445544554,1,0,False,High,148762
+Subscriptions,40000,12465,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,27535,False,High,68.83749999999999,1,0,False,Low,27535
+Food,5000,3661,Rural,Morning,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,1339,False,Medium,26.779999999999998,1,0,False,Low,1339
+Food,5000,570,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,4430,False,High,88.6,1,0,False,Low,4430
+Food,43000,36237,Rural,Evening,Card,,Employee,Youth,Lessthan 200k,Yes,6763,False,High,15.727906976744185,1,0,False,Low,6763
+Accommodation,40000,16733,Rural,Afternoon,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,23267,False,High,58.167500000000004,1,0,False,Low,23267
+Food,56800,6225,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,50575,False,High,89.04049295774648,1,0,False,Medium,50575
+Food,40000,16456,Urban,Afternoon,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,23544,False,High,58.86,1,0,False,Low,23544
+Accommodation,57090,5231,Urban,Morning,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,51859,False,High,90.83727447889297,1,0,False,Medium,51859
+Transport,45679,33498,Rural,Morning,Cash,,Parent,Youth,Lessthan 200k,Yes,12181,False,High,26.666520720681277,1,0,False,Medium,12181
+Transport,4000,2360,Rural,Evening,Mobile_Money,,Employee,Youth,Lessthan 200k,Yes,1640,False,Medium,41.0,1,0,False,Low,1640
+Utilities,469469,34060,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,435409,False,High,92.74499487719103,1,0,False,Very High,435409
+Utilities,461311,14665,Rural,Morning,Mobile_Money,,Parent,Youth,200K and above,Yes,446646,False,High,96.8210166243597,1,0,False,Very High,446646
+Subscriptions,181519,32337,Rural,Afternoon,Mobile_Money,,Parent,Elder,Lessthan 200k,Yes,149182,False,High,82.1853359703392,1,0,False,Medium,149182
+Entertainment,238799,231346,Rural,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,7453,False,High,3.1210348452045444,1,0,False,High,7453
+Entertainment,172726,121510,Urban,Afternoon,Mobile_Money,,Student,Elder,Lessthan 200k,Yes,51216,False,High,29.651586906429838,1,0,False,Medium,51216
+Entertainment,383436,25680,Urban,Afternoon,Mobile_Money,,Student,Youth,200K and above,Yes,357756,False,High,93.30266328670234,1,0,False,Very High,357756
+Subscriptions,192197,156560,Urban,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,35637,False,High,18.54191272496449,1,0,False,High,35637
+Subscriptions,254309,46500,Urban,Afternoon,Cash,,Business,Youth,200K and above,Yes,207809,False,High,81.71515754456193,1,0,False,High,207809
+Subscriptions,495138,282312,Rural,Morning,Card,,Employee,Elder,200K and above,Yes,212826,False,High,42.98316832882954,1,0,False,Very High,212826
+Transport,474365,352942,Urban,Morning,Mobile_Money,,Business,Youth,200K and above,Yes,121423,False,High,25.5969559305598,1,0,False,Very High,121423
+Transport,51902,4620,Urban,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,47282,False,High,91.09860891680475,1,0,False,Medium,47282
+Transport,202113,114394,Rural,Morning,Cash,,Student,Youth,200K and above,Yes,87719,False,High,43.4009687649978,1,0,False,High,87719
+Food,222588,178935,Urban,Afternoon,Mobile_Money,,Parent,Elder,200K and above,Yes,43653,False,High,19.611569356838643,1,0,False,High,43653
+Food,244587,155406,Rural,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,89181,False,High,36.461872462559334,1,0,False,High,89181
+Food,136826,64753,Urban,Morning,Card,,Student,Youth,Lessthan 200k,Yes,72073,False,High,52.67493020332393,1,0,False,Medium,72073
+Transport,444822,152496,Urban,Morning,Cash,,Student,Youth,200K and above,Yes,292326,False,High,65.71752296424188,1,0,False,Very High,292326
+Transport,388452,83506,Rural,Afternoon,Mobile_Money,,Parent,Youth,200K and above,Yes,304946,False,High,78.50287809047192,1,0,False,Very High,304946
+Utilities,379676,76569,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,303107,False,High,79.8330681949873,1,0,False,Very High,303107
+Utilities,149575,100179,Urban,Afternoon,Cash,,Parent,Elder,Lessthan 200k,Yes,49396,False,High,33.024235333444764,1,0,False,Medium,49396
+Utilities,215746,108065,Rural,Afternoon,Cash,,Business,Elder,200K and above,Yes,107681,False,High,49.91100646130172,1,0,False,High,107681
+Groceries,2387,691,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,1696,False,Medium,71.05152911604524,1,0,False,Low,1696
+Groceries,196090,115970,Urban,Morning,Card,,Employee,Elder,Lessthan 200k,Yes,80120,False,High,40.85878933142945,1,0,False,High,80120
+Groceries,290875,8420,Rural,Morning,Cash,,Student,Youth,200K and above,Yes,282455,False,High,97.10528577567685,1,0,False,High,282455
+Groceries,186476,112998,Rural,Morning,Cash,,Student,Youth,Lessthan 200k,Yes,73478,False,High,39.403462107724316,1,0,False,High,73478
+Transport,124517,30122,Rural,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,94395,False,High,75.80892568886176,1,0,False,Medium,94395
+Transport,328570,295953,Rural,Morning,Card,,Student,Youth,200K and above,Yes,32617,False,High,9.92695620415741,1,0,False,High,32617
+Accommodation,413929,150506,Rural,Morning,Mobile_Money,,Employee,Youth,200K and above,Yes,263423,False,High,63.63965800898222,1,0,False,Very High,263423
+Accommodation,356023,271706,Urban,Morning,Mobile_Money,,Student,Youth,200K and above,Yes,84317,False,High,23.683020479013997,1,0,False,Very High,84317
+Food,461863,72991,Rural,Morning,Cash,,Employee,Youth,200K and above,Yes,388872,False,High,84.19639590094899,1,0,False,Very High,388872
+Food,484909,416744,Urban,Evening,Cash,,Employee,Youth,200K and above,Yes,68165,False,High,14.057276726148618,1,0,False,Very High,68165
+Food,85530,36150,Urban,Afternoon,Mobile_Money,,Parent,Youth,Lessthan 200k,Yes,49380,False,High,57.73412837600842,1,0,False,Medium,49380
+Food,52380,6878,Urban,Afternoon,Cash,,Student,Youth,Lessthan 200k,Yes,45502,False,High,86.86903398243604,1,0,False,Medium,45502
+Food,419172,257715,Rural,Morning,Card,,Parent,Elder,200K and above,Yes,161457,False,High,38.51807849760958,1,0,False,Very High,161457
+Entertainment,339915,214488,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,125427,False,High,36.899518997396406,1,0,False,Very High,125427
+Entertainment,97965,7092,Rural,Evening,Cash,,Business,Elder,Lessthan 200k,Yes,90873,False,High,92.76067983463481,1,0,False,Medium,90873
+Entertainment,403333,333891,Urban,Afternoon,Mobile_Money,,Student,Elder,200K and above,Yes,69442,False,High,17.2170390223463,1,0,False,Very High,69442
+Subscriptions,309036,219533,Urban,Morning,Mobile_Money,,Business,Elder,200K and above,Yes,89503,False,High,28.96199795493082,1,0,False,High,89503
+Subscriptions,64191,17006,Urban,Evening,Mobile_Money,,Employee,Elder,Lessthan 200k,Yes,47185,False,High,73.50718948139148,1,0,False,Medium,47185
+Subscriptions,423801,86028,Rural,Afternoon,Mobile_Money,,Employee,Elder,200K and above,Yes,337773,False,High,79.70085016316621,1,0,False,Very High,337773
+Entertainment,114586,16953,Rural,Morning,Cash,,Business,Elder,Lessthan 200k,Yes,97633,False,High,85.20499886548095,1,0,False,Medium,97633
+Entertainment,11357,10384,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,973,False,Low,8.567403363564322,1,0,False,Low,973
+Food,221908,92222,Urban,Morning,Cash,,Employee,Elder,200K and above,Yes,129686,False,High,58.44133604917353,1,0,False,High,129686
+Food,42437,24133,Urban,Afternoon,Cash,,Business,Elder,Lessthan 200k,Yes,18304,False,High,43.13217239672927,1,0,False,Low,18304
+Food,12158,8299,Rural,Morning,Card,,Employee,Elder,Lessthan 200k,Yes,3859,False,High,31.74041783188024,1,0,False,Low,3859
+Food,491713,53877,Urban,Morning,Mobile_Money,,Parent,Elder,200K and above,Yes,437836,False,High,89.04299865978732,1,0,False,Very High,437836
+Food,356125,290265,Rural,Evening,Mobile_Money,,Employee,Elder,200K and above,Yes,65860,False,High,18.49350649350649,1,0,False,Very High,65860
+Food,152866,100555,Rural,Evening,Cash,,Business,Youth,Lessthan 200k,Yes,52311,False,High,34.22016668193058,1,0,False,Medium,52311
+Subscriptions,374708,285775,Urban,Morning,Cash,,Employee,Youth,200K and above,Yes,88933,False,High,23.733947500453688,1,0,False,Very High,88933
+Subscriptions,78925,49538,Urban,Morning,Mobile_Money,,Business,Youth,Lessthan 200k,Yes,29387,False,High,37.23408299018055,1,0,False,Medium,29387
+Subscriptions,156186,31561,Rural,Afternoon,Cash,,Business,Youth,Lessthan 200k,Yes,124625,False,High,79.79268308299079,1,0,False,Medium,124625
+Subscriptions,366211,173467,Urban,Afternoon,Cash,,Employee,Youth,200K and above,Yes,192744,False,High,52.63195261748008,1,0,False,Very High,192744
+Entertainment,377482,134559,Urban,Afternoon,Cash,,Student,Youth,200K and above,Yes,242923,False,High,64.35353208894729,1,0,False,Very High,242923
+Entertainment,319609,306701,Urban,Evening,Cash,,Student,Elder,200K and above,Yes,12908,False,High,4.03868476795084,1,0,False,High,12908
+Food,499615,230916,Urban,Morning,Cash,,Parent,Youth,200K and above,Yes,268699,False,High,53.78121153288031,1,0,False,Very High,268699
+Food,319039,20075,Urban,Evening,Cash,,Business,Elder,200K and above,Yes,298964,False,High,93.7076658339576,1,0,False,High,298964
+Entertainment,60608,8762,Urban,Morning,Cash,,Student,Elder,Lessthan 200k,Yes,51846,False,High,85.5431626187962,1,0,False,Medium,51846
+Subscriptions,287035,146006,Urban,Evening,Cash,,Student,Youth,200K and above,Yes,141029,False,High,49.133032557005244,1,0,False,High,141029
+Subscriptions,424676,160403,Rural,Afternoon,Cash,,Employee,Elder,200K and above,Yes,264273,False,High,62.22932306040369,1,0,False,Very High,264273
